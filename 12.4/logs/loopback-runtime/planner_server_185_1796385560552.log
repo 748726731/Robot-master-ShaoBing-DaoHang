@@ -1,0 +1,49 @@
+[INFO] [1796385560.634065375] [planner_server]: 
+	planner_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796385560.636309715] [planner_server]: Creating
+[INFO] [1796385560.646504010] [global_costmap.global_costmap]: 
+	global_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796385560.646852412] [global_costmap.global_costmap]: Creating Costmap
+[INFO] [1796385561.941482897] [planner_server]: Configuring
+[INFO] [1796385561.941517482] [global_costmap.global_costmap]: Configuring
+[INFO] [1796385561.948635341] [global_costmap.global_costmap]: Using plugin "static_layer"
+[INFO] [1796385561.951944383] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[INFO] [1796385561.954149980] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[INFO] [1796385561.954173855] [global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[INFO] [1796385561.954330017] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[INFO] [1796385561.957574348] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[INFO] [1796385561.957611838] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[INFO] [1796385561.957823023] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1796385561.957840045] [global_costmap.global_costmap]: Using costmap filter "keepout_filter"
+[INFO] [1796385561.961484024] [global_costmap.global_costmap]: Initialized costmap filter "keepout_filter"
+[INFO] [1796385561.961509031] [global_costmap.global_costmap]: Using costmap filter "speed_filter"
+[INFO] [1796385561.962469668] [global_costmap.global_costmap]: Initialized costmap filter "speed_filter"
+[INFO] [1796385561.986221794] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 112 X 103 at 0.050000 m/pix
+[WARN] [1796385561.986260015] [global_costmap.global_costmap]: StaticLayer: Costmap origin coordinates are not perfectly aligned with the resolution. This may cause misalignment aliasing between rolling and non-rolling costmaps.
+Map origin: (-1, -2) | Resolution: 0
+[INFO] [1796385561.986660645] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner::NavfnPlanner
+[INFO] [1796385561.986681414] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[INFO] [1796385561.986783535] [planner_server]: Planner Server has GridBased  planners available.
+[INFO] [1796385563.174438064] [planner_server]: Activating
+[INFO] [1796385563.174481425] [global_costmap.global_costmap]: Activating
+[INFO] [1796385563.174491975] [global_costmap.global_costmap]: Checking transform
+[INFO] [1796385563.174623681] [global_costmap.global_costmap]: start
+[INFO] [1796385563.175804661] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[INFO] [1796385563.177193800] [global_costmap.global_costmap]: SpeedFilter: Subscribing to "/speed_costmap_filter_info" topic for filter info...
+[WARN] [1796385564.178333768] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[WARN] [1796385564.178868699] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[WARN] [1796385564.178883206] [global_costmap.global_costmap]: SpeedFilter: Filter mask was not received
+[INFO] [1796385564.179244733] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[INFO] [1796385564.181258381] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[INFO] [1796385565.547701974] [planner_server]: Computing path to goal.
+[WARN] [1796385566.178056369] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[WARN] [1796385566.178590769] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[WARN] [1796385566.178612219] [global_costmap.global_costmap]: SpeedFilter: Filter mask was not received
+[INFO] [1796385568.497635804] [rclcpp]: signal_handler(signum=2)
+[INFO] [1796385568.497707228] [planner_server]: Running Nav2 LifecycleNode rcl preshutdown (planner_server)
+[INFO] [1796385568.497762892] [planner_server]: Deactivating
+[INFO] [1796385568.497799801] [global_costmap.global_costmap]: Deactivating

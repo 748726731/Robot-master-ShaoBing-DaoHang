@@ -1,0 +1,14 @@
+[INFO] [1796371268.373161554] [slam_toolbox]: Node using stack size 40000000
+[INFO] [1796371268.617775923] [slam_toolbox]: Configuring
+[INFO] [1796371268.641807241] [slam_toolbox]: Using solver plugin solver_plugins::CeresSolver
+[INFO] [1796371268.641945109] [slam_toolbox]: CeresSolver: Using SCHUR_JACOBI preconditioner.
+[INFO] [1796371268.700399831] [slam_toolbox]: Activating
+[WARN] [1796371272.543465381] [slam_toolbox]: minimum laser range setting (0.0 m) exceeds the capabilities of the used Lidar (0.0 m)
+[ERROR] [1796373728.494228411] [slam_toolbox]: Invalid map file path: 
+[INFO] [1796373742.467302075] [slam_toolbox]: SlamToolbox: Saving map as /home/local-user
+[INFO] [1796373767.217661334] [slam_toolbox]: SlamToolbox: Saving map as /home/local-user
+[INFO] [1796373769.057530272] [slam_toolbox]: SlamToolbox: Toggling on interactive mode.
+[INFO] [1796373772.129568276] [slam_toolbox]: SlamToolbox: Toggling off interactive mode.
+[INFO] [1796373918.479585186] [slam_toolbox]: SlamToolbox: Saving map as /home/local-user/map.
+[INFO] [1796373932.079352309] [slam_toolbox]: SlamToolbox: Saving map as /home/local-user/nav2_maps/tb3_second_map.
+[INFO] [1796373973.143746567] [rclcpp]: signal_handler(signum=2)

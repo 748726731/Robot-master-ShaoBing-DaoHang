@@ -1,0 +1,145 @@
+<style>
+  #lidar-same-distance {
+    --structure: color-mix(in srgb, var(--foreground) 45%, var(--background));
+    --laser: var(--viz-series-1, var(--blue));
+    --car-x: 37.5%;
+    --wall-x: 75%;
+    --hit-x: 75%;
+    --car-label-y: calc(var(--font-size-base) * 7.1);
+    --laser-y: calc(var(--font-size-base) * 6);
+    display: grid;
+    gap: calc(var(--font-size-base) * .65);
+    color: var(--foreground);
+  }
+  #lidar-same-distance .viz-controls [aria-pressed="true"] {
+    background: var(--primary);
+    color: var(--primary-foreground);
+  }
+  #lidar-same-distance .measurement-scene {
+    position: relative;
+    margin-inline: calc(var(--font-size-base) * 1.3);
+    height: calc(var(--font-size-base) * 11.1);
+  }
+  #lidar-same-distance .mark, #lidar-same-distance .position-label {
+    position: absolute;
+    left: var(--x);
+    transform: translateX(-50%);
+    white-space: nowrap;
+  }
+  #lidar-same-distance .position-label { top: var(--y); }
+  #lidar-same-distance .ray, #lidar-same-distance .ruler {
+    position: absolute;
+    border-top: 1px solid var(--structure);
+  }
+  #lidar-same-distance .ray {
+    left: var(--car-x);
+    width: calc(var(--hit-x) - var(--car-x));
+    top: var(--laser-y);
+    border-top: 2px solid var(--laser);
+  }
+  #lidar-same-distance .ruler {
+    inset-inline: 0;
+    top: calc(var(--font-size-base) * 9.2);
+  }
+  #lidar-same-distance .tick {
+    top: calc(var(--font-size-base) * 9.5);
+    color: var(--muted-foreground);
+  }
+  #lidar-same-distance .mark {
+    top: var(--laser-y);
+    transform: translate(-50%, -50%);
+  }
+  #lidar-same-distance .vehicle {
+    width: calc(var(--font-size-base) * 1.8);
+    height: calc(var(--font-size-base) * .9);
+    border-radius: calc(var(--font-size-base) * .18);
+    background: var(--foreground);
+  }
+  #lidar-same-distance .wall {
+    height: calc(var(--font-size-base) * 2.3);
+    width: 5px;
+    background: var(--structure);
+  }
+  #lidar-same-distance .old-wall {
+    height: calc(var(--font-size-base) * 2.3);
+    border-left: 1px dashed var(--structure);
+  }
+  #lidar-same-distance .box {
+    width: calc(var(--font-size-base) * .9);
+    height: calc(var(--font-size-base) * .9);
+    border: 1px solid var(--foreground);
+    box-sizing: border-box;
+    background: var(--background);
+  }
+</style>
+
+<section id="lidar-same-distance" aria-label="雷达测到相同距离的三种情况">
+  <div class="viz-controls" role="group" aria-label="切换实际情况">
+    <button class="btn" type="button" data-case="vehicle" aria-pressed="true">车更靠前</button>
+    <button class="btn" type="button" data-case="wall" aria-pressed="false">墙更靠前</button>
+    <button class="btn" type="button" data-case="box" aria-pressed="false">中间有箱子</button>
+  </div>
+  <div class="measurement-scene" data-scene aria-hidden="true">
+    <div class="ruler"></div>
+    <span class="position-label tick text-small" style="--x:0%">2 m</span>
+    <span class="position-label tick text-small" style="--x:25%">3 m</span>
+    <span class="position-label tick text-small" style="--x:50%">4 m</span>
+    <span class="position-label tick text-small" style="--x:75%">5 m</span>
+    <span class="position-label tick text-small" style="--x:100%">6 m</span>
+    <div class="ray"></div>
+    <div class="mark vehicle" style="--x:var(--car-x)"></div>
+    <div class="mark wall" style="--x:var(--wall-x)"></div>
+    <div class="mark old-wall" style="--x:75%" data-old-wall hidden></div>
+    <div class="mark box" style="--x:62.5%" data-box hidden></div>
+    <span class="position-label" style="--x:calc((var(--car-x) + var(--hit-x)) / 2);--y:calc(var(--font-size-base) * 3.6)">雷达读数 1.5 m</span>
+    <span class="position-label" style="--x:var(--car-x);--y:var(--car-label-y)" data-car-label>车 3.5 m</span>
+    <span class="position-label" style="--x:var(--wall-x);--y:calc(var(--font-size-base) * 1.0)" data-wall-label>墙 5.0 m</span>
+    <span class="position-label text-small" style="--x:75%;--y:var(--car-label-y)" data-old-label hidden>旧图墙 5.0 m</span>
+    <span class="position-label text-small" style="--x:62.5%;--y:var(--car-label-y)" data-box-label hidden>箱子 4.5 m</span>
+  </div>
+  <span class="sr-only" aria-live="polite" data-status>车在 3.5 米，墙在 5.0 米。雷达量到墙，读数为 1.5 米。</span>
+</section>
+
+<script>
+  (() => {
+    const root = document.getElementById('lidar-same-distance');
+    const scene = root.querySelector('[data-scene]');
+    const buttons = [...root.querySelectorAll('[data-case]')];
+    const carLabel = root.querySelector('[data-car-label]');
+    const wallLabel = root.querySelector('[data-wall-label]');
+    const oldMarks = root.querySelectorAll('[data-old-wall], [data-old-label]');
+    const boxMarks = root.querySelectorAll('[data-box], [data-box-label]');
+    const status = root.querySelector('[data-status]');
+    const cases = {
+      vehicle: { car: 3.5, wall: 5.0, hit: 5.0 },
+      wall: { car: 3.0, wall: 4.5, hit: 4.5 },
+      box: { car: 3.0, wall: 5.0, hit: 4.5 },
+    };
+    const position = value => `${(value - 2) * 25}%`;
+    const meters = value => value.toFixed(1);
+
+    function select(key) {
+      if (!Object.hasOwn(cases, key)) key = 'vehicle';
+      const { car, wall, hit } = cases[key];
+      scene.style.setProperty('--car-x', position(car));
+      scene.style.setProperty('--wall-x', position(wall));
+      scene.style.setProperty('--hit-x', position(hit));
+      carLabel.textContent = `车 ${meters(car)} m`;
+      wallLabel.textContent = `墙 ${meters(wall)} m`;
+      for (const mark of oldMarks) mark.hidden = key !== 'wall';
+      for (const mark of boxMarks) mark.hidden = key !== 'box';
+      for (const button of buttons) button.setAttribute('aria-pressed', String(button.dataset.case === key));
+      status.textContent = `车在 ${meters(car)} 米，墙在 ${meters(wall)} 米。雷达量到${key === 'box' ? '箱子' : '墙'}，读数为 ${meters(hit - car)} 米。`;
+    }
+
+    for (const button of buttons) {
+      button.addEventListener('click', () => {
+        const scenario = button.dataset.case;
+        select(scenario);
+        window.openai?.setWidgetState?.({ privateContent: { scenario } })?.catch(() => {});
+      });
+    }
+    window.addEventListener('openai:set_globals', event => select(event.detail?.globals?.widgetState?.privateContent?.scenario));
+    select(window.openai?.widgetState?.privateContent?.scenario);
+  })();
+</script>

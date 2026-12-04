@@ -1,0 +1,16 @@
+[INFO] [1796373742.850514692] [map_saver]: 
+	map_saver lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796373742.850598709] [map_saver]: Creating
+[INFO] [1796373742.850609649] [map_saver]: Configuring
+[INFO] [1796373742.861068310] [map_saver]: Saving map from 'map' topic to '/home/local-user' file
+[WARN] [1796373742.861099157] [map_saver]: Free threshold unspecified. Setting it to default value: 0.250000
+[WARN] [1796373742.861109527] [map_saver]: Occupied threshold unspecified. Setting it to default value: 0.650000
+[WARN] [1796373743.036866848] [map_io]: Image format unspecified. Setting it to: pgm
+[INFO] [1796373743.036930117] [map_io]: Received a 112 X 103 map @ 0.05 m/pix
+[INFO] [1796373743.070949565] [map_io]: Writing map occupancy data to /home/local-user
+[ERROR] [1796373743.071877691] [map_io]: Failed to write map for reason: Magick: Unable to open file (/home/local-user) reported by magick/blob.c:3173 (OpenBlob)
+[ERROR] [1796373743.071914891] [map_saver]: Failed to save the map
+[INFO] [1796373743.072495638] [map_saver]: Destroying
+[WARN] [1796373743.072526826] [rclcpp_lifecycle]: LifecycleNode is not shut down: Node still in state(1) in destructor

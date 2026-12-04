@@ -1,0 +1,24 @@
+[INFO] [1796357113.972909186] [rviz2]: Stereo is NOT SUPPORTED
+[INFO] [1796357113.973007173] [rviz2]: OpenGl version: 4.6 (GLSL 4.6)
+[INFO] [1796357113.990600610] [rviz2]: Stereo is NOT SUPPORTED
+[INFO] [1796357114.128510107] [rviz_numeric_pose]: Subscribing to: /mobile_base/sensors/bumper_pointcloud
+[INFO] [1796357114.145535874] [rviz_numeric_pose]: Subscribing to: /global_costmap/voxel_marked_cloud
+[INFO] [1796357114.146840859] [rviz_numeric_pose]: Subscribing to: /global_costmap/voxel_marked_cloud
+[INFO] [1796357114.155574301] [rviz_numeric_pose]: Subscribing to: /local_costmap/voxel_marked_cloud
+[INFO] [1796357114.156432511] [rviz_numeric_pose]: Subscribing to: /local_costmap/voxel_marked_cloud
+[INFO] [1796357114.176011535] [rviz_numeric_pose]: Subscribing to: /mobile_base/sensors/bumper_pointcloud
+[INFO] [1796357114.179460088] [rviz_numeric_pose]: Subscribing to: /global_costmap/voxel_marked_cloud
+[INFO] [1796357114.182551682] [rviz_numeric_pose]: Subscribing to: /local_costmap/voxel_marked_cloud
+[INFO] [1796357114.232291593] [nav2_rviz_selector_node]: Trying to load plugins...
+[INFO] [1796357114.273668081] [nav2_rviz_docking_panel_node]: Loading dock plugins
+[INFO] [1796357114.568423769] [rviz2]: Trying to create a map of size 384 x 384 using 1 swatches
+[INFO] [1796357114.569297553] [rviz2]: Trying to create a map of size 384 x 384 using 1 swatches
+[ERROR] [1796357114.595538389] [rviz2]: rviz/glsl120/indexed_8bit_image.vert
+rviz/glsl120/indexed_8bit_image.frag
+ GLSL link result : 
+active samplers with a different type refer to the same texture image unit
+[INFO] [1796357115.556670041] [rviz2]: Trying to create a map of size 60 x 60 using 1 swatches
+[INFO] [1796357123.404352776] [rviz_numeric_pose]: Message Filter dropping message: frame 'odom' at time 2332.173 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1796357123.404511665] [rviz_numeric_pose]: Message Filter dropping message: frame 'odom' at time 2332.152 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1796357124.195357918] [rviz_numeric_pose]: Message Filter dropping message: frame 'base_scan' at time 2332.002 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1796357207.561225567] [rclcpp]: signal_handler(signum=15)

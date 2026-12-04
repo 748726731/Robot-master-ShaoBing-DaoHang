@@ -1,0 +1,124 @@
+;/**************************************************************************//**
+; * @file     startup_ARMCM1.s
+; * @brief    CMSIS Core Device Startup File for
+; *           ARMCM1 Device
+; * @version  V1.0.0
+; * @date     20. July 2018
+; ******************************************************************************/
+;/*
+; * Copyright (c) 2009-2018 Arm Limited. All rights reserved.
+; *
+; * SPDX-License-Identifier: Apache-2.0
+; *
+; * Licensed under the Apache License, Version 2.0 (the License); you may
+; * not use this file except in compliance with the License.
+; * You may obtain a copy of the License at
+; *
+; * www.apache.org/licenses/LICENSE-2.0
+; *
+; * Unless required by applicable law or agreed to in writing, software
+; * distributed under the License is distributed on an AS IS BASIS, WITHOUT
+; * WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+; * See the License for the specific language governing permissions and
+; * limitations under the License.
+; */
+
+                MODULE   ?cstartup
+
+                SECTION  CSTACK:DATA:NOROOT(3)
+
+                SECTION  .intvec:CODE:NOROOT(2)
+
+                EXTERN   __iar_program_start
+                EXTERN   SystemInit
+                PUBLIC   __vector_table
+                PUBLIC   __vector_table_0x1c
+                PUBLIC   __Vectors
+                PUBLIC   __Vectors_End
+                PUBLIC   __Vectors_Size
+
+                DATA
+
+__vector_table
+                DCD      sfe(CSTACK)                          
+                DCD      Reset_Handler                        
+                DCD      NMI_Handler                          
+                DCD      HardFault_Handler                    
+                DCD      0                                    
+                DCD      0                                    
+                DCD      0                                    
+__vector_table_0x1c
+                DCD      0                                    
+                DCD      0                                    
+                DCD      0                                    
+                DCD      0                                    
+                DCD      SVC_Handler                          
+                DCD      0                                    
+                DCD      0                                    
+                DCD      PendSV_Handler                       
+                DCD      SysTick_Handler                      
+
+                DCD      Interrupt0_Handler                   
+                DCD      Interrupt1_Handler                   
+                DCD      Interrupt2_Handler                   
+                DCD      Interrupt3_Handler                   
+                DCD      Interrupt4_Handler                   
+                DCD      Interrupt5_Handler                   
+                DCD      Interrupt6_Handler                   
+                DCD      Interrupt7_Handler                   
+                DCD      Interrupt8_Handler                   
+                DCD      Interrupt9_Handler                   
+
+                DS32    ( 22)                                 
+__Vectors_End
+
+__Vectors       EQU      __vector_table
+__Vectors_Size  EQU      __Vectors_End - __Vectors
+
+                THUMB
+
+                PUBWEAK  Reset_Handler
+                SECTION  .text:CODE:REORDER:NOROOT(2)
+Reset_Handler
+                LDR      R0, =SystemInit
+                BLX      R0
+                LDR      R0, =__iar_program_start
+                BX       R0
+
+                PUBWEAK NMI_Handler
+                PUBWEAK HardFault_Handler
+                PUBWEAK SVC_Handler
+                PUBWEAK PendSV_Handler
+                PUBWEAK SysTick_Handler
+
+                PUBWEAK Interrupt0_Handler
+                PUBWEAK Interrupt1_Handler
+                PUBWEAK Interrupt2_Handler
+                PUBWEAK Interrupt3_Handler
+                PUBWEAK Interrupt4_Handler
+                PUBWEAK Interrupt5_Handler
+                PUBWEAK Interrupt6_Handler
+                PUBWEAK Interrupt7_Handler
+                PUBWEAK Interrupt8_Handler
+                PUBWEAK Interrupt9_Handler
+                SECTION .text:CODE:REORDER:NOROOT(1)
+NMI_Handler
+HardFault_Handler
+SVC_Handler
+PendSV_Handler
+SysTick_Handler
+
+Interrupt0_Handler
+Interrupt1_Handler
+Interrupt2_Handler
+Interrupt3_Handler
+Interrupt4_Handler
+Interrupt5_Handler
+Interrupt6_Handler
+Interrupt7_Handler
+Interrupt8_Handler
+Interrupt9_Handler
+Default_Handler
+                B        .
+
+                END

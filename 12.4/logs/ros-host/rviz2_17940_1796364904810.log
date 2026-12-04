@@ -1,0 +1,37 @@
+[INFO] [1796364905.972093588] [rviz2]: Stereo is NOT SUPPORTED
+[INFO] [1796364905.972156406] [rviz2]: OpenGl version: 4.6 (GLSL 4.6)
+[INFO] [1796364905.984889042] [rviz2]: Stereo is NOT SUPPORTED
+[INFO] [1796364906.076125976] [rviz]: Subscribing to: /mobile_base/sensors/bumper_pointcloud
+[INFO] [1796364906.089385488] [rviz]: Subscribing to: /global_costmap/voxel_marked_cloud
+[INFO] [1796364906.090117367] [rviz]: Subscribing to: /global_costmap/voxel_marked_cloud
+[INFO] [1796364906.096130970] [rviz]: Subscribing to: /local_costmap/voxel_marked_cloud
+[INFO] [1796364906.096930036] [rviz]: Subscribing to: /local_costmap/voxel_marked_cloud
+[INFO] [1796364906.113926931] [rviz]: Subscribing to: /mobile_base/sensors/bumper_pointcloud
+[INFO] [1796364906.117191980] [rviz]: Subscribing to: /global_costmap/voxel_marked_cloud
+[INFO] [1796364906.119926487] [rviz]: Subscribing to: /local_costmap/voxel_marked_cloud
+[INFO] [1796364906.165657179] [nav2_rviz_selector_node]: Trying to load plugins...
+[INFO] [1796364906.190780751] [nav2_rviz_docking_panel_node]: Loading dock plugins
+[INFO] [1796364908.081018141] [rviz2]: Trying to create a map of size 60 x 60 using 1 swatches
+[ERROR] [1796364908.112949531] [rviz2]: rviz/glsl120/indexed_8bit_image.vert
+rviz/glsl120/indexed_8bit_image.frag
+ GLSL link result : 
+active samplers with a different type refer to the same texture image unit
+[INFO] [1796364909.618622154] [rviz2]: Trying to create a map of size 100 x 100 using 1 swatches
+[INFO] [1796364910.065975482] [rviz2]: Trying to create a map of size 111 x 102 using 1 swatches
+[INFO] [1796364911.602048220] [rviz2]: Trying to create a map of size 111 x 102 using 1 swatches
+[INFO] [1796364917.513163967] [rviz]: Message Filter dropping message: frame 'base_scan' at time 0.006 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1796365595.058149461] [rviz2]: Trying to create a map of size 112 x 102 using 1 swatches
+[INFO] [1796365595.953828207] [rviz2]: Trying to create a map of size 112 x 102 using 1 swatches
+[INFO] [1796365660.050888063] [rviz2]: Trying to create a map of size 112 x 103 using 1 swatches
+[INFO] [1796365661.938682131] [rviz2]: Trying to create a map of size 112 x 103 using 1 swatches
+[INFO] [1796366215.057304132] [rviz2]: Trying to create a map of size 113 x 107 using 1 swatches
+[INFO] [1796366216.946938183] [rviz2]: Trying to create a map of size 113 x 107 using 1 swatches
+[INFO] [1796366220.053029468] [rviz2]: Trying to create a map of size 115 x 128 using 1 swatches
+[INFO] [1796366220.978034510] [rviz2]: Trying to create a map of size 115 x 128 using 1 swatches
+[INFO] [1796366225.041902932] [rviz2]: Trying to create a map of size 119 x 134 using 1 swatches
+[INFO] [1796366225.970245290] [rviz2]: Trying to create a map of size 119 x 134 using 1 swatches
+[INFO] [1796367495.061602619] [rviz2]: Trying to create a map of size 120 x 134 using 1 swatches
+[INFO] [1796367495.222486719] [rviz2]: Trying to create a map of size 120 x 134 using 1 swatches
+[INFO] [1796367550.926375865] [rviz_navigation_dialog_action_client]: NavigateToPose will be called using the BT Navigator's default behavior tree.
+[INFO] [1796367554.798061359] [rviz_navigation_dialog_action_client]: NavigateToPose will be called using the BT Navigator's default behavior tree.
+[INFO] [1796367671.530492333] [rclcpp]: signal_handler(signum=2)

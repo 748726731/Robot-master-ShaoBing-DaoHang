@@ -1,0 +1,77 @@
+[INFO] [1796348782.486103846] [rviz2]: Stereo is NOT SUPPORTED
+[INFO] [1796348782.486178855] [rviz2]: OpenGl version: 4.6 (GLSL 4.6)
+[INFO] [1796348782.499705644] [rviz2]: Stereo is NOT SUPPORTED
+[INFO] [1796348782.591488818] [rviz]: Subscribing to: /mobile_base/sensors/bumper_pointcloud
+[INFO] [1796348782.606356001] [rviz]: Subscribing to: /global_costmap/voxel_marked_cloud
+[INFO] [1796348782.607362204] [rviz]: Subscribing to: /global_costmap/voxel_marked_cloud
+[INFO] [1796348782.614123678] [rviz]: Subscribing to: /local_costmap/voxel_marked_cloud
+[INFO] [1796348782.615186383] [rviz]: Subscribing to: /local_costmap/voxel_marked_cloud
+[INFO] [1796348782.635468430] [rviz]: Subscribing to: /mobile_base/sensors/bumper_pointcloud
+[INFO] [1796348782.639505815] [rviz]: Subscribing to: /global_costmap/voxel_marked_cloud
+[INFO] [1796348782.643101034] [rviz]: Subscribing to: /local_costmap/voxel_marked_cloud
+[INFO] [1796348782.692249040] [nav2_rviz_selector_node]: Trying to load plugins...
+[INFO] [1796348782.718817291] [nav2_rviz_docking_panel_node]: Loading dock plugins
+[INFO] [1796348782.769366593] [rviz2]: Trying to create a map of size 384 x 384 using 1 swatches
+[ERROR] [1796348782.786143167] [rviz2]: rviz/glsl120/indexed_8bit_image.vert
+rviz/glsl120/indexed_8bit_image.frag
+ GLSL link result : 
+active samplers with a different type refer to the same texture image unit
+[INFO] [1796348786.561571049] [rviz]: Message Filter dropping message: frame 'odom' at time 0.504 for reason 'discarding message because the queue is full'
+[INFO] [1796348786.657475207] [rviz]: Message Filter dropping message: frame 'base_scan' at time 0.600 for reason 'discarding message because the queue is full'
+[INFO] [1796348789.185798150] [rviz]: Message Filter dropping message: frame 'odom' at time 3.096 for reason 'discarding message because the queue is full'
+[INFO] [1796348789.249828215] [rviz]: Message Filter dropping message: frame 'base_scan' at time 3.201 for reason 'discarding message because the queue is full'
+[INFO] [1796348789.985434696] [rviz]: Message Filter dropping message: frame 'odom' at time 0.318 for reason 'discarding message because the queue is full'
+[INFO] [1796348791.777832403] [rviz]: Message Filter dropping message: frame 'odom' at time 5.688 for reason 'discarding message because the queue is full'
+[INFO] [1796348791.840993992] [rviz]: Message Filter dropping message: frame 'base_scan' at time 5.802 for reason 'discarding message because the queue is full'
+[INFO] [1796348792.960922153] [rviz]: Message Filter dropping message: frame 'odom' at time 2.919 for reason 'discarding message because the queue is full'
+[INFO] [1796348793.154946253] [rviz_navigation_dialog_action_client]: NavigateToPose will be called using the BT Navigator's default behavior tree.
+[ERROR] [1796348793.155426692] [rviz_navigation_dialog_action_client]: Goal was rejected by server
+[INFO] [1796348794.369663417] [rviz]: Message Filter dropping message: frame 'odom' at time 8.316 for reason 'discarding message because the queue is full'
+[INFO] [1796348794.465276337] [rviz]: Message Filter dropping message: frame 'base_scan' at time 8.400 for reason 'discarding message because the queue is full'
+[INFO] [1796348795.969000763] [rviz]: Message Filter dropping message: frame 'odom' at time 5.919 for reason 'discarding message because the queue is full'
+[INFO] [1796348796.960996882] [rviz]: Message Filter dropping message: frame 'odom' at time 10.908 for reason 'discarding message because the queue is full'
+[INFO] [1796348797.056984012] [rviz]: Message Filter dropping message: frame 'base_scan' at time 11.001 for reason 'discarding message because the queue is full'
+[INFO] [1796348798.977367818] [rviz]: Message Filter dropping message: frame 'odom' at time 8.919 for reason 'discarding message because the queue is full'
+[INFO] [1796348799.585017812] [rviz]: Message Filter dropping message: frame 'odom' at time 13.500 for reason 'discarding message because the queue is full'
+[INFO] [1796348799.649853147] [rviz]: Message Filter dropping message: frame 'base_scan' at time 13.602 for reason 'discarding message because the queue is full'
+[INFO] [1796348801.985170625] [rviz]: Message Filter dropping message: frame 'odom' at time 11.919 for reason 'discarding message because the queue is full'
+[INFO] [1796348802.041936987] [rviz_navigation_dialog_action_client]: NavigateToPose will be called using the BT Navigator's default behavior tree.
+[ERROR] [1796348802.042292829] [rviz_navigation_dialog_action_client]: Goal was rejected by server
+[INFO] [1796348802.177823532] [rviz]: Message Filter dropping message: frame 'odom' at time 16.092 for reason 'discarding message because the queue is full'
+[INFO] [1796348802.241749114] [rviz]: Message Filter dropping message: frame 'base_scan' at time 16.200 for reason 'discarding message because the queue is full'
+[INFO] [1796348804.768948311] [rviz]: Message Filter dropping message: frame 'odom' at time 18.684 for reason 'discarding message because the queue is full'
+[INFO] [1796348804.865918946] [rviz]: Message Filter dropping message: frame 'base_scan' at time 18.801 for reason 'discarding message because the queue is full'
+[INFO] [1796348804.961630482] [rviz]: Message Filter dropping message: frame 'odom' at time 14.919 for reason 'discarding message because the queue is full'
+[INFO] [1796348807.361244888] [rviz]: Message Filter dropping message: frame 'odom' at time 21.312 for reason 'discarding message because the queue is full'
+[INFO] [1796348807.457325185] [rviz]: Message Filter dropping message: frame 'base_scan' at time 21.402 for reason 'discarding message because the queue is full'
+[INFO] [1796348807.969301009] [rviz]: Message Filter dropping message: frame 'odom' at time 17.919 for reason 'discarding message because the queue is full'
+[INFO] [1796348809.985666706] [rviz]: Message Filter dropping message: frame 'odom' at time 23.904 for reason 'discarding message because the queue is full'
+[INFO] [1796348810.050016854] [rviz]: Message Filter dropping message: frame 'base_scan' at time 24.000 for reason 'discarding message because the queue is full'
+[INFO] [1796348810.977052762] [rviz]: Message Filter dropping message: frame 'odom' at time 20.919 for reason 'discarding message because the queue is full'
+[INFO] [1796348812.577666667] [rviz]: Message Filter dropping message: frame 'odom' at time 26.496 for reason 'discarding message because the queue is full'
+[INFO] [1796348812.673401181] [rviz]: Message Filter dropping message: frame 'base_scan' at time 26.601 for reason 'discarding message because the queue is full'
+[INFO] [1796348813.120712640] [rviz2]: Setting estimate pose: Frame:map, Position(-0.00539112, 0.0481085, 0), Orientation(0, 0, 0, 1) = Angle: 0
+[INFO] [1796348813.985831042] [rviz]: Message Filter dropping message: frame 'odom' at time 23.919 for reason 'discarding message because the queue is full'
+[INFO] [1796348814.562187185] [rviz2]: Trying to create a map of size 60 x 60 using 1 swatches
+[INFO] [1796348815.394746002] [rviz2]: Trying to create a map of size 384 x 384 using 1 swatches
+[INFO] [1796348818.239318426] [rviz]: Message Filter dropping message: frame 'odom' at time 25.119 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1796348820.314933833] [rviz_navigation_dialog_action_client]: NavigateToPose will be called using the BT Navigator's default behavior tree.
+[INFO] [1796348821.262186975] [rviz]: Message Filter dropping message: frame 'odom' at time 28.119 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1796348821.658248067] [rviz]: Message Filter dropping message: frame 'odom' at time 28.512 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1796348822.665905883] [rviz]: Message Filter dropping message: frame 'base_scan' at time 28.602 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1796348837.071979070] [rviz_navigation_dialog_action_client]: NavigateToPose will be called using the BT Navigator's default behavior tree.
+[INFO] [1796348843.119975672] [rviz_navigation_dialog_action_client]: NavigateToPose will be called using the BT Navigator's default behavior tree.
+[INFO] [1796348857.074053912] [rviz_navigation_dialog_action_client]: NavigateToPose will be called using the BT Navigator's default behavior tree.
+[INFO] [1796348985.464946315] [rviz_navigation_dialog_action_client]: NavigateToPose will be called using the BT Navigator's default behavior tree.
+[INFO] [1796348989.475762215] [rviz_navigation_dialog_action_client]: NavigateToPose will be called using the BT Navigator's default behavior tree.
+[INFO] [1796349002.842044729] [rviz_navigation_dialog_action_client]: NavigateToPose will be called using the BT Navigator's default behavior tree.
+[INFO] [1796349285.066122269] [rviz_navigation_dialog_action_client]: NavigateToPose will be called using the BT Navigator's default behavior tree.
+[INFO] [1796352526.721997094] [rviz_navigation_dialog_action_client]: NavigateToPose will be called using the BT Navigator's default behavior tree.
+[INFO] [1796352535.272032223] [rviz_navigation_dialog_action_client]: NavigateToPose will be called using the BT Navigator's default behavior tree.
+[INFO] [1796352542.142625482] [rviz_navigation_dialog_action_client]: NavigateToPose will be called using the BT Navigator's default behavior tree.
+[INFO] [1796352546.848539362] [rviz2]: Setting estimate pose: Frame:map, Position(-0.835074, -0.624471, 0), Orientation(0, 0, 0, 1) = Angle: 0
+[INFO] [1796352551.396039183] [rviz_navigation_dialog_action_client]: NavigateToPose will be called using the BT Navigator's default behavior tree.
+[INFO] [1796352570.729076620] [rviz_navigation_dialog_action_client]: NavigateToPose will be called using the BT Navigator's default behavior tree.
+[INFO] [1796352582.498878647] [rviz_navigation_dialog_action_client]: NavigateToPose will be called using the BT Navigator's default behavior tree.
+[INFO] [1796352588.796990347] [rviz_navigation_dialog_action_client]: NavigateToPose will be called using the BT Navigator's default behavior tree.
+[INFO] [1796352602.093045221] [rclcpp]: signal_handler(signum=2)

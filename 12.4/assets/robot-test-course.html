@@ -1,0 +1,50 @@
+<style>
+  #robot-test-course {
+    --course-edge: color-mix(in srgb, var(--foreground) 46%, var(--background));
+    --course-wall: color-mix(in srgb, var(--foreground) 29%, var(--background));
+    --course-path: var(--viz-series-1, var(--primary));
+    --course-box: var(--viz-series-2, var(--orange));
+    width: min(100%, 30rem);
+    margin: 0 auto;
+    color: var(--foreground);
+  }
+  #robot-test-course figcaption {
+    margin-block-end: calc(var(--font-size-base) * .5);
+    color: var(--muted-foreground);
+  }
+  #robot-test-course .course-floor {
+    position: relative;
+    aspect-ratio: 5 / 4;
+  }
+  #robot-test-course svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+  #robot-test-course .course-label {
+    position: absolute;
+    transform: translateX(-50%);
+    white-space: nowrap;
+  }
+</style>
+
+<figure id="robot-test-course" role="img" aria-label="约五米乘四米的场地俯视图。起点 A 和终点 B 分居纸箱隔墙两边，中间留一道门。临时障碍位于门后开阔处的原路线旁，留有绕行空间。">
+  <figcaption class="text-small">场地俯视示例 · 约 5 m × 4 m</figcaption>
+  <div class="course-floor" aria-hidden="true">
+    <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+      <rect x=".5" y=".5" width="99" height="99" fill="none" stroke="var(--course-edge)" stroke-width="1" vector-effect="non-scaling-stroke" />
+      <path d="M25 78 L52 57 L55 45 L73 28 L83 17" fill="none" stroke="var(--course-path)" stroke-width="2" vector-effect="non-scaling-stroke" />
+      <rect x=".5" y="51" width="39.5" height="6" fill="var(--course-wall)" />
+      <rect x="64" y="51" width="35.5" height="6" fill="var(--course-wall)" />
+      <rect x="69" y="23" width="8" height="10" fill="var(--background)" stroke="var(--course-box)" stroke-width="1.5" stroke-dasharray="4 2" vector-effect="non-scaling-stroke" />
+      <ellipse cx="25" cy="78" rx="1.35" ry="1.69" fill="var(--course-path)" />
+      <ellipse cx="83" cy="17" rx="1.35" ry="1.69" fill="var(--course-path)" />
+    </svg>
+    <span class="course-label" style="left:25%;top:82%">A 起点</span>
+    <span class="course-label" style="left:83%;top:7%">B 终点</span>
+    <span class="course-label" style="left:52%;top:62%">通道</span>
+    <span class="course-label" style="left:19%;top:41%">固定纸箱</span>
+    <span class="course-label" style="left:76%;top:36%">临时箱子</span>
+  </div>
+</figure>

@@ -1,0 +1,965 @@
+[INFO] [1796348781.315496828] [nav2_container]: Load Library: /opt/ros/lyrical/lib/libamcl_core.so
+[INFO] [1796348781.323815552] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>
+[INFO] [1796348781.323868492] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>
+[INFO] [1796348781.338891002] [amcl]: 
+	amcl lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796348781.339315358] [amcl]: Creating
+[INFO] [1796348781.383967052] [nav2_container]: Load Library: /opt/ros/lyrical/lib/libcontroller_server_core.so
+[INFO] [1796348781.386754348] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[INFO] [1796348781.386784868] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[INFO] [1796348781.396824063] [controller_server]: 
+	controller_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796348781.401270159] [controller_server]: Creating controller server
+[INFO] [1796348781.412358859] [local_costmap.local_costmap]: 
+	local_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796348781.412699335] [local_costmap.local_costmap]: Creating Costmap
+[INFO] [1796348781.413089748] [nav2_container]: Load Library: /opt/ros/lyrical/lib/libnav2_lifecycle_manager_core.so
+[INFO] [1796348781.414271881] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1796348781.414292764] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1796348781.424585203] [lifecycle_manager_nav2]: Creating
+[INFO] [1796348781.425367565] [lifecycle_manager_nav2]: [34m[1mCreating and initializing lifecycle publishers[0m[0m
+[INFO] [1796348781.425427140] [nav2_container]: Load Library: /opt/ros/lyrical/lib/libsmoother_server_core.so
+[INFO] [1796348781.427184277] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
+[INFO] [1796348781.427210048] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
+[INFO] [1796348781.427871305] [lifecycle_manager_nav2]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[INFO] [1796348781.439017415] [smoother_server]: 
+	smoother_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796348781.440728107] [smoother_server]: Creating smoother server
+[INFO] [1796348781.442269294] [nav2_container]: Load Library: /opt/ros/lyrical/lib/libplanner_server_core.so
+[INFO] [1796348781.443238133] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
+[INFO] [1796348781.443265720] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
+[INFO] [1796348781.452888382] [planner_server]: 
+	planner_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796348781.454138331] [planner_server]: Creating
+[INFO] [1796348781.464876986] [global_costmap.global_costmap]: 
+	global_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796348781.465119196] [global_costmap.global_costmap]: Creating Costmap
+[INFO] [1796348781.467004561] [nav2_container]: Load Library: /opt/ros/lyrical/lib/libroute_server_core.so
+[INFO] [1796348781.468710853] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_route::RouteServer>
+[INFO] [1796348781.468749825] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_route::RouteServer>
+[INFO] [1796348781.479886156] [route_server]: 
+	route_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796348781.481932576] [nav2_container]: Load Library: /opt/ros/lyrical/lib/libbehavior_server_core.so
+[INFO] [1796348781.483326957] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
+[INFO] [1796348781.483346023] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
+[INFO] [1796348781.494820387] [behavior_server]: 
+	behavior_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796348781.497989784] [nav2_container]: Load Library: /opt/ros/lyrical/lib/libbt_navigator_core.so
+[INFO] [1796348781.501407746] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
+[INFO] [1796348781.501440223] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
+[INFO] [1796348781.513893202] [bt_navigator]: 
+	bt_navigator lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796348781.515044675] [bt_navigator]: Creating
+[INFO] [1796348781.516817247] [nav2_container]: Load Library: /opt/ros/lyrical/lib/libwaypoint_follower_core.so
+[INFO] [1796348781.517930726] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>
+[INFO] [1796348781.517949234] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>
+[INFO] [1796348781.529193610] [waypoint_follower]: 
+	waypoint_follower lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796348781.530412760] [waypoint_follower]: Creating
+[INFO] [1796348781.532865935] [nav2_container]: Load Library: /opt/ros/lyrical/lib/libvelocity_smoother_core.so
+[INFO] [1796348781.534019224] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>
+[INFO] [1796348781.534042551] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>
+[INFO] [1796348781.546267498] [velocity_smoother]: 
+	velocity_smoother lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796348781.546533384] [nav2_container]: Load Library: /opt/ros/lyrical/lib/libmap_server_core.so
+[INFO] [1796348781.553466318] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::CostmapFilterInfoServer>
+[INFO] [1796348781.553508851] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapSaver>
+[INFO] [1796348781.553520096] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>
+[INFO] [1796348781.553531480] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>
+[INFO] [1796348781.567959012] [map_server]: 
+	map_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796348781.567997774] [map_server]: Creating
+[INFO] [1796348781.568216866] [nav2_container]: Load Library: /opt/ros/lyrical/lib/libcollision_monitor_core.so
+[INFO] [1796348781.571015546] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_collision_monitor::CollisionMonitor>
+[INFO] [1796348781.571096003] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_collision_monitor::CollisionMonitor>
+[INFO] [1796348781.593459809] [collision_monitor]: 
+	collision_monitor lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796348781.595627193] [nav2_container]: Load Library: /opt/ros/lyrical/lib/libopennav_docking_core.so
+[INFO] [1796348781.598445359] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<opennav_docking::DockingServer>
+[INFO] [1796348781.598479162] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<opennav_docking::DockingServer>
+[INFO] [1796348781.611989538] [docking_server]: 
+	docking_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796348781.612027672] [docking_server]: Creating docking_server
+[INFO] [1796348781.613847246] [nav2_container]: Load Library: /opt/ros/lyrical/lib/libopennav_following_core.so
+[INFO] [1796348781.615487259] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<opennav_following::FollowingServer>
+[INFO] [1796348781.615515824] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<opennav_following::FollowingServer>
+[INFO] [1796348781.628489121] [following_server]: 
+	following_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796348781.628530677] [following_server]: Creating following_server
+[INFO] [1796348781.697530298] [lifecycle_manager_nav2]: [34m[1mCreating and initializing lifecycle service servers[0m[0m
+[INFO] [1796348781.708688211] [lifecycle_manager_nav2]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1796348781.708739963] [lifecycle_manager_nav2]: [34m[1mConfiguring map_server[0m[0m
+[INFO] [1796348781.709006897] [map_server]: Configuring
+[INFO] [1796348781.709190789] [map_io]: Loading yaml file: /opt/ros/lyrical/share/nav2_bringup/maps/tb3_sandbox.yaml
+[INFO] [1796348781.709392071] [map_io]: resolution: 0.05
+[INFO] [1796348781.709403944] [map_io]: origin[0]: -10
+[INFO] [1796348781.709410230] [map_io]: origin[1]: -10
+[INFO] [1796348781.709416376] [map_io]: origin[2]: 0
+[INFO] [1796348781.709421544] [map_io]: free_thresh: 0.196
+[INFO] [1796348781.709427271] [map_io]: occupied_thresh: 0.65
+[INFO] [1796348781.709432998] [map_io]: mode: trinary
+[INFO] [1796348781.709439773] [map_io]: negate: 0
+[INFO] [1796348781.709594960] [map_io]: Loading image_file: /opt/ros/lyrical/share/nav2_bringup/maps/tb3_sandbox.pgm
+[INFO] [1796348781.712131665] [map_io]: Read map /opt/ros/lyrical/share/nav2_bringup/maps/tb3_sandbox.pgm: 384 X 384 map @ 0.05 m/cell
+[INFO] [1796348781.718157920] [lifecycle_manager_nav2]: [34m[1mConfiguring amcl[0m[0m
+[INFO] [1796348781.718299209] [amcl]: Configuring
+[INFO] [1796348781.719649590] [amcl]: initTransforms
+[INFO] [1796348781.726378657] [amcl]: initPubSub
+[INFO] [1796348781.731250296] [amcl]: Subscribed to map topic.
+[INFO] [1796348781.736232354] [lifecycle_manager_nav2]: [34m[1mConfiguring controller_server[0m[0m
+[INFO] [1796348781.736381954] [controller_server]: Configuring controller interface
+[INFO] [1796348781.736429586] [local_costmap.local_costmap]: Configuring
+[INFO] [1796348781.741130672] [local_costmap.local_costmap]: Using plugin "voxel_layer"
+[INFO] [1796348781.743602006] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[INFO] [1796348781.748324324] [local_costmap.local_costmap]: Initialized plugin "voxel_layer"
+[INFO] [1796348781.748360781] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[INFO] [1796348781.748957086] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1796348781.749011911] [local_costmap.local_costmap]: Using costmap filter "keepout_filter"
+[INFO] [1796348781.752827270] [local_costmap.local_costmap]: Initialized costmap filter "keepout_filter"
+[INFO] [1796348781.775145261] [controller_server]: Controller frequency set to 20.0000Hz
+[INFO] [1796348781.775176759] [controller_server]: getting progress checker plugins..
+[INFO] [1796348781.775253514] [controller_server]: getting goal checker plugins..
+[INFO] [1796348781.775297794] [controller_server]: getting controller plugins..
+[INFO] [1796348781.775365261] [controller_server]: getting path handler plugins..
+[INFO] [1796348781.775932442] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[INFO] [1796348781.775959121] [controller_server]: Controller Server has progress_checker  progress checkers available.
+[INFO] [1796348781.776321108] [controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[INFO] [1796348781.776339896] [controller_server]: Controller Server has general_goal_checker  goal checkers available.
+[INFO] [1796348781.776861331] [controller_server]: Created path handler : PathHandler of type nav2_controller::FeasiblePathHandler
+[INFO] [1796348781.776885915] [controller_server]: Controller Server has PathHandler  path handlers available.
+[INFO] [1796348781.777812080] [controller_server]: Created controller : FollowPath of type nav2_mppi_controller::MPPIController
+[INFO] [1796348781.779331686] [controller_server]: Loaded motion model plugin: mppi::DiffDriveMotionModel
+[INFO] [1796348781.779355921] [controller_server]: Controller period is equal to model dt. Control sequence shifting is ON
+[INFO] [1796348781.781500328] [controller_server]: ConstraintCritic instantiated with 1 power and 4.000000 weight.
+[INFO] [1796348781.781526030] [controller_server]: Critic loaded : mppi::critics::ConstraintCritic
+[INFO] [1796348781.781802811] [controller_server]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on circular cost.
+[INFO] [1796348781.781821388] [controller_server]: Critic loaded : mppi::critics::CostCritic
+[INFO] [1796348781.781943541] [controller_server]: GoalCritic instantiated with 1 power and 5.000000 weight.
+[INFO] [1796348781.781956531] [controller_server]: Critic loaded : mppi::critics::GoalCritic
+[INFO] [1796348781.782078125] [controller_server]: GoalAngleCritic instantiated with 1 power, 3.000000 weight, 0.500000 angular threshold and symmetric_yaw_tolerance disabled
+[INFO] [1796348781.782091395] [controller_server]: Critic loaded : mppi::critics::GoalAngleCritic
+[INFO] [1796348781.782317052] [controller_server]: ReferenceTrajectoryCritic instantiated with 1 power and 14.000000 weight
+[INFO] [1796348781.782333325] [controller_server]: Critic loaded : mppi::critics::PathAlignCritic
+[INFO] [1796348781.782467211] [controller_server]: Critic loaded : mppi::critics::PathFollowCritic
+[INFO] [1796348781.782699642] [controller_server]: PathAngleCritic instantiated with 1 power and 2.000000 weight. Mode set to: Forward Preference
+[INFO] [1796348781.782719058] [controller_server]: Critic loaded : mppi::critics::PathAngleCritic
+[INFO] [1796348781.782882766] [controller_server]: PreferForwardCritic instantiated with 1 power and 5.000000 weight.
+[INFO] [1796348781.782900227] [controller_server]: Critic loaded : mppi::critics::PreferForwardCritic
+[INFO] [1796348781.783986678] [controller_server]: Loaded trajectory validator plugin: mppi::DefaultOptimalTrajectoryValidator
+[INFO] [1796348781.786373922] [controller_server]: Optimizer reset
+[INFO] [1796348781.791782990] [MPPIController]: Configured MPPI Controller: FollowPath
+[INFO] [1796348781.791809739] [controller_server]: Controller Server has FollowPath  controllers available.
+[INFO] [1796348781.806970534] [lifecycle_manager_nav2]: [34m[1mConfiguring smoother_server[0m[0m
+[INFO] [1796348781.807217284] [smoother_server]: Configuring smoother server
+[INFO] [1796348781.812444903] [smoother_server]: Created smoother : simple_smoother of type nav2_smoother::SimpleSmoother
+[INFO] [1796348781.812775322] [smoother_server]: Created smoother : route_smoother of type nav2_smoother::SimpleSmoother
+[INFO] [1796348781.813004961] [smoother_server]: Smoother Server has simple_smoother route_smoother  smoothers available.
+[INFO] [1796348781.820700911] [lifecycle_manager_nav2]: [34m[1mConfiguring planner_server[0m[0m
+[INFO] [1796348781.820838638] [planner_server]: Configuring
+[INFO] [1796348781.820879984] [global_costmap.global_costmap]: Configuring
+[INFO] [1796348781.825957864] [global_costmap.global_costmap]: Using plugin "static_layer"
+[INFO] [1796348781.826360429] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[INFO] [1796348781.827427045] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[INFO] [1796348781.827447369] [global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[INFO] [1796348781.827721286] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[INFO] [1796348781.829483661] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[INFO] [1796348781.829505102] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[INFO] [1796348781.829792360] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1796348781.829808493] [global_costmap.global_costmap]: Using costmap filter "keepout_filter"
+[INFO] [1796348781.831033579] [global_costmap.global_costmap]: Initialized costmap filter "keepout_filter"
+[INFO] [1796348781.831052715] [global_costmap.global_costmap]: Using costmap filter "speed_filter"
+[INFO] [1796348781.832116328] [global_costmap.global_costmap]: Initialized costmap filter "speed_filter"
+[INFO] [1796348781.849590965] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner::NavfnPlanner
+[INFO] [1796348781.849632591] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[INFO] [1796348781.849879130] [planner_server]: Planner Server has GridBased  planners available.
+[INFO] [1796348781.864880967] [lifecycle_manager_nav2]: [34m[1mConfiguring route_server[0m[0m
+[INFO] [1796348781.865027983] [route_server]: Configuring
+[INFO] [1796348781.887813700] [route_server]: Created GraphFileLoader GeoJsonGraphFileLoader of type nav2_route::GeoJsonGraphFileLoader
+[INFO] [1796348781.887858399] [route_server]: Configuring geojson graph file loader
+[INFO] [1796348781.887873764] [route_server]: Loading graph file from /opt/ros/lyrical/share/nav2_bringup/graphs/turtlebot3_graph.geojson, by parser nav2_route::GeoJsonGraphFileLoader
+[INFO] [1796348781.890691580] [route_server]: Created edge cost function plugin DistanceScorer of type nav2_route::DistanceScorer
+[INFO] [1796348781.890726920] [route_server]: Configuring distance scorer.
+[INFO] [1796348781.890876101] [route_server]: Created edge cost function plugin CostmapScorer of type nav2_route::CostmapScorer
+[INFO] [1796348781.890897472] [route_server]: Configuring costmap scorer.
+[INFO] [1796348781.892776133] [route_server]: Created route operation AdjustSpeedLimit of type nav2_route::AdjustSpeedLimit
+[INFO] [1796348781.892800717] [route_server]: Configuring Adjust speed limit operation.
+[INFO] [1796348781.894086425] [route_server]: Created route operation ReroutingService of type nav2_route::ReroutingService
+[INFO] [1796348781.894112406] [route_server]: Configuring Rerouting service operation.
+[INFO] [1796348781.895762546] [route_server]: Created route operation CollisionMonitor of type nav2_route::CollisionMonitor
+[INFO] [1796348781.895828336] [route_server]: Using costmap topic: local_costmap/costmap_raw instead of server costmap topic: global_costmap/costmap_raw for CollisionMonitor.
+[INFO] [1796348781.898762159] [lifecycle_manager_nav2]: [34m[1mConfiguring behavior_server[0m[0m
+[INFO] [1796348781.898903378] [behavior_server]: Configuring
+[INFO] [1796348781.900727213] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors::Spin
+[INFO] [1796348781.901643670] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors::BackUp
+[INFO] [1796348781.902379588] [behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors::DriveOnHeading
+[INFO] [1796348781.903035258] [behavior_server]: Creating behavior plugin assisted_teleop of type nav2_behaviors::AssistedTeleop
+[INFO] [1796348781.904168223] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors::Wait
+[INFO] [1796348781.907648623] [behavior_server]: Configuring spin
+[INFO] [1796348781.916534320] [behavior_server]: Configuring backup
+[INFO] [1796348781.924791654] [behavior_server]: Configuring drive_on_heading
+[INFO] [1796348781.933141249] [behavior_server]: Configuring assisted_teleop
+[INFO] [1796348781.945269536] [behavior_server]: Configuring wait
+[INFO] [1796348781.952782851] [lifecycle_manager_nav2]: [34m[1mConfiguring velocity_smoother[0m[0m
+[INFO] [1796348781.952930216] [velocity_smoother]: Configuring velocity smoother
+[INFO] [1796348781.956756261] [lifecycle_manager_nav2]: [34m[1mConfiguring collision_monitor[0m[0m
+[INFO] [1796348781.956892731] [collision_monitor]: Configuring
+[INFO] [1796348781.959329703] [collision_monitor]: [scan]: Creating Scan
+[INFO] [1796348781.964742332] [collision_monitor]: [FootprintApproach]: Creating Polygon
+[INFO] [1796348781.964848700] [collision_monitor]: [FootprintApproach]: Polygon points are not defined. Using dynamic subscription instead.
+[INFO] [1796348781.965209500] [collision_monitor]: [FootprintApproach]: Making footprint subscriber on local_costmap/published_footprint topic
+[INFO] [1796348781.972573914] [collision_monitor]: Collision monitor is enabled at startup.
+[INFO] [1796348781.972901260] [lifecycle_manager_nav2]: [34m[1mConfiguring bt_navigator[0m[0m
+[INFO] [1796348781.973034448] [bt_navigator]: Configuring
+[INFO] [1796348781.976223261] [bt_navigator]: Creating navigator id navigate_to_pose of type nav2_bt_navigator::NavigateToPoseNavigator
+[INFO] [1796348781.977819972] [bt_navigator]: Error_code parameters were set to: assisted_teleop backup compute_path dock_robot drive_on_heading follow_object follow_path nav_thru_poses nav_to_pose route spin smoother undock_robot wait
+[INFO] [1796348781.993289536] [bt_navigator_navigate_to_pose_rclcpp_node]: 
+	bt_navigator_navigate_to_pose_rclcpp_node lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796348782.050392743] [bt_navigator]: Creating navigator id navigate_through_poses of type nav2_bt_navigator::NavigateThroughPosesNavigator
+[INFO] [1796348782.051836362] [bt_navigator]: Error_code parameters were set to: assisted_teleop backup compute_path dock_robot drive_on_heading follow_object follow_path nav_thru_poses nav_to_pose route spin smoother undock_robot wait
+[INFO] [1796348782.068016421] [bt_navigator_navigate_through_poses_rclcpp_node]: 
+	bt_navigator_navigate_through_poses_rclcpp_node lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796348782.077313832] [lifecycle_manager_nav2]: [34m[1mConfiguring waypoint_follower[0m[0m
+[INFO] [1796348782.077481940] [waypoint_follower]: Configuring
+[INFO] [1796348782.101214356] [waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint
+[INFO] [1796348782.101645975] [lifecycle_manager_nav2]: [34m[1mConfiguring docking_server[0m[0m
+[INFO] [1796348782.101807937] [docking_server]: Configuring docking_server
+[INFO] [1796348782.102173486] [docking_server]: Controller frequency set to 50.0000Hz
+[INFO] [1796348782.124920302] [docking_server]: Created charging dock plugin simple_charging_dock of type opennav_docking::SimpleChargingDock
+[WARN] [1796348782.129048201] [docking_server]: Dock database filepath nor dock parameters set. Docking actions can only be executed specifying the dock pose via the action request. Or update the dock database via the reload_database service.
+[INFO] [1796348782.129110429] [docking_server]: Docking Server has 1 dock types and 0 dock instances available.
+[INFO] [1796348782.131353591] [lifecycle_manager_nav2]: [34m[1mConfiguring following_server[0m[0m
+[INFO] [1796348782.131510106] [following_server]: Configuring following_server
+[INFO] [1796348782.132023160] [following_server]: Controller frequency set to 50.0000Hz
+[INFO] [1796348782.143557936] [lifecycle_manager_nav2]: [34m[1mActivating map_server[0m[0m
+[INFO] [1796348782.143716615] [map_server]: Activating
+[INFO] [1796348782.143918387] [map_server]: Creating bond (map_server) to lifecycle manager.
+[INFO] [1796348782.144056603] [amcl]: Received a 384 X 384 map @ 0.050 m/pix
+[INFO] [1796348782.144122463] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 384 X 384 at 0.050000 m/pix
+[WARN] [1796348782.144155847] [global_costmap.global_costmap]: StaticLayer: Costmap origin coordinates are not perfectly aligned with the resolution. This may cause misalignment aliasing between rolling and non-rolling costmaps.
+Map origin: (-10, -10) | Resolution: 0
+[INFO] [1796348782.399845397] [lifecycle_manager_nav2]: Server map_server connected with bond.
+[INFO] [1796348782.399896660] [lifecycle_manager_nav2]: [34m[1mActivating amcl[0m[0m
+[INFO] [1796348782.400225333] [amcl]: Activating
+[INFO] [1796348782.400273524] [amcl]: Creating bond (amcl) to lifecycle manager.
+[WARN] [1796348782.586624303] [amcl]: New subscription discovered on topic '/particle_cloud', requesting incompatible QoS. No messages will be sent to it. Last incompatible policy: RELIABILITY_QOS_POLICY
+[INFO] [1796348782.654530350] [lifecycle_manager_nav2]: Server amcl connected with bond.
+[INFO] [1796348782.654572185] [lifecycle_manager_nav2]: [34m[1mActivating controller_server[0m[0m
+[INFO] [1796348782.654879766] [controller_server]: Activating
+[INFO] [1796348782.654916083] [local_costmap.local_costmap]: Activating
+[INFO] [1796348782.654934382] [local_costmap.local_costmap]: Checking transform
+[INFO] [1796348782.654981455] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796348783.155046267] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796348783.655708083] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796348784.155133639] [local_costmap.local_costmap]: start
+[INFO] [1796348784.156395042] [local_costmap.local_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[INFO] [1796348784.253755042] [amcl]: createLaserObject
+[INFO] [1796348784.358515004] [MPPIController]: Activated MPPI Controller: FollowPath
+[INFO] [1796348784.359098877] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[INFO] [1796348784.614709995] [lifecycle_manager_nav2]: Server controller_server connected with bond.
+[INFO] [1796348784.614748687] [lifecycle_manager_nav2]: [34m[1mActivating smoother_server[0m[0m
+[INFO] [1796348784.615006332] [smoother_server]: Activating
+[INFO] [1796348784.615034408] [smoother_server]: Creating bond (smoother_server) to lifecycle manager.
+[INFO] [1796348784.872201171] [lifecycle_manager_nav2]: Server smoother_server connected with bond.
+[INFO] [1796348784.872241609] [lifecycle_manager_nav2]: [34m[1mActivating planner_server[0m[0m
+[INFO] [1796348784.872518250] [planner_server]: Activating
+[INFO] [1796348784.872566860] [global_costmap.global_costmap]: Activating
+[INFO] [1796348784.872582225] [global_costmap.global_costmap]: Checking transform
+[INFO] [1796348784.872598777] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796348785.372673717] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796348785.872685799] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1796348786.053901987] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1796348786.372671971] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796348786.872672669] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796348787.372674555] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796348787.872683844] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1796348788.069911005] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1796348788.372685240] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796348788.872671272] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796348789.372696764] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796348789.872690618] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1796348790.265767601] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1796348790.372673577] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796348790.872686078] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796348791.372694110] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796348791.872691945] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796348792.372669037] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1796348792.461759340] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1796348792.872675113] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796348793.155218006] [bt_navigator]: Action server is inactive. Rejecting the goal.
+[INFO] [1796348793.372671621] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796348793.872671830] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796348794.372667011] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1796348794.657930222] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1796348794.872692992] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796348795.372684890] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796348795.872686008] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796348796.372683633] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1796348796.854110812] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1796348796.872675252] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796348797.372685798] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796348797.872686496] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796348798.372687195] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1796348798.869801912] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1796348798.872670503] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796348799.372673087] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796348799.872674553] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796348800.372669874] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796348800.872672737] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1796348801.065886400] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1796348801.372683912] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796348801.872674902] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796348802.042102581] [bt_navigator]: Action server is inactive. Rejecting the goal.
+[INFO] [1796348802.372686007] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796348802.872667778] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1796348803.261777148] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1796348803.372670362] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796348803.872688521] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796348804.372671969] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796348804.872669524] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796348805.372674343] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1796348805.458010119] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1796348805.872694597] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796348806.372686146] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796348806.872671759] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796348807.372672457] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1796348807.653740302] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1796348807.872671968] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796348808.372681257] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796348808.872670641] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796348809.372693759] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1796348809.669926577] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1796348809.872670851] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796348810.372671968] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796348810.872668127] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796348811.372669244] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1796348811.865909167] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1796348811.872674063] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796348812.372672806] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796348812.872686704] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796348813.120908685] [amcl]: initialPoseReceived
+[WARN] [1796348813.121015891] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 29.082000 but the latest data is at time 29.052000, when looking up transform from frame [base_footprint] to frame [odom])
+[INFO] [1796348813.121038380] [amcl]: Setting pose (29.082000): -0.005 0.048 0.000
+[INFO] [1796348813.372690266] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Lookup would require extrapolation at time 29.304000, but only time 30.202000 is in the buffer, when looking up transform from frame [base_link] to frame [map]
+[INFO] [1796348813.872692082] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Lookup would require extrapolation into the past.  Requested time 29.808000 but the earliest data is at time 30.202000, when looking up transform from frame [base_link] to frame [map]
+[INFO] [1796348814.372762831] [global_costmap.global_costmap]: start
+[INFO] [1796348814.374053638] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[INFO] [1796348814.375398222] [global_costmap.global_costmap]: SpeedFilter: Subscribing to "/speed_costmap_filter_info" topic for filter info...
+[INFO] [1796348815.378215759] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[INFO] [1796348815.381182826] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[INFO] [1796348815.637362242] [lifecycle_manager_nav2]: Server planner_server connected with bond.
+[INFO] [1796348815.637407011] [lifecycle_manager_nav2]: [34m[1mActivating route_server[0m[0m
+[INFO] [1796348815.637732471] [route_server]: Activating
+[INFO] [1796348815.638037398] [route_server]: Creating bond (route_server) to lifecycle manager.
+[INFO] [1796348815.894856002] [lifecycle_manager_nav2]: Server route_server connected with bond.
+[INFO] [1796348815.894910129] [lifecycle_manager_nav2]: [34m[1mActivating behavior_server[0m[0m
+[INFO] [1796348815.895297748] [behavior_server]: Activating
+[INFO] [1796348815.895329177] [behavior_server]: Activating spin
+[INFO] [1796348815.895357323] [behavior_server]: Activating backup
+[INFO] [1796348815.895376389] [behavior_server]: Activating drive_on_heading
+[INFO] [1796348815.895395107] [behavior_server]: Activating assisted_teleop
+[INFO] [1796348815.895412078] [behavior_server]: Activating wait
+[INFO] [1796348815.895429469] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[INFO] [1796348816.152201349] [lifecycle_manager_nav2]: Server behavior_server connected with bond.
+[INFO] [1796348816.152258549] [lifecycle_manager_nav2]: [34m[1mActivating velocity_smoother[0m[0m
+[INFO] [1796348816.152699806] [velocity_smoother]: Activating
+[INFO] [1796348816.152769019] [velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.
+[INFO] [1796348816.409579870] [lifecycle_manager_nav2]: Server velocity_smoother connected with bond.
+[INFO] [1796348816.409620309] [lifecycle_manager_nav2]: [34m[1mActivating collision_monitor[0m[0m
+[INFO] [1796348816.409943953] [collision_monitor]: Activating
+[INFO] [1796348816.410017007] [collision_monitor]: Creating bond (collision_monitor) to lifecycle manager.
+[INFO] [1796348816.667994487] [lifecycle_manager_nav2]: Server collision_monitor connected with bond.
+[INFO] [1796348816.668050779] [lifecycle_manager_nav2]: [34m[1mActivating bt_navigator[0m[0m
+[INFO] [1796348816.668487637] [bt_navigator]: Activating
+[INFO] [1796348816.727187765] [bt_navigator]: Created BT from ID: NavigateToPoseWReplanningAndRecovery
+[INFO] [1796348816.789232242] [bt_navigator]: Created BT from ID: NavigateThroughPosesWReplanningAndRecovery
+[INFO] [1796348816.790370306] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[INFO] [1796348817.049159063] [lifecycle_manager_nav2]: Server bt_navigator connected with bond.
+[INFO] [1796348817.049226390] [lifecycle_manager_nav2]: [34m[1mActivating waypoint_follower[0m[0m
+[INFO] [1796348817.049799577] [waypoint_follower]: Activating
+[INFO] [1796348817.049901615] [waypoint_follower]: Creating bond (waypoint_follower) to lifecycle manager.
+[INFO] [1796348817.308246880] [lifecycle_manager_nav2]: Server waypoint_follower connected with bond.
+[INFO] [1796348817.308291788] [lifecycle_manager_nav2]: [34m[1mActivating docking_server[0m[0m
+[INFO] [1796348817.308688067] [docking_server]: Activating docking_server
+[INFO] [1796348817.321506875] [docking_server]: Creating bond (docking_server) to lifecycle manager.
+[INFO] [1796348817.580257428] [lifecycle_manager_nav2]: Server docking_server connected with bond.
+[INFO] [1796348817.580307155] [lifecycle_manager_nav2]: [34m[1mActivating following_server[0m[0m
+[INFO] [1796348817.580731581] [following_server]: Activating following_server
+[INFO] [1796348817.583067632] [following_server]: Creating bond (following_server) to lifecycle manager.
+[INFO] [1796348817.842360643] [lifecycle_manager_nav2]: Server following_server connected with bond.
+[INFO] [1796348817.842400173] [lifecycle_manager_nav2]: [34m[1mManaged nodes are active[0m[0m
+[INFO] [1796348817.842448154] [lifecycle_manager_nav2]: [34m[1mCreating bond timer...[0m[0m
+[INFO] [1796348820.315148525] [bt_navigator]: Begin navigating from current location (-0.00, 0.06) to (-7.58, 6.47)
+[INFO] [1796348820.316791261] [planner_server]: Computing path to goal.
+[WARN] [1796348820.318734874] [planner_server]: GridBasedplugin failed to plan from (-0.00, 0.06) [q: 0.00, 0.00, -0.00, 1.00] (yaw: -0.01) to (-7.58, 6.47) [q: 0.00, 0.00, 0.91, 0.42] (yaw: 2.29): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796348820.318766582] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (-0.00, 0.06) [q: 0.00, 0.00, -0.00, 1.00] (yaw: -0.01) to (-7.58, 6.47) [q: 0.00, 0.00, 0.91, 0.42] (yaw: 2.29): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796348820.335425264] [global_costmap.global_costmap]: Received request to clear entirely for all layers in global_costmap
+[INFO] [1796348820.335471569] [global_costmap.global_costmap]: Clearing all layers in costmap: global_costmap
+[INFO] [1796348820.336557112] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[INFO] [1796348820.339892172] [global_costmap.global_costmap]: SpeedFilter: Subscribing to "/speed_costmap_filter_info" topic for filter info...
+[WARN] [1796348820.343489208] [bt_navigator_navigate_to_pose_rclcpp_node]: Path is empty
+[INFO] [1796348820.343837716] [planner_server]: Computing path to goal.
+[WARN] [1796348820.374454666] [planner_server]: GridBasedplugin failed to plan from (-0.00, 0.06) [q: 0.00, 0.00, -0.00, 1.00] (yaw: -0.01) to (-7.58, 6.47) [q: 0.00, 0.00, 0.91, 0.42] (yaw: 2.29): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796348820.374502577] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (-0.00, 0.06) [q: 0.00, 0.00, -0.00, 1.00] (yaw: -0.01) to (-7.58, 6.47) [q: 0.00, 0.00, 0.91, 0.42] (yaw: 2.29): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796348820.395520821] [local_costmap.local_costmap]: Received request to clear entirely for all layers in local_costmap
+[INFO] [1796348820.395572294] [local_costmap.local_costmap]: Clearing all layers in costmap: local_costmap
+[INFO] [1796348820.397104472] [local_costmap.local_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[INFO] [1796348820.399310408] [global_costmap.global_costmap]: Received request to clear entirely for all layers in global_costmap
+[INFO] [1796348820.399350358] [global_costmap.global_costmap]: Clearing all layers in costmap: global_costmap
+[INFO] [1796348820.400632015] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[INFO] [1796348820.404257476] [global_costmap.global_costmap]: SpeedFilter: Subscribing to "/speed_costmap_filter_info" topic for filter info...
+[WARN] [1796348820.408199178] [bt_navigator_navigate_to_pose_rclcpp_node]: Path is empty
+[INFO] [1796348820.408452492] [planner_server]: Computing path to goal.
+[WARN] [1796348821.379469269] [planner_server]: GridBasedplugin failed to plan from (-0.00, 0.06) [q: 0.00, 0.00, -0.00, 1.00] (yaw: -0.01) to (-7.58, 6.47) [q: 0.00, 0.00, 0.91, 0.42] (yaw: 2.29): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796348821.379594774] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (-0.00, 0.06) [q: 0.00, 0.00, -0.00, 1.00] (yaw: -0.01) to (-7.58, 6.47) [q: 0.00, 0.00, 0.91, 0.42] (yaw: 2.29): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796348821.393961614] [global_costmap.global_costmap]: Received request to clear entirely for all layers in global_costmap
+[INFO] [1796348821.393999189] [global_costmap.global_costmap]: Clearing all layers in costmap: global_costmap
+[INFO] [1796348821.394920255] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[INFO] [1796348821.398331722] [global_costmap.global_costmap]: SpeedFilter: Subscribing to "/speed_costmap_filter_info" topic for filter info...
+[WARN] [1796348821.400894339] [bt_navigator_navigate_to_pose_rclcpp_node]: Path is empty
+[INFO] [1796348821.401126980] [planner_server]: Computing path to goal.
+[WARN] [1796348822.381605784] [planner_server]: GridBasedplugin failed to plan from (-0.00, 0.06) [q: 0.00, 0.00, -0.00, 1.00] (yaw: -0.01) to (-7.58, 6.47) [q: 0.00, 0.00, 0.91, 0.42] (yaw: 2.29): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796348822.381660888] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (-0.00, 0.06) [q: 0.00, 0.00, -0.00, 1.00] (yaw: -0.01) to (-7.58, 6.47) [q: 0.00, 0.00, 0.91, 0.42] (yaw: 2.29): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796348822.396499576] [behavior_server]: Running spin
+[INFO] [1796348822.396596236] [behavior_server]: Turning 1.57 for spin behavior.
+[INFO] [1796348824.297583652] [behavior_server]: spin completed successfully
+[WARN] [1796348824.315997166] [bt_navigator_navigate_to_pose_rclcpp_node]: Path is empty
+[INFO] [1796348824.316300626] [planner_server]: Computing path to goal.
+[WARN] [1796348824.316772613] [planner_server]: GridBasedplugin failed to plan from (0.04, 0.08) [q: 0.00, 0.00, 0.72, 0.70] (yaw: 1.60) to (-7.58, 6.47) [q: 0.00, 0.00, 0.91, 0.42] (yaw: 2.29): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796348824.316792448] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (0.04, 0.08) [q: 0.00, 0.00, 0.72, 0.70] (yaw: 1.60) to (-7.58, 6.47) [q: 0.00, 0.00, 0.91, 0.42] (yaw: 2.29): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796348824.334668114] [global_costmap.global_costmap]: Received request to clear entirely for all layers in global_costmap
+[INFO] [1796348824.334737466] [global_costmap.global_costmap]: Clearing all layers in costmap: global_costmap
+[INFO] [1796348824.336741981] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[INFO] [1796348824.341335442] [global_costmap.global_costmap]: SpeedFilter: Subscribing to "/speed_costmap_filter_info" topic for filter info...
+[WARN] [1796348824.344701791] [bt_navigator_navigate_to_pose_rclcpp_node]: Path is empty
+[INFO] [1796348824.344953220] [planner_server]: Computing path to goal.
+[WARN] [1796348824.385642889] [planner_server]: GridBasedplugin failed to plan from (0.04, 0.08) [q: 0.00, 0.00, 0.73, 0.68] (yaw: 1.65) to (-7.58, 6.47) [q: 0.00, 0.00, 0.91, 0.42] (yaw: 2.29): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796348824.385698413] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (0.04, 0.08) [q: 0.00, 0.00, 0.73, 0.68] (yaw: 1.65) to (-7.58, 6.47) [q: 0.00, 0.00, 0.91, 0.42] (yaw: 2.29): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796348824.406562936] [behavior_server]: Running wait
+[INFO] [1796348829.406433240] [behavior_server]: wait completed successfully
+[WARN] [1796348829.425335573] [bt_navigator_navigate_to_pose_rclcpp_node]: Path is empty
+[INFO] [1796348829.425656074] [planner_server]: Computing path to goal.
+[WARN] [1796348829.426093001] [planner_server]: GridBasedplugin failed to plan from (0.05, 0.10) [q: 0.00, 0.00, 0.76, 0.65] (yaw: 1.73) to (-7.58, 6.47) [q: 0.00, 0.00, 0.91, 0.42] (yaw: 2.29): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796348829.426113884] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (0.05, 0.10) [q: 0.00, 0.00, 0.76, 0.65] (yaw: 1.73) to (-7.58, 6.47) [q: 0.00, 0.00, 0.91, 0.42] (yaw: 2.29): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796348829.446135493] [global_costmap.global_costmap]: Received request to clear entirely for all layers in global_costmap
+[INFO] [1796348829.446178864] [global_costmap.global_costmap]: Clearing all layers in costmap: global_costmap
+[INFO] [1796348829.447373499] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[INFO] [1796348829.450009588] [global_costmap.global_costmap]: SpeedFilter: Subscribing to "/speed_costmap_filter_info" topic for filter info...
+[WARN] [1796348829.452944319] [bt_navigator_navigate_to_pose_rclcpp_node]: Path is empty
+[INFO] [1796348829.453189951] [planner_server]: Computing path to goal.
+[WARN] [1796348830.383657789] [planner_server]: GridBasedplugin failed to plan from (0.05, 0.10) [q: 0.00, 0.00, 0.76, 0.65] (yaw: 1.73) to (-7.58, 6.47) [q: 0.00, 0.00, 0.91, 0.42] (yaw: 2.29): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796348830.383737269] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (0.05, 0.10) [q: 0.00, 0.00, 0.76, 0.65] (yaw: 1.73) to (-7.58, 6.47) [q: 0.00, 0.00, 0.91, 0.42] (yaw: 2.29): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796348830.394188737] [behavior_server]: Running backup
+[INFO] [1796348832.595601207] [behavior_server]: backup completed successfully
+[WARN] [1796348832.613622352] [bt_navigator]: NavigateToPoseNavigator::goalCompleted error 208:GridBasedplugin failed to plan from (0.05, 0.10) [q: 0.00, 0.00, 0.76, 0.65] (yaw: 1.73) to (-7.58, 6.47) [q: 0.00, 0.00, 0.91, 0.42] (yaw: 2.29): "Failed to create plan with tolerance of: 0.500000".
+[WARN] [1796348832.613668587] [bt_navigator]: [navigate_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (0.05, 0.10) [q: 0.00, 0.00, 0.76, 0.65] (yaw: 1.73) to (-7.58, 6.47) [q: 0.00, 0.00, 0.91, 0.42] (yaw: 2.29): "Failed to create plan with tolerance of: 0.500000"'.
+[ERROR] [1796348832.613904231] [bt_navigator]: Goal failed error_code:208 error_msg:'GridBasedplugin failed to plan from (0.05, 0.10) [q: 0.00, 0.00, 0.76, 0.65] (yaw: 1.73) to (-7.58, 6.47) [q: 0.00, 0.00, 0.91, 0.42] (yaw: 2.29): "Failed to create plan with tolerance of: 0.500000"'
+[INFO] [1796348837.072186359] [bt_navigator]: Begin navigating from current location (0.08, -0.21) to (5.69, -2.95)
+[INFO] [1796348837.073206181] [planner_server]: Computing path to goal.
+[WARN] [1796348837.073704638] [planner_server]: GridBasedplugin failed to plan from (0.08, -0.21) [q: 0.00, 0.00, 0.74, 0.67] (yaw: 1.66) to (5.69, -2.95) [q: 0.00, 0.00, -0.34, 0.94] (yaw: -0.69): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796348837.073728873] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (0.08, -0.21) [q: 0.00, 0.00, 0.74, 0.67] (yaw: 1.66) to (5.69, -2.95) [q: 0.00, 0.00, -0.34, 0.94] (yaw: -0.69): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796348837.093388704] [global_costmap.global_costmap]: Received request to clear entirely for all layers in global_costmap
+[INFO] [1796348837.093434869] [global_costmap.global_costmap]: Clearing all layers in costmap: global_costmap
+[INFO] [1796348837.094541015] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[INFO] [1796348837.099388070] [global_costmap.global_costmap]: SpeedFilter: Subscribing to "/speed_costmap_filter_info" topic for filter info...
+[WARN] [1796348837.101699677] [bt_navigator_navigate_to_pose_rclcpp_node]: Path is empty
+[INFO] [1796348837.101975759] [planner_server]: Computing path to goal.
+[WARN] [1796348837.382818017] [planner_server]: GridBasedplugin failed to plan from (0.08, -0.21) [q: 0.00, 0.00, 0.74, 0.67] (yaw: 1.66) to (5.69, -2.95) [q: 0.00, 0.00, -0.34, 0.94] (yaw: -0.69): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796348837.382862925] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (0.08, -0.21) [q: 0.00, 0.00, 0.74, 0.67] (yaw: 1.66) to (5.69, -2.95) [q: 0.00, 0.00, -0.34, 0.94] (yaw: -0.69): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796348837.393301263] [local_costmap.local_costmap]: Received request to clear entirely for all layers in local_costmap
+[INFO] [1796348837.393337441] [local_costmap.local_costmap]: Clearing all layers in costmap: local_costmap
+[INFO] [1796348837.394696273] [local_costmap.local_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[INFO] [1796348837.396610901] [global_costmap.global_costmap]: Received request to clear entirely for all layers in global_costmap
+[INFO] [1796348837.396644285] [global_costmap.global_costmap]: Clearing all layers in costmap: global_costmap
+[INFO] [1796348837.397555784] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[INFO] [1796348837.400271981] [global_costmap.global_costmap]: SpeedFilter: Subscribing to "/speed_costmap_filter_info" topic for filter info...
+[WARN] [1796348837.404048718] [bt_navigator_navigate_to_pose_rclcpp_node]: Path is empty
+[INFO] [1796348837.404325918] [planner_server]: Computing path to goal.
+[WARN] [1796348838.374814556] [planner_server]: GridBasedplugin failed to plan from (0.08, -0.21) [q: 0.00, 0.00, 0.74, 0.67] (yaw: 1.66) to (5.69, -2.95) [q: 0.00, 0.00, -0.34, 0.94] (yaw: -0.69): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796348838.374864283] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (0.08, -0.21) [q: 0.00, 0.00, 0.74, 0.67] (yaw: 1.66) to (5.69, -2.95) [q: 0.00, 0.00, -0.34, 0.94] (yaw: -0.69): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796348838.392055085] [global_costmap.global_costmap]: Received request to clear entirely for all layers in global_costmap
+[INFO] [1796348838.392105231] [global_costmap.global_costmap]: Clearing all layers in costmap: global_costmap
+[INFO] [1796348838.393391148] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[INFO] [1796348838.396958920] [global_costmap.global_costmap]: SpeedFilter: Subscribing to "/speed_costmap_filter_info" topic for filter info...
+[WARN] [1796348838.399532502] [bt_navigator_navigate_to_pose_rclcpp_node]: Path is empty
+[INFO] [1796348838.399790565] [planner_server]: Computing path to goal.
+[WARN] [1796348839.380329083] [planner_server]: GridBasedplugin failed to plan from (0.08, -0.21) [q: 0.00, 0.00, 0.74, 0.67] (yaw: 1.66) to (5.69, -2.95) [q: 0.00, 0.00, -0.34, 0.94] (yaw: -0.69): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796348839.380381045] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (0.08, -0.21) [q: 0.00, 0.00, 0.74, 0.67] (yaw: 1.66) to (5.69, -2.95) [q: 0.00, 0.00, -0.34, 0.94] (yaw: -0.69): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796348839.394214437] [behavior_server]: Running spin
+[INFO] [1796348839.394296361] [behavior_server]: Turning 1.57 for spin behavior.
+[INFO] [1796348841.295493440] [behavior_server]: spin completed successfully
+[WARN] [1796348841.314434605] [bt_navigator_navigate_to_pose_rclcpp_node]: Path is empty
+[INFO] [1796348841.314687710] [planner_server]: Computing path to goal.
+[WARN] [1796348841.315157811] [planner_server]: GridBasedplugin failed to plan from (-0.01, -0.20) [q: 0.00, 0.00, 0.99, -0.10] (yaw: -2.93) to (5.69, -2.95) [q: 0.00, 0.00, -0.34, 0.94] (yaw: -0.69): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796348841.315178414] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (-0.01, -0.20) [q: 0.00, 0.00, 0.99, -0.10] (yaw: -2.93) to (5.69, -2.95) [q: 0.00, 0.00, -0.34, 0.94] (yaw: -0.69): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796348841.332503102] [global_costmap.global_costmap]: Received request to clear entirely for all layers in global_costmap
+[INFO] [1796348841.332540188] [global_costmap.global_costmap]: Clearing all layers in costmap: global_costmap
+[INFO] [1796348841.333629083] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[INFO] [1796348841.336513039] [global_costmap.global_costmap]: SpeedFilter: Subscribing to "/speed_costmap_filter_info" topic for filter info...
+[WARN] [1796348841.339269395] [bt_navigator_navigate_to_pose_rclcpp_node]: Path is empty
+[INFO] [1796348841.339531300] [planner_server]: Computing path to goal.
+[WARN] [1796348841.380500124] [planner_server]: GridBasedplugin failed to plan from (-0.01, -0.20) [q: 0.00, 0.00, 0.99, -0.12] (yaw: -2.91) to (5.69, -2.95) [q: 0.00, 0.00, -0.34, 0.94] (yaw: -0.69): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796348841.380571153] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (-0.01, -0.20) [q: 0.00, 0.00, 0.99, -0.12] (yaw: -2.91) to (5.69, -2.95) [q: 0.00, 0.00, -0.34, 0.94] (yaw: -0.69): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796348841.392092240] [behavior_server]: Running wait
+[INFO] [1796348843.120144548] [bt_navigator]: Begin navigating from current location (-0.10, -0.24) to (5.63, -4.08)
+[ERROR] [1796348843.120186313] [NavigatorMutex]: Major error! Navigation requested while another navigation task is in progress! This likely occurred from an incorrectimplementation of a navigator plugin.
+[INFO] [1796348843.123096460] [bt_navigator]: Received goal preemption request
+[INFO] [1796348843.123330079] [bt_navigator]: Begin navigating from current location (-0.10, -0.24) to (5.63, -4.08)
+[INFO] [1796348846.392563459] [behavior_server]: wait completed successfully
+[INFO] [1796348846.402447955] [planner_server]: Computing path to goal.
+[WARN] [1796348846.403126882] [planner_server]: GridBasedplugin failed to plan from (-0.10, -0.24) [q: 0.00, 0.00, 0.99, -0.17] (yaw: -2.81) to (5.63, -4.08) [q: 0.00, 0.00, -0.36, 0.93] (yaw: -0.74): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796348846.403161663] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (-0.10, -0.24) [q: 0.00, 0.00, 0.99, -0.17] (yaw: -2.81) to (5.63, -4.08) [q: 0.00, 0.00, -0.36, 0.93] (yaw: -0.74): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796348846.423152751] [global_costmap.global_costmap]: Received request to clear entirely for all layers in global_costmap
+[INFO] [1796348846.423189418] [global_costmap.global_costmap]: Clearing all layers in costmap: global_costmap
+[INFO] [1796348846.424322593] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[INFO] [1796348846.427087609] [global_costmap.global_costmap]: SpeedFilter: Subscribing to "/speed_costmap_filter_info" topic for filter info...
+[WARN] [1796348846.430014587] [bt_navigator_navigate_to_pose_rclcpp_node]: Path is empty
+[INFO] [1796348846.430259451] [planner_server]: Computing path to goal.
+[WARN] [1796348847.380964289] [planner_server]: GridBasedplugin failed to plan from (-0.10, -0.24) [q: 0.00, 0.00, 0.99, -0.17] (yaw: -2.81) to (5.63, -4.08) [q: 0.00, 0.00, -0.36, 0.93] (yaw: -0.74): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796348847.381017298] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (-0.10, -0.24) [q: 0.00, 0.00, 0.99, -0.17] (yaw: -2.81) to (5.63, -4.08) [q: 0.00, 0.00, -0.36, 0.93] (yaw: -0.74): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796348847.392534125] [behavior_server]: Running backup
+[INFO] [1796348849.593963287] [behavior_server]: backup completed successfully
+[WARN] [1796348849.611562800] [bt_navigator]: NavigateToPoseNavigator::goalCompleted error 208:GridBasedplugin failed to plan from (-0.10, -0.24) [q: 0.00, 0.00, 0.99, -0.17] (yaw: -2.81) to (5.63, -4.08) [q: 0.00, 0.00, -0.36, 0.93] (yaw: -0.74): "Failed to create plan with tolerance of: 0.500000".
+[WARN] [1796348849.611604635] [bt_navigator]: [navigate_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (-0.10, -0.24) [q: 0.00, 0.00, 0.99, -0.17] (yaw: -2.81) to (5.63, -4.08) [q: 0.00, 0.00, -0.36, 0.93] (yaw: -0.74): "Failed to create plan with tolerance of: 0.500000"'.
+[ERROR] [1796348849.611778261] [bt_navigator]: Goal failed error_code:208 error_msg:'GridBasedplugin failed to plan from (-0.10, -0.24) [q: 0.00, 0.00, 0.99, -0.17] (yaw: -2.81) to (5.63, -4.08) [q: 0.00, 0.00, -0.36, 0.93] (yaw: -0.74): "Failed to create plan with tolerance of: 0.500000"'
+[INFO] [1796348857.074400953] [bt_navigator]: Begin navigating from current location (0.10, -0.15) to (5.31, -6.55)
+[INFO] [1796348857.075597823] [planner_server]: Computing path to goal.
+[WARN] [1796348857.076476217] [planner_server]: GridBasedplugin failed to plan from (0.10, -0.15) [q: 0.00, 0.00, 0.99, -0.15] (yaw: -2.84) to (5.31, -6.55) [q: 0.00, 0.00, 0.39, 0.92] (yaw: 0.80): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796348857.076552414] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (0.10, -0.15) [q: 0.00, 0.00, 0.99, -0.15] (yaw: -2.84) to (5.31, -6.55) [q: 0.00, 0.00, 0.39, 0.92] (yaw: 0.80): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796348857.094785108] [global_costmap.global_costmap]: Received request to clear entirely for all layers in global_costmap
+[INFO] [1796348857.094832950] [global_costmap.global_costmap]: Clearing all layers in costmap: global_costmap
+[INFO] [1796348857.096012988] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[INFO] [1796348857.100674544] [global_costmap.global_costmap]: SpeedFilter: Subscribing to "/speed_costmap_filter_info" topic for filter info...
+[WARN] [1796348857.103381941] [bt_navigator_navigate_to_pose_rclcpp_node]: Path is empty
+[INFO] [1796348857.103641960] [planner_server]: Computing path to goal.
+[WARN] [1796348857.384405507] [planner_server]: GridBasedplugin failed to plan from (0.10, -0.15) [q: 0.00, 0.00, 0.99, -0.15] (yaw: -2.84) to (5.31, -6.55) [q: 0.00, 0.00, 0.39, 0.92] (yaw: 0.80): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796348857.384518440] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (0.10, -0.15) [q: 0.00, 0.00, 0.99, -0.15] (yaw: -2.84) to (5.31, -6.55) [q: 0.00, 0.00, 0.39, 0.92] (yaw: 0.80): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796348857.394292238] [local_costmap.local_costmap]: Received request to clear entirely for all layers in local_costmap
+[INFO] [1796348857.394330302] [local_costmap.local_costmap]: Clearing all layers in costmap: local_costmap
+[INFO] [1796348857.395474931] [local_costmap.local_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[INFO] [1796348857.397143299] [global_costmap.global_costmap]: Received request to clear entirely for all layers in global_costmap
+[INFO] [1796348857.397182829] [global_costmap.global_costmap]: Clearing all layers in costmap: global_costmap
+[INFO] [1796348857.398531953] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[INFO] [1796348857.401840824] [global_costmap.global_costmap]: SpeedFilter: Subscribing to "/speed_costmap_filter_info" topic for filter info...
+[WARN] [1796348857.405131884] [bt_navigator_navigate_to_pose_rclcpp_node]: Path is empty
+[INFO] [1796348857.405481789] [planner_server]: Computing path to goal.
+[WARN] [1796348858.386287660] [planner_server]: GridBasedplugin failed to plan from (0.10, -0.15) [q: 0.00, 0.00, 0.99, -0.15] (yaw: -2.84) to (5.31, -6.55) [q: 0.00, 0.00, 0.39, 0.92] (yaw: 0.80): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796348858.386349260] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (0.10, -0.15) [q: 0.00, 0.00, 0.99, -0.15] (yaw: -2.84) to (5.31, -6.55) [q: 0.00, 0.00, 0.39, 0.92] (yaw: 0.80): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796348858.405720157] [global_costmap.global_costmap]: Received request to clear entirely for all layers in global_costmap
+[INFO] [1796348858.405831135] [global_costmap.global_costmap]: Clearing all layers in costmap: global_costmap
+[INFO] [1796348858.408542304] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[INFO] [1796348858.419517232] [global_costmap.global_costmap]: SpeedFilter: Subscribing to "/speed_costmap_filter_info" topic for filter info...
+[WARN] [1796348858.424229633] [bt_navigator_navigate_to_pose_rclcpp_node]: Path is empty
+[INFO] [1796348858.424586591] [planner_server]: Computing path to goal.
+[WARN] [1796348859.375136871] [planner_server]: GridBasedplugin failed to plan from (0.10, -0.15) [q: 0.00, 0.00, 0.99, -0.15] (yaw: -2.84) to (5.31, -6.55) [q: 0.00, 0.00, 0.39, 0.92] (yaw: 0.80): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796348859.375181360] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (0.10, -0.15) [q: 0.00, 0.00, 0.99, -0.15] (yaw: -2.84) to (5.31, -6.55) [q: 0.00, 0.00, 0.39, 0.92] (yaw: 0.80): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796348859.395643876] [behavior_server]: Running spin
+[INFO] [1796348859.395744518] [behavior_server]: Turning 1.57 for spin behavior.
+[INFO] [1796348861.296586105] [behavior_server]: spin completed successfully
+[WARN] [1796348861.315555625] [bt_navigator_navigate_to_pose_rclcpp_node]: Path is empty
+[INFO] [1796348861.315990247] [planner_server]: Computing path to goal.
+[WARN] [1796348861.317092482] [planner_server]: GridBasedplugin failed to plan from (0.10, -0.18) [q: 0.00, 0.00, -0.60, 0.80] (yaw: -1.29) to (5.31, -6.55) [q: 0.00, 0.00, 0.39, 0.92] (yaw: 0.80): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796348861.317125936] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (0.10, -0.18) [q: 0.00, 0.00, -0.60, 0.80] (yaw: -1.29) to (5.31, -6.55) [q: 0.00, 0.00, 0.39, 0.92] (yaw: 0.80): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796348861.333312071] [global_costmap.global_costmap]: Received request to clear entirely for all layers in global_costmap
+[INFO] [1796348861.333359843] [global_costmap.global_costmap]: Clearing all layers in costmap: global_costmap
+[INFO] [1796348861.334348307] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[INFO] [1796348861.337359164] [global_costmap.global_costmap]: SpeedFilter: Subscribing to "/speed_costmap_filter_info" topic for filter info...
+[WARN] [1796348861.339978701] [bt_navigator_navigate_to_pose_rclcpp_node]: Path is empty
+[INFO] [1796348861.340195698] [planner_server]: Computing path to goal.
+[WARN] [1796348861.381049493] [planner_server]: GridBasedplugin failed to plan from (0.09, -0.19) [q: 0.00, 0.00, -0.58, 0.82] (yaw: -1.23) to (5.31, -6.55) [q: 0.00, 0.00, 0.39, 0.92] (yaw: 0.80): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796348861.381096357] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (0.09, -0.19) [q: 0.00, 0.00, -0.58, 0.82] (yaw: -1.23) to (5.31, -6.55) [q: 0.00, 0.00, 0.39, 0.92] (yaw: 0.80): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796348861.393307057] [behavior_server]: Running wait
+[INFO] [1796348866.393612752] [behavior_server]: wait completed successfully
+[WARN] [1796348866.403453527] [bt_navigator_navigate_to_pose_rclcpp_node]: Path is empty
+[INFO] [1796348866.403769908] [planner_server]: Computing path to goal.
+[WARN] [1796348866.404466366] [planner_server]: GridBasedplugin failed to plan from (-0.97, -0.52) [q: 0.00, 0.00, -0.43, 0.90] (yaw: -0.88) to (5.31, -6.55) [q: 0.00, 0.00, 0.39, 0.92] (yaw: 0.80): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796348866.404492416] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (-0.97, -0.52) [q: 0.00, 0.00, -0.43, 0.90] (yaw: -0.88) to (5.31, -6.55) [q: 0.00, 0.00, 0.39, 0.92] (yaw: 0.80): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796348866.424520800] [global_costmap.global_costmap]: Received request to clear entirely for all layers in global_costmap
+[INFO] [1796348866.424566476] [global_costmap.global_costmap]: Clearing all layers in costmap: global_costmap
+[INFO] [1796348866.425831092] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[INFO] [1796348866.428919613] [global_costmap.global_costmap]: SpeedFilter: Subscribing to "/speed_costmap_filter_info" topic for filter info...
+[WARN] [1796348866.431802312] [bt_navigator_navigate_to_pose_rclcpp_node]: Path is empty
+[INFO] [1796348866.432067080] [planner_server]: Computing path to goal.
+[WARN] [1796348867.382909785] [planner_server]: GridBasedplugin failed to plan from (-0.97, -0.52) [q: 0.00, 0.00, -0.43, 0.90] (yaw: -0.88) to (5.31, -6.55) [q: 0.00, 0.00, 0.39, 0.92] (yaw: 0.80): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796348867.382966496] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (-0.97, -0.52) [q: 0.00, 0.00, -0.43, 0.90] (yaw: -0.88) to (5.31, -6.55) [q: 0.00, 0.00, 0.39, 0.92] (yaw: 0.80): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796348867.393526078] [behavior_server]: Running backup
+[INFO] [1796348869.594649755] [behavior_server]: backup completed successfully
+[WARN] [1796348869.594845589] [bt_navigator]: NavigateToPoseNavigator::goalCompleted error 208:GridBasedplugin failed to plan from (-0.97, -0.52) [q: 0.00, 0.00, -0.43, 0.90] (yaw: -0.88) to (5.31, -6.55) [q: 0.00, 0.00, 0.39, 0.92] (yaw: 0.80): "Failed to create plan with tolerance of: 0.500000".
+[WARN] [1796348869.594876110] [bt_navigator]: [navigate_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (-0.97, -0.52) [q: 0.00, 0.00, -0.43, 0.90] (yaw: -0.88) to (5.31, -6.55) [q: 0.00, 0.00, 0.39, 0.92] (yaw: 0.80): "Failed to create plan with tolerance of: 0.500000"'.
+[ERROR] [1796348869.595032694] [bt_navigator]: Goal failed error_code:208 error_msg:'GridBasedplugin failed to plan from (-0.97, -0.52) [q: 0.00, 0.00, -0.43, 0.90] (yaw: -0.88) to (5.31, -6.55) [q: 0.00, 0.00, 0.39, 0.92] (yaw: 0.80): "Failed to create plan with tolerance of: 0.500000"'
+[INFO] [1796348985.465157725] [bt_navigator]: Begin navigating from current location (-1.25, -0.31) to (3.41, -3.10)
+[INFO] [1796348985.466284195] [planner_server]: Computing path to goal.
+[WARN] [1796348985.466872538] [planner_server]: GridBasedplugin failed to plan from (-1.25, -0.31) [q: 0.00, 0.00, -0.45, 0.89] (yaw: -0.93) to (3.41, -3.10) [q: 0.00, 0.00, -0.48, 0.88] (yaw: -1.00): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796348985.466902360] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (-1.25, -0.31) [q: 0.00, 0.00, -0.45, 0.89] (yaw: -0.93) to (3.41, -3.10) [q: 0.00, 0.00, -0.48, 0.88] (yaw: -1.00): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796348985.484138559] [global_costmap.global_costmap]: Received request to clear entirely for all layers in global_costmap
+[INFO] [1796348985.484189613] [global_costmap.global_costmap]: Clearing all layers in costmap: global_costmap
+[INFO] [1796348985.485917556] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[INFO] [1796348985.488816668] [global_costmap.global_costmap]: SpeedFilter: Subscribing to "/speed_costmap_filter_info" topic for filter info...
+[WARN] [1796348985.491042719] [bt_navigator_navigate_to_pose_rclcpp_node]: Path is empty
+[INFO] [1796348985.491375373] [planner_server]: Computing path to goal.
+[WARN] [1796348986.392228693] [planner_server]: GridBasedplugin failed to plan from (-1.25, -0.31) [q: 0.00, 0.00, -0.45, 0.89] (yaw: -0.93) to (3.41, -3.10) [q: 0.00, 0.00, -0.48, 0.88] (yaw: -1.00): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796348986.392276604] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (-1.25, -0.31) [q: 0.00, 0.00, -0.45, 0.89] (yaw: -0.93) to (3.41, -3.10) [q: 0.00, 0.00, -0.48, 0.88] (yaw: -1.00): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796348986.405586466] [local_costmap.local_costmap]: Received request to clear entirely for all layers in local_costmap
+[INFO] [1796348986.405625228] [local_costmap.local_costmap]: Clearing all layers in costmap: local_costmap
+[INFO] [1796348986.406758333] [local_costmap.local_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[INFO] [1796348986.408617648] [global_costmap.global_costmap]: Received request to clear entirely for all layers in global_costmap
+[INFO] [1796348986.408660949] [global_costmap.global_costmap]: Clearing all layers in costmap: global_costmap
+[INFO] [1796348986.409708848] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[INFO] [1796348986.412526524] [global_costmap.global_costmap]: SpeedFilter: Subscribing to "/speed_costmap_filter_info" topic for filter info...
+[WARN] [1796348986.415227706] [bt_navigator_navigate_to_pose_rclcpp_node]: Path is empty
+[INFO] [1796348986.415496804] [planner_server]: Computing path to goal.
+[WARN] [1796348987.396254763] [planner_server]: GridBasedplugin failed to plan from (-1.25, -0.31) [q: 0.00, 0.00, -0.45, 0.89] (yaw: -0.93) to (3.41, -3.10) [q: 0.00, 0.00, -0.48, 0.88] (yaw: -1.00): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796348987.396305189] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (-1.25, -0.31) [q: 0.00, 0.00, -0.45, 0.89] (yaw: -0.93) to (3.41, -3.10) [q: 0.00, 0.00, -0.48, 0.88] (yaw: -1.00): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796348987.413298480] [global_costmap.global_costmap]: Received request to clear entirely for all layers in global_costmap
+[INFO] [1796348987.413339616] [global_costmap.global_costmap]: Clearing all layers in costmap: global_costmap
+[INFO] [1796348987.414418734] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[INFO] [1796348987.418544119] [global_costmap.global_costmap]: SpeedFilter: Subscribing to "/speed_costmap_filter_info" topic for filter info...
+[WARN] [1796348987.420809909] [bt_navigator_navigate_to_pose_rclcpp_node]: Path is empty
+[INFO] [1796348987.421118538] [planner_server]: Computing path to goal.
+[WARN] [1796348988.391784502] [planner_server]: GridBasedplugin failed to plan from (-1.25, -0.31) [q: 0.00, 0.00, -0.45, 0.89] (yaw: -0.93) to (3.41, -3.10) [q: 0.00, 0.00, -0.48, 0.88] (yaw: -1.00): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796348988.391833112] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (-1.25, -0.31) [q: 0.00, 0.00, -0.45, 0.89] (yaw: -0.93) to (3.41, -3.10) [q: 0.00, 0.00, -0.48, 0.88] (yaw: -1.00): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796348988.403616593] [behavior_server]: Running spin
+[INFO] [1796348988.403746568] [behavior_server]: Turning 1.57 for spin behavior.
+[INFO] [1796348989.475953929] [bt_navigator]: Begin navigating from current location (-1.25, -0.31) to (3.09, -2.18)
+[ERROR] [1796348989.476040043] [NavigatorMutex]: Major error! Navigation requested while another navigation task is in progress! This likely occurred from an incorrectimplementation of a navigator plugin.
+[INFO] [1796348989.482971581] [bt_navigator]: Received goal preemption request
+[INFO] [1796348989.483207714] [bt_navigator]: Begin navigating from current location (-1.25, -0.31) to (3.09, -2.18)
+[INFO] [1796348990.304717152] [behavior_server]: spin completed successfully
+[INFO] [1796348990.305518860] [planner_server]: Computing path to goal.
+[WARN] [1796348990.306331323] [planner_server]: GridBasedplugin failed to plan from (-1.37, -0.35) [q: 0.00, 0.00, 0.33, 0.94] (yaw: 0.68) to (3.09, -2.18) [q: 0.00, 0.00, -0.52, 0.86] (yaw: -1.08): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796348990.306360377] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (-1.37, -0.35) [q: 0.00, 0.00, 0.33, 0.94] (yaw: 0.68) to (3.09, -2.18) [q: 0.00, 0.00, -0.52, 0.86] (yaw: -1.08): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796348990.323322240] [global_costmap.global_costmap]: Received request to clear entirely for all layers in global_costmap
+[INFO] [1796348990.323366519] [global_costmap.global_costmap]: Clearing all layers in costmap: global_costmap
+[INFO] [1796348990.324847853] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[INFO] [1796348990.328210501] [global_costmap.global_costmap]: SpeedFilter: Subscribing to "/speed_costmap_filter_info" topic for filter info...
+[WARN] [1796348990.330762291] [bt_navigator_navigate_to_pose_rclcpp_node]: Path is empty
+[INFO] [1796348990.331139155] [planner_server]: Computing path to goal.
+[WARN] [1796348990.392283099] [planner_server]: GridBasedplugin failed to plan from (-1.41, -0.36) [q: 0.00, 0.00, 0.36, 0.93] (yaw: 0.74) to (3.09, -2.18) [q: 0.00, 0.00, -0.52, 0.86] (yaw: -1.08): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796348990.392325912] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (-1.41, -0.36) [q: 0.00, 0.00, 0.36, 0.93] (yaw: 0.74) to (3.09, -2.18) [q: 0.00, 0.00, -0.52, 0.86] (yaw: -1.08): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796348990.404876809] [behavior_server]: Running wait
+[INFO] [1796348995.404657507] [behavior_server]: wait completed successfully
+[WARN] [1796348995.414318371] [bt_navigator_navigate_to_pose_rclcpp_node]: Path is empty
+[INFO] [1796348995.414596759] [planner_server]: Computing path to goal.
+[WARN] [1796348995.415258505] [planner_server]: GridBasedplugin failed to plan from (-1.81, -0.41) [q: 0.00, 0.00, 0.42, 0.91] (yaw: 0.87) to (3.09, -2.18) [q: 0.00, 0.00, -0.52, 0.86] (yaw: -1.08): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796348995.415278968] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (-1.81, -0.41) [q: 0.00, 0.00, 0.42, 0.91] (yaw: 0.87) to (3.09, -2.18) [q: 0.00, 0.00, -0.52, 0.86] (yaw: -1.08): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796348995.435773123] [global_costmap.global_costmap]: Received request to clear entirely for all layers in global_costmap
+[INFO] [1796348995.435812863] [global_costmap.global_costmap]: Clearing all layers in costmap: global_costmap
+[INFO] [1796348995.437021396] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[INFO] [1796348995.439719574] [global_costmap.global_costmap]: SpeedFilter: Subscribing to "/speed_costmap_filter_info" topic for filter info...
+[WARN] [1796348995.441884933] [bt_navigator_navigate_to_pose_rclcpp_node]: Path is empty
+[INFO] [1796348995.442153543] [planner_server]: Computing path to goal.
+[WARN] [1796348996.392919003] [planner_server]: GridBasedplugin failed to plan from (-1.81, -0.41) [q: 0.00, 0.00, 0.42, 0.91] (yaw: 0.87) to (3.09, -2.18) [q: 0.00, 0.00, -0.52, 0.86] (yaw: -1.08): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796348996.392991149] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (-1.81, -0.41) [q: 0.00, 0.00, 0.42, 0.91] (yaw: 0.87) to (3.09, -2.18) [q: 0.00, 0.00, -0.52, 0.86] (yaw: -1.08): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796348996.404534516] [behavior_server]: Running backup
+[INFO] [1796348998.605790122] [behavior_server]: backup completed successfully
+[WARN] [1796348998.624173394] [bt_navigator]: NavigateToPoseNavigator::goalCompleted error 208:GridBasedplugin failed to plan from (-1.81, -0.41) [q: 0.00, 0.00, 0.42, 0.91] (yaw: 0.87) to (3.09, -2.18) [q: 0.00, 0.00, -0.52, 0.86] (yaw: -1.08): "Failed to create plan with tolerance of: 0.500000".
+[WARN] [1796348998.624222563] [bt_navigator]: [navigate_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (-1.81, -0.41) [q: 0.00, 0.00, 0.42, 0.91] (yaw: 0.87) to (3.09, -2.18) [q: 0.00, 0.00, -0.52, 0.86] (yaw: -1.08): "Failed to create plan with tolerance of: 0.500000"'.
+[ERROR] [1796348998.624410017] [bt_navigator]: Goal failed error_code:208 error_msg:'GridBasedplugin failed to plan from (-1.81, -0.41) [q: 0.00, 0.00, 0.42, 0.91] (yaw: 0.87) to (3.09, -2.18) [q: 0.00, 0.00, -0.52, 0.86] (yaw: -1.08): "Failed to create plan with tolerance of: 0.500000"'
+[INFO] [1796349002.842265358] [bt_navigator]: Begin navigating from current location (-2.02, -0.67) to (-3.00, -2.59)
+[INFO] [1796349002.843373599] [planner_server]: Computing path to goal.
+[WARN] [1796349002.844339574] [planner_server]: GridBasedplugin failed to plan from (-2.02, -0.67) [q: 0.00, 0.00, 0.41, 0.91] (yaw: 0.85) to (-3.00, -2.59) [q: 0.00, 0.00, -0.30, 0.95] (yaw: -0.61): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796349002.844378336] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (-2.02, -0.67) [q: 0.00, 0.00, 0.41, 0.91] (yaw: 0.85) to (-3.00, -2.59) [q: 0.00, 0.00, -0.30, 0.95] (yaw: -0.61): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796349002.863584618] [global_costmap.global_costmap]: Received request to clear entirely for all layers in global_costmap
+[INFO] [1796349002.863630713] [global_costmap.global_costmap]: Clearing all layers in costmap: global_costmap
+[INFO] [1796349002.865249774] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[INFO] [1796349002.868706428] [global_costmap.global_costmap]: SpeedFilter: Subscribing to "/speed_costmap_filter_info" topic for filter info...
+[WARN] [1796349002.870857889] [bt_navigator_navigate_to_pose_rclcpp_node]: Path is empty
+[INFO] [1796349002.871235171] [planner_server]: Computing path to goal.
+[WARN] [1796349003.392221777] [planner_server]: GridBasedplugin failed to plan from (-2.02, -0.67) [q: 0.00, 0.00, 0.41, 0.91] (yaw: 0.85) to (-3.00, -2.59) [q: 0.00, 0.00, -0.30, 0.95] (yaw: -0.61): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796349003.392272063] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (-2.02, -0.67) [q: 0.00, 0.00, 0.41, 0.91] (yaw: 0.85) to (-3.00, -2.59) [q: 0.00, 0.00, -0.30, 0.95] (yaw: -0.61): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796349003.403233093] [local_costmap.local_costmap]: Received request to clear entirely for all layers in local_costmap
+[INFO] [1796349003.403271156] [local_costmap.local_costmap]: Clearing all layers in costmap: local_costmap
+[INFO] [1796349003.404210731] [local_costmap.local_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[INFO] [1796349003.406399207] [global_costmap.global_costmap]: Received request to clear entirely for all layers in global_costmap
+[INFO] [1796349003.406447188] [global_costmap.global_costmap]: Clearing all layers in costmap: global_costmap
+[INFO] [1796349003.407567722] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[INFO] [1796349003.410760656] [global_costmap.global_costmap]: SpeedFilter: Subscribing to "/speed_costmap_filter_info" topic for filter info...
+[WARN] [1796349003.413926700] [bt_navigator_navigate_to_pose_rclcpp_node]: Path is empty
+[INFO] [1796349003.414195170] [planner_server]: Computing path to goal.
+[WARN] [1796349004.395096653] [planner_server]: GridBasedplugin failed to plan from (-2.02, -0.67) [q: 0.00, 0.00, 0.41, 0.91] (yaw: 0.85) to (-3.00, -2.59) [q: 0.00, 0.00, -0.30, 0.95] (yaw: -0.61): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796349004.395152317] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (-2.02, -0.67) [q: 0.00, 0.00, 0.41, 0.91] (yaw: 0.85) to (-3.00, -2.59) [q: 0.00, 0.00, -0.30, 0.95] (yaw: -0.61): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796349004.414477329] [global_costmap.global_costmap]: Received request to clear entirely for all layers in global_costmap
+[INFO] [1796349004.414517837] [global_costmap.global_costmap]: Clearing all layers in costmap: global_costmap
+[INFO] [1796349004.415588713] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[INFO] [1796349004.418545234] [global_costmap.global_costmap]: SpeedFilter: Subscribing to "/speed_costmap_filter_info" topic for filter info...
+[WARN] [1796349004.422645266] [bt_navigator_navigate_to_pose_rclcpp_node]: Path is empty
+[INFO] [1796349004.423013609] [planner_server]: Computing path to goal.
+[WARN] [1796349005.393868006] [planner_server]: GridBasedplugin failed to plan from (-2.02, -0.67) [q: 0.00, 0.00, 0.41, 0.91] (yaw: 0.85) to (-3.00, -2.59) [q: 0.00, 0.00, -0.30, 0.95] (yaw: -0.61): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796349005.393915917] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (-2.02, -0.67) [q: 0.00, 0.00, 0.41, 0.91] (yaw: 0.85) to (-3.00, -2.59) [q: 0.00, 0.00, -0.30, 0.95] (yaw: -0.61): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796349005.413381379] [behavior_server]: Running spin
+[INFO] [1796349005.413453456] [behavior_server]: Turning 1.57 for spin behavior.
+[INFO] [1796349007.314952808] [behavior_server]: spin completed successfully
+[WARN] [1796349007.333409204] [bt_navigator_navigate_to_pose_rclcpp_node]: Path is empty
+[INFO] [1796349007.333628855] [planner_server]: Computing path to goal.
+[WARN] [1796349007.334442645] [planner_server]: GridBasedplugin failed to plan from (-2.03, -0.68) [q: 0.00, 0.00, 0.95, 0.31] (yaw: 2.50) to (-3.00, -2.59) [q: 0.00, 0.00, -0.30, 0.95] (yaw: -0.61): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796349007.334464715] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (-2.03, -0.68) [q: 0.00, 0.00, 0.95, 0.31] (yaw: 2.50) to (-3.00, -2.59) [q: 0.00, 0.00, -0.30, 0.95] (yaw: -0.61): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796349007.354203257] [global_costmap.global_costmap]: Received request to clear entirely for all layers in global_costmap
+[INFO] [1796349007.354240064] [global_costmap.global_costmap]: Clearing all layers in costmap: global_costmap
+[INFO] [1796349007.355179219] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[INFO] [1796349007.358172547] [global_costmap.global_costmap]: SpeedFilter: Subscribing to "/speed_costmap_filter_info" topic for filter info...
+[WARN] [1796349007.361152604] [bt_navigator_navigate_to_pose_rclcpp_node]: Path is empty
+[INFO] [1796349007.361365760] [planner_server]: Computing path to goal.
+[WARN] [1796349007.392341205] [planner_server]: GridBasedplugin failed to plan from (-2.03, -0.69) [q: 0.00, 0.00, 0.95, 0.30] (yaw: 2.54) to (-3.00, -2.59) [q: 0.00, 0.00, -0.30, 0.95] (yaw: -0.61): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796349007.392389186] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (-2.03, -0.69) [q: 0.00, 0.00, 0.95, 0.30] (yaw: 2.54) to (-3.00, -2.59) [q: 0.00, 0.00, -0.30, 0.95] (yaw: -0.61): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796349007.402532654] [behavior_server]: Running wait
+[INFO] [1796349012.402663187] [behavior_server]: wait completed successfully
+[WARN] [1796349012.403317181] [bt_navigator_navigate_to_pose_rclcpp_node]: Path is empty
+[INFO] [1796349012.403562603] [planner_server]: Computing path to goal.
+[WARN] [1796349012.404267790] [planner_server]: GridBasedplugin failed to plan from (-2.03, -0.72) [q: 0.00, 0.00, 0.97, 0.23] (yaw: 2.67) to (-3.00, -2.59) [q: 0.00, 0.00, -0.30, 0.95] (yaw: -0.61): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796349012.404314095] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (-2.03, -0.72) [q: 0.00, 0.00, 0.97, 0.23] (yaw: 2.67) to (-3.00, -2.59) [q: 0.00, 0.00, -0.30, 0.95] (yaw: -0.61): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796349012.424266002] [global_costmap.global_costmap]: Received request to clear entirely for all layers in global_costmap
+[INFO] [1796349012.424306510] [global_costmap.global_costmap]: Clearing all layers in costmap: global_costmap
+[INFO] [1796349012.425627069] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[INFO] [1796349012.428768460] [global_costmap.global_costmap]: SpeedFilter: Subscribing to "/speed_costmap_filter_info" topic for filter info...
+[WARN] [1796349012.430880460] [bt_navigator_navigate_to_pose_rclcpp_node]: Path is empty
+[INFO] [1796349012.431114289] [planner_server]: Computing path to goal.
+[WARN] [1796349013.392026290] [planner_server]: GridBasedplugin failed to plan from (-2.03, -0.72) [q: 0.00, 0.00, 0.97, 0.23] (yaw: 2.67) to (-3.00, -2.59) [q: 0.00, 0.00, -0.30, 0.95] (yaw: -0.61): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796349013.392065262] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (-2.03, -0.72) [q: 0.00, 0.00, 0.97, 0.23] (yaw: 2.67) to (-3.00, -2.59) [q: 0.00, 0.00, -0.30, 0.95] (yaw: -0.61): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796349013.402694895] [behavior_server]: Running backup
+[INFO] [1796349015.603702495] [behavior_server]: backup completed successfully
+[WARN] [1796349015.621807729] [bt_navigator]: NavigateToPoseNavigator::goalCompleted error 208:GridBasedplugin failed to plan from (-2.03, -0.72) [q: 0.00, 0.00, 0.97, 0.23] (yaw: 2.67) to (-3.00, -2.59) [q: 0.00, 0.00, -0.30, 0.95] (yaw: -0.61): "Failed to create plan with tolerance of: 0.500000".
+[WARN] [1796349015.621851589] [bt_navigator]: [navigate_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (-2.03, -0.72) [q: 0.00, 0.00, 0.97, 0.23] (yaw: 2.67) to (-3.00, -2.59) [q: 0.00, 0.00, -0.30, 0.95] (yaw: -0.61): "Failed to create plan with tolerance of: 0.500000"'.
+[ERROR] [1796349015.622054198] [bt_navigator]: Goal failed error_code:208 error_msg:'GridBasedplugin failed to plan from (-2.03, -0.72) [q: 0.00, 0.00, 0.97, 0.23] (yaw: 2.67) to (-3.00, -2.59) [q: 0.00, 0.00, -0.30, 0.95] (yaw: -0.61): "Failed to create plan with tolerance of: 0.500000"'
+[INFO] [1796349054.300627937] [planner_server]: Computing path to goal.
+[INFO] [1796349125.213394775] [bt_navigator]: Begin navigating from current location (-1.74, -0.85) to (-2.00, 0.00)
+[INFO] [1796349125.214438763] [planner_server]: Computing path to goal.
+[WARN] [1796349125.242052677] [controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded general_goal_checker . This warning will appear once.
+[WARN] [1796349125.242101357] [controller_server]: No progress checker was specified in parameter 'current_progress_checker'. Server will use only plugin loaded progress_checker . This warning will appear once.
+[WARN] [1796349125.242118049] [controller_server]: No path handler was specified in parameter 'current_path_handler'. Server will use only plugin loaded PathHandler . This warning will appear once.
+[INFO] [1796349125.242273376] [controller_server]: Received a goal, begin computing control effort.
+[INFO] [1796349128.841244893] [controller_server]: Reached the goal!
+[INFO] [1796349128.841787769] [controller_server]: Optimizer reset
+[INFO] [1796349128.863188813] [bt_navigator]: Goal succeeded
+[INFO] [1796349140.649412131] [bt_navigator]: Begin navigating from current location (-2.01, -0.20) to (20.00, 0.00)
+[INFO] [1796349140.650575547] [planner_server]: Computing path to goal.
+[WARN] [1796349140.650776829] [planner_server]: GridBasedplugin failed to plan from (-2.01, -0.20) [q: 0.00, -0.00, 0.79, 0.61] (yaw: 1.82) to (20.00, 0.00) [q: 0.00, 0.00, 0.48, 0.88] (yaw: 1.00): "Goal Coordinates of(20.000000, 0.000000) was outside bounds"
+[WARN] [1796349140.650800785] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:204, error_msg:'GridBasedplugin failed to plan from (-2.01, -0.20) [q: 0.00, -0.00, 0.79, 0.61] (yaw: 1.82) to (20.00, 0.00) [q: 0.00, 0.00, 0.48, 0.88] (yaw: 1.00): "Goal Coordinates of(20.000000, 0.000000) was outside bounds"'.
+[WARN] [1796349140.670833708] [bt_navigator]: NavigateToPoseNavigator::goalCompleted error 204:GridBasedplugin failed to plan from (-2.01, -0.20) [q: 0.00, -0.00, 0.79, 0.61] (yaw: 1.82) to (20.00, 0.00) [q: 0.00, 0.00, 0.48, 0.88] (yaw: 1.00): "Goal Coordinates of(20.000000, 0.000000) was outside bounds".
+[WARN] [1796349140.670876521] [bt_navigator]: [navigate_to_pose] [ActionServer] Aborting handle. error_code:204, error_msg:'GridBasedplugin failed to plan from (-2.01, -0.20) [q: 0.00, -0.00, 0.79, 0.61] (yaw: 1.82) to (20.00, 0.00) [q: 0.00, 0.00, 0.48, 0.88] (yaw: 1.00): "Goal Coordinates of(20.000000, 0.000000) was outside bounds"'.
+[ERROR] [1796349140.671073124] [bt_navigator]: Goal failed error_code:204 error_msg:'GridBasedplugin failed to plan from (-2.01, -0.20) [q: 0.00, -0.00, 0.79, 0.61] (yaw: 1.82) to (20.00, 0.00) [q: 0.00, 0.00, 0.48, 0.88] (yaw: 1.00): "Goal Coordinates of(20.000000, 0.000000) was outside bounds"'
+[INFO] [1796349151.065473738] [bt_navigator]: Begin navigating from current location (-2.01, -0.20) to (5.00, 0.00)
+[INFO] [1796349151.066611452] [planner_server]: Computing path to goal.
+[WARN] [1796349151.067288633] [planner_server]: GridBasedplugin failed to plan from (-2.01, -0.20) [q: 0.00, -0.00, 0.79, 0.61] (yaw: 1.82) to (5.00, 0.00) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796349151.067307630] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (-2.01, -0.20) [q: 0.00, -0.00, 0.79, 0.61] (yaw: 1.82) to (5.00, 0.00) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796349151.087029620] [global_costmap.global_costmap]: Received request to clear entirely for all layers in global_costmap
+[INFO] [1796349151.087088775] [global_costmap.global_costmap]: Clearing all layers in costmap: global_costmap
+[INFO] [1796349151.088268814] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[INFO] [1796349151.090955189] [global_costmap.global_costmap]: SpeedFilter: Subscribing to "/speed_costmap_filter_info" topic for filter info...
+[WARN] [1796349151.093194789] [bt_navigator_navigate_to_pose_rclcpp_node]: Path is empty
+[INFO] [1796349151.093453411] [planner_server]: Computing path to goal.
+[WARN] [1796349151.404426454] [planner_server]: GridBasedplugin failed to plan from (-2.01, -0.20) [q: 0.00, -0.00, 0.79, 0.61] (yaw: 1.82) to (5.00, 0.00) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796349151.404488892] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (-2.01, -0.20) [q: 0.00, -0.00, 0.79, 0.61] (yaw: 1.82) to (5.00, 0.00) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796349151.416921478] [local_costmap.local_costmap]: Received request to clear entirely for all layers in local_costmap
+[INFO] [1796349151.416960589] [local_costmap.local_costmap]: Clearing all layers in costmap: local_costmap
+[INFO] [1796349151.417895833] [local_costmap.local_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[INFO] [1796349151.419346506] [global_costmap.global_costmap]: Received request to clear entirely for all layers in global_costmap
+[INFO] [1796349151.419380798] [global_costmap.global_costmap]: Clearing all layers in costmap: global_costmap
+[INFO] [1796349151.420654634] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[INFO] [1796349151.423450240] [global_costmap.global_costmap]: SpeedFilter: Subscribing to "/speed_costmap_filter_info" topic for filter info...
+[WARN] [1796349151.426027314] [bt_navigator_navigate_to_pose_rclcpp_node]: Path is empty
+[INFO] [1796349151.426306260] [planner_server]: Computing path to goal.
+[WARN] [1796349152.397517684] [planner_server]: GridBasedplugin failed to plan from (-2.01, -0.20) [q: 0.00, -0.00, 0.79, 0.61] (yaw: 1.82) to (5.00, 0.00) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796349152.397568738] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (-2.01, -0.20) [q: 0.00, -0.00, 0.79, 0.61] (yaw: 1.82) to (5.00, 0.00) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796349152.407081749] [global_costmap.global_costmap]: Received request to clear entirely for all layers in global_costmap
+[INFO] [1796349152.407119463] [global_costmap.global_costmap]: Clearing all layers in costmap: global_costmap
+[INFO] [1796349152.408145921] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[INFO] [1796349152.411235559] [global_costmap.global_costmap]: SpeedFilter: Subscribing to "/speed_costmap_filter_info" topic for filter info...
+[WARN] [1796349152.413904683] [bt_navigator_navigate_to_pose_rclcpp_node]: Path is empty
+[INFO] [1796349152.414170569] [planner_server]: Computing path to goal.
+[WARN] [1796349153.394992992] [planner_server]: GridBasedplugin failed to plan from (-2.01, -0.20) [q: 0.00, -0.00, 0.79, 0.61] (yaw: 1.82) to (5.00, 0.00) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796349153.395037341] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (-2.01, -0.20) [q: 0.00, -0.00, 0.79, 0.61] (yaw: 1.82) to (5.00, 0.00) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796349153.406377051] [behavior_server]: Running spin
+[INFO] [1796349153.406475806] [behavior_server]: Turning 1.57 for spin behavior.
+[INFO] [1796349155.307452606] [behavior_server]: spin completed successfully
+[WARN] [1796349155.326010202] [bt_navigator_navigate_to_pose_rclcpp_node]: Path is empty
+[INFO] [1796349155.326258348] [planner_server]: Computing path to goal.
+[WARN] [1796349155.326954526] [planner_server]: GridBasedplugin failed to plan from (-2.01, -0.21) [q: 0.00, 0.00, 0.99, -0.14] (yaw: -2.85) to (5.00, 0.00) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796349155.327000412] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (-2.01, -0.21) [q: 0.00, 0.00, 0.99, -0.14] (yaw: -2.85) to (5.00, 0.00) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796349155.346847278] [global_costmap.global_costmap]: Received request to clear entirely for all layers in global_costmap
+[INFO] [1796349155.346882548] [global_costmap.global_costmap]: Clearing all layers in costmap: global_costmap
+[INFO] [1796349155.347838954] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[INFO] [1796349155.350542510] [global_costmap.global_costmap]: SpeedFilter: Subscribing to "/speed_costmap_filter_info" topic for filter info...
+[WARN] [1796349155.353273444] [bt_navigator_navigate_to_pose_rclcpp_node]: Path is empty
+[INFO] [1796349155.353499101] [planner_server]: Computing path to goal.
+[WARN] [1796349155.404294453] [planner_server]: GridBasedplugin failed to plan from (-2.01, -0.21) [q: 0.00, 0.00, 0.99, -0.17] (yaw: -2.80) to (5.00, 0.00) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796349155.404337964] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (-2.01, -0.21) [q: 0.00, 0.00, 0.99, -0.17] (yaw: -2.80) to (5.00, 0.00) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796349155.416177248] [behavior_server]: Running wait
+[INFO] [1796349160.416303032] [behavior_server]: wait completed successfully
+[WARN] [1796349160.416952067] [bt_navigator_navigate_to_pose_rclcpp_node]: Path is empty
+[INFO] [1796349160.417255388] [planner_server]: Computing path to goal.
+[WARN] [1796349160.417844918] [planner_server]: GridBasedplugin failed to plan from (-2.01, -0.21) [q: 0.00, 0.00, 0.98, -0.22] (yaw: -2.71) to (5.00, 0.00) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796349160.417866569] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (-2.01, -0.21) [q: 0.00, 0.00, 0.98, -0.22] (yaw: -2.71) to (5.00, 0.00) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796349160.437956133] [global_costmap.global_costmap]: Received request to clear entirely for all layers in global_costmap
+[INFO] [1796349160.438013892] [global_costmap.global_costmap]: Clearing all layers in costmap: global_costmap
+[INFO] [1796349160.439147067] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[INFO] [1796349160.442441969] [global_costmap.global_costmap]: SpeedFilter: Subscribing to "/speed_costmap_filter_info" topic for filter info...
+[WARN] [1796349160.444797505] [bt_navigator_navigate_to_pose_rclcpp_node]: Path is empty
+[INFO] [1796349160.445038248] [planner_server]: Computing path to goal.
+[WARN] [1796349161.395796026] [planner_server]: GridBasedplugin failed to plan from (-2.01, -0.21) [q: 0.00, 0.00, 0.98, -0.22] (yaw: -2.71) to (5.00, 0.00) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796349161.395835556] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (-2.01, -0.21) [q: 0.00, 0.00, 0.98, -0.22] (yaw: -2.71) to (5.00, 0.00) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796349161.407211513] [behavior_server]: Running backup
+[INFO] [1796349163.608519780] [behavior_server]: backup completed successfully
+[WARN] [1796349163.626369255] [bt_navigator]: NavigateToPoseNavigator::goalCompleted error 208:GridBasedplugin failed to plan from (-2.01, -0.21) [q: 0.00, 0.00, 0.98, -0.22] (yaw: -2.71) to (5.00, 0.00) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00): "Failed to create plan with tolerance of: 0.500000".
+[WARN] [1796349163.626437909] [bt_navigator]: [navigate_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (-2.01, -0.21) [q: 0.00, 0.00, 0.98, -0.22] (yaw: -2.71) to (5.00, 0.00) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00): "Failed to create plan with tolerance of: 0.500000"'.
+[ERROR] [1796349163.626664474] [bt_navigator]: Goal failed error_code:208 error_msg:'GridBasedplugin failed to plan from (-2.01, -0.21) [q: 0.00, 0.00, 0.98, -0.22] (yaw: -2.71) to (5.00, 0.00) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00): "Failed to create plan with tolerance of: 0.500000"'
+[INFO] [1796349249.009418557] [planner_server]: Computing path to goal.
+[INFO] [1796349285.066380402] [bt_navigator]: Begin navigating from current location (-1.71, -0.07) to (0.52, 4.31)
+[INFO] [1796349285.067583069] [planner_server]: Computing path to goal.
+[WARN] [1796349285.068427589] [planner_server]: GridBasedplugin failed to plan from (-1.71, -0.07) [q: 0.00, 0.00, 0.98, -0.21] (yaw: -2.71) to (0.52, 4.31) [q: 0.00, 0.00, -0.30, 0.95] (yaw: -0.61): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796349285.068469424] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (-1.71, -0.07) [q: 0.00, 0.00, 0.98, -0.21] (yaw: -2.71) to (0.52, 4.31) [q: 0.00, 0.00, -0.30, 0.95] (yaw: -0.61): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796349285.086310798] [global_costmap.global_costmap]: Received request to clear entirely for all layers in global_costmap
+[INFO] [1796349285.086349560] [global_costmap.global_costmap]: Clearing all layers in costmap: global_costmap
+[INFO] [1796349285.087278030] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[INFO] [1796349285.090052964] [global_costmap.global_costmap]: SpeedFilter: Subscribing to "/speed_costmap_filter_info" topic for filter info...
+[WARN] [1796349285.093403110] [bt_navigator_navigate_to_pose_rclcpp_node]: Path is empty
+[INFO] [1796349285.093668996] [planner_server]: Computing path to goal.
+[WARN] [1796349285.494524342] [planner_server]: GridBasedplugin failed to plan from (-1.71, -0.07) [q: 0.00, 0.00, 0.98, -0.21] (yaw: -2.71) to (0.52, 4.31) [q: 0.00, 0.00, -0.30, 0.95] (yaw: -0.61): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796349285.494569739] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (-1.71, -0.07) [q: 0.00, 0.00, 0.98, -0.21] (yaw: -2.71) to (0.52, 4.31) [q: 0.00, 0.00, -0.30, 0.95] (yaw: -0.61): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796349285.506399943] [local_costmap.local_costmap]: Received request to clear entirely for all layers in local_costmap
+[INFO] [1796349285.506438147] [local_costmap.local_costmap]: Clearing all layers in costmap: local_costmap
+[INFO] [1796349285.508063772] [local_costmap.local_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[INFO] [1796349285.510594611] [global_costmap.global_costmap]: Received request to clear entirely for all layers in global_costmap
+[INFO] [1796349285.510628274] [global_costmap.global_costmap]: Clearing all layers in costmap: global_costmap
+[INFO] [1796349285.511845049] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[INFO] [1796349285.514479252] [global_costmap.global_costmap]: SpeedFilter: Subscribing to "/speed_costmap_filter_info" topic for filter info...
+[WARN] [1796349285.517568751] [bt_navigator_navigate_to_pose_rclcpp_node]: Path is empty
+[INFO] [1796349285.517913767] [planner_server]: Computing path to goal.
+[WARN] [1796349286.498971765] [planner_server]: GridBasedplugin failed to plan from (-1.71, -0.07) [q: 0.00, 0.00, 0.98, -0.21] (yaw: -2.71) to (0.52, 4.31) [q: 0.00, 0.00, -0.30, 0.95] (yaw: -0.61): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796349286.499026241] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (-1.71, -0.07) [q: 0.00, 0.00, 0.98, -0.21] (yaw: -2.71) to (0.52, 4.31) [q: 0.00, 0.00, -0.30, 0.95] (yaw: -0.61): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796349286.517154802] [global_costmap.global_costmap]: Received request to clear entirely for all layers in global_costmap
+[INFO] [1796349286.517192935] [global_costmap.global_costmap]: Clearing all layers in costmap: global_costmap
+[INFO] [1796349286.518253964] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[INFO] [1796349286.521728428] [global_costmap.global_costmap]: SpeedFilter: Subscribing to "/speed_costmap_filter_info" topic for filter info...
+[WARN] [1796349286.524635920] [bt_navigator_navigate_to_pose_rclcpp_node]: Path is empty
+[INFO] [1796349286.524897406] [planner_server]: Computing path to goal.
+[WARN] [1796349287.495971034] [planner_server]: GridBasedplugin failed to plan from (-1.71, -0.07) [q: 0.00, 0.00, 0.98, -0.21] (yaw: -2.71) to (0.52, 4.31) [q: 0.00, 0.00, -0.30, 0.95] (yaw: -0.61): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796349287.496024323] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (-1.71, -0.07) [q: 0.00, 0.00, 0.98, -0.21] (yaw: -2.71) to (0.52, 4.31) [q: 0.00, 0.00, -0.30, 0.95] (yaw: -0.61): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796349287.516436903] [behavior_server]: Running spin
+[INFO] [1796349287.516514497] [behavior_server]: Turning 1.57 for spin behavior.
+[INFO] [1796349289.417533900] [behavior_server]: spin completed successfully
+[WARN] [1796349289.436208061] [bt_navigator_navigate_to_pose_rclcpp_node]: Path is empty
+[INFO] [1796349289.436479674] [planner_server]: Computing path to goal.
+[WARN] [1796349289.437454448] [planner_server]: GridBasedplugin failed to plan from (-1.70, -0.05) [q: 0.00, 0.00, -0.53, 0.85] (yaw: -1.11) to (0.52, 4.31) [q: 0.00, 0.00, -0.30, 0.95] (yaw: -0.61): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796349289.437478404] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (-1.70, -0.05) [q: 0.00, 0.00, -0.53, 0.85] (yaw: -1.11) to (0.52, 4.31) [q: 0.00, 0.00, -0.30, 0.95] (yaw: -0.61): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796349289.457236991] [global_costmap.global_costmap]: Received request to clear entirely for all layers in global_costmap
+[INFO] [1796349289.457277568] [global_costmap.global_costmap]: Clearing all layers in costmap: global_costmap
+[INFO] [1796349289.458495321] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[INFO] [1796349289.461833175] [global_costmap.global_costmap]: SpeedFilter: Subscribing to "/speed_costmap_filter_info" topic for filter info...
+[WARN] [1796349289.464878115] [bt_navigator_navigate_to_pose_rclcpp_node]: Path is empty
+[INFO] [1796349289.465231722] [planner_server]: Computing path to goal.
+[WARN] [1796349289.496327224] [planner_server]: GridBasedplugin failed to plan from (-1.70, -0.05) [q: 0.00, 0.00, -0.50, 0.86] (yaw: -1.05) to (0.52, 4.31) [q: 0.00, 0.00, -0.30, 0.95] (yaw: -0.61): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796349289.496382539] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (-1.70, -0.05) [q: 0.00, 0.00, -0.50, 0.86] (yaw: -1.05) to (0.52, 4.31) [q: 0.00, 0.00, -0.30, 0.95] (yaw: -0.61): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796349289.517464268] [behavior_server]: Running wait
+[INFO] [1796349294.517560020] [behavior_server]: wait completed successfully
+[WARN] [1796349294.535916124] [bt_navigator_navigate_to_pose_rclcpp_node]: Path is empty
+[INFO] [1796349294.536189273] [planner_server]: Computing path to goal.
+[WARN] [1796349294.537084499] [planner_server]: GridBasedplugin failed to plan from (-1.69, -0.07) [q: 0.00, 0.00, -0.43, 0.90] (yaw: -0.89) to (0.52, 4.31) [q: 0.00, 0.00, -0.30, 0.95] (yaw: -0.61): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796349294.537109292] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (-1.69, -0.07) [q: 0.00, 0.00, -0.43, 0.90] (yaw: -0.89) to (0.52, 4.31) [q: 0.00, 0.00, -0.30, 0.95] (yaw: -0.61): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796349294.556840641] [global_costmap.global_costmap]: Received request to clear entirely for all layers in global_costmap
+[INFO] [1796349294.556881149] [global_costmap.global_costmap]: Clearing all layers in costmap: global_costmap
+[INFO] [1796349294.557924368] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[INFO] [1796349294.561674076] [global_costmap.global_costmap]: SpeedFilter: Subscribing to "/speed_costmap_filter_info" topic for filter info...
+[WARN] [1796349294.564666915] [bt_navigator_navigate_to_pose_rclcpp_node]: Path is empty
+[INFO] [1796349294.564902699] [planner_server]: Computing path to goal.
+[WARN] [1796349295.496022785] [planner_server]: GridBasedplugin failed to plan from (-1.69, -0.07) [q: 0.00, 0.00, -0.43, 0.90] (yaw: -0.89) to (0.52, 4.31) [q: 0.00, 0.00, -0.30, 0.95] (yaw: -0.61): "Failed to create plan with tolerance of: 0.500000"
+[WARN] [1796349295.496074328] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (-1.69, -0.07) [q: 0.00, 0.00, -0.43, 0.90] (yaw: -0.89) to (0.52, 4.31) [q: 0.00, 0.00, -0.30, 0.95] (yaw: -0.61): "Failed to create plan with tolerance of: 0.500000"'.
+[INFO] [1796349295.496490862] [behavior_server]: Running backup
+[INFO] [1796349297.697415630] [behavior_server]: backup completed successfully
+[WARN] [1796349297.715983632] [bt_navigator]: NavigateToPoseNavigator::goalCompleted error 208:GridBasedplugin failed to plan from (-1.69, -0.07) [q: 0.00, 0.00, -0.43, 0.90] (yaw: -0.89) to (0.52, 4.31) [q: 0.00, 0.00, -0.30, 0.95] (yaw: -0.61): "Failed to create plan with tolerance of: 0.500000".
+[WARN] [1796349297.716034267] [bt_navigator]: [navigate_to_pose] [ActionServer] Aborting handle. error_code:208, error_msg:'GridBasedplugin failed to plan from (-1.69, -0.07) [q: 0.00, 0.00, -0.43, 0.90] (yaw: -0.89) to (0.52, 4.31) [q: 0.00, 0.00, -0.30, 0.95] (yaw: -0.61): "Failed to create plan with tolerance of: 0.500000"'.
+[ERROR] [1796349297.716226051] [bt_navigator]: Goal failed error_code:208 error_msg:'GridBasedplugin failed to plan from (-1.69, -0.07) [q: 0.00, 0.00, -0.43, 0.90] (yaw: -0.89) to (0.52, 4.31) [q: 0.00, 0.00, -0.30, 0.95] (yaw: -0.61): "Failed to create plan with tolerance of: 0.500000"'
+[INFO] [1796352526.722401754] [bt_navigator]: Begin navigating from current location (-1.90, 0.19) to (-2.08, -0.24)
+[INFO] [1796352526.723935539] [planner_server]: Computing path to goal.
+[INFO] [1796352526.744141179] [controller_server]: Received a goal, begin computing control effort.
+[INFO] [1796352535.272416909] [bt_navigator]: Begin navigating from current location (-1.79, -0.18) to (-1.67, -0.12)
+[ERROR] [1796352535.272526141] [NavigatorMutex]: Major error! Navigation requested while another navigation task is in progress! This likely occurred from an incorrectimplementation of a navigator plugin.
+[INFO] [1796352535.272998408] [bt_navigator]: Received goal preemption request
+[INFO] [1796352535.273371220] [bt_navigator]: Begin navigating from current location (-1.79, -0.18) to (-1.67, -0.12)
+[INFO] [1796352535.794964677] [planner_server]: Computing path to goal.
+[INFO] [1796352535.844896372] [controller_server]: Passing new path to controller.
+[ERROR] [1796352536.745338817] [controller_server]: Failed to make progress
+[INFO] [1796352536.746007896] [controller_server]: Optimizer reset
+[WARN] [1796352536.746066074] [controller_server]: [follow_path] [ActionServer] Aborting handle. error_code:105, error_msg:'Failed to make progress'.
+[INFO] [1796352536.763909403] [local_costmap.local_costmap]: Received request to clear entirely for all layers in local_costmap
+[INFO] [1796352536.763995238] [local_costmap.local_costmap]: Clearing all layers in costmap: local_costmap
+[INFO] [1796352536.767491492] [local_costmap.local_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[INFO] [1796352536.770315455] [controller_server]: Received a goal, begin computing control effort.
+[INFO] [1796352538.520942280] [controller_server]: Reached the goal!
+[INFO] [1796352538.521598578] [controller_server]: Optimizer reset
+[INFO] [1796352538.534324428] [bt_navigator]: Goal succeeded
+[INFO] [1796352542.143016035] [bt_navigator]: Begin navigating from current location (-1.75, -0.17) to (-1.81, -0.21)
+[INFO] [1796352542.144562949] [planner_server]: Computing path to goal.
+[INFO] [1796352542.163836069] [controller_server]: Received a goal, begin computing control effort.
+[INFO] [1796352543.113967790] [controller_server]: Reached the goal!
+[INFO] [1796352543.114580088] [controller_server]: Optimizer reset
+[INFO] [1796352543.115109206] [bt_navigator]: Goal succeeded
+[INFO] [1796352546.849382067] [amcl]: initialPoseReceived
+[WARN] [1796352546.849536276] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 3257.172000 but the latest data is at time 3257.136000, when looking up transform from frame [base_footprint] to frame [odom])
+[INFO] [1796352546.849572035] [amcl]: Setting pose (3257.172000): -0.835 -0.624 0.000
+[INFO] [1796352551.396348371] [bt_navigator]: Begin navigating from current location (-0.91, -0.64) to (-1.04, -0.60)
+[INFO] [1796352551.397629818] [planner_server]: Computing path to goal.
+[INFO] [1796352551.416296646] [controller_server]: Received a goal, begin computing control effort.
+[INFO] [1796352555.165376068] [controller_server]: Reached the goal!
+[INFO] [1796352555.166943516] [controller_server]: Optimizer reset
+[INFO] [1796352555.187291283] [bt_navigator]: Goal succeeded
+[INFO] [1796352570.729587369] [bt_navigator]: Begin navigating from current location (-1.53, -0.58) to (-1.58, -0.48)
+[INFO] [1796352570.731170601] [planner_server]: Computing path to goal.
+[INFO] [1796352570.751272318] [controller_server]: Received a goal, begin computing control effort.
+[INFO] [1796352572.502133740] [controller_server]: Reached the goal!
+[INFO] [1796352572.502957937] [controller_server]: Optimizer reset
+[INFO] [1796352572.521094670] [bt_navigator]: Goal succeeded
+[INFO] [1796352582.499256488] [bt_navigator]: Begin navigating from current location (-1.68, -0.43) to (-1.62, -0.50)
+[INFO] [1796352582.500807593] [planner_server]: Computing path to goal.
+[INFO] [1796352582.520170459] [controller_server]: Received a goal, begin computing control effort.
+[INFO] [1796352585.471084332] [controller_server]: Reached the goal!
+[INFO] [1796352585.471813964] [controller_server]: Optimizer reset
+[INFO] [1796352585.489675242] [bt_navigator]: Goal succeeded
+[INFO] [1796352588.797349681] [bt_navigator]: Begin navigating from current location (-1.70, -0.29) to (-1.83, -0.33)
+[INFO] [1796352588.799148233] [planner_server]: Computing path to goal.
+[INFO] [1796352588.817053861] [controller_server]: Received a goal, begin computing control effort.
+[INFO] [1796352590.568009569] [controller_server]: Reached the goal!
+[INFO] [1796352590.568665658] [controller_server]: Optimizer reset
+[INFO] [1796352590.586796105] [bt_navigator]: Goal succeeded
+[INFO] [1796352602.090855907] [rclcpp]: signal_handler(signum=2)
+[INFO] [1796352602.090940275] [amcl]: Running Nav2 LifecycleNode rcl preshutdown (amcl)
+[INFO] [1796352602.091051532] [amcl]: Deactivating
+[INFO] [1796352602.091096720] [amcl]: Destroying bond (amcl) to lifecycle manager.
+[INFO] [1796352602.191825723] [amcl]: Cleaning up
+[INFO] [1796352602.204711648] [amcl]: Destroying bond (amcl) to lifecycle manager.
+[INFO] [1796352602.204777509] [controller_server]: Running Nav2 LifecycleNode rcl preshutdown (controller_server)
+[INFO] [1796352602.204821369] [controller_server]: Deactivating
+[INFO] [1796352602.204853775] [MPPIController]: Deactivated MPPI Controller: FollowPath
+[INFO] [1796352602.204875286] [local_costmap.local_costmap]: Deactivating

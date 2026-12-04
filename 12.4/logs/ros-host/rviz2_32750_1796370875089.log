@@ -1,0 +1,23 @@
+[INFO] [1796370876.246275922] [rviz2]: Stereo is NOT SUPPORTED
+[INFO] [1796370876.246356573] [rviz2]: OpenGl version: 4.6 (GLSL 4.6)
+[INFO] [1796370876.258862725] [rviz2]: Stereo is NOT SUPPORTED
+[INFO] [1796370876.360350882] [rviz]: Subscribing to: /mobile_base/sensors/bumper_pointcloud
+[INFO] [1796370876.370830051] [rviz]: Subscribing to: /local_costmap/voxel_marked_cloud
+[INFO] [1796370876.371674942] [rviz]: Subscribing to: /local_costmap/voxel_marked_cloud
+[INFO] [1796370876.382291909] [rviz]: Subscribing to: /global_costmap/voxel_marked_cloud
+[INFO] [1796370876.383076016] [rviz]: Subscribing to: /global_costmap/voxel_marked_cloud
+[INFO] [1796370876.398322896] [rviz]: Subscribing to: /mobile_base/sensors/bumper_pointcloud
+[INFO] [1796370876.401055941] [rviz]: Subscribing to: /local_costmap/voxel_marked_cloud
+[INFO] [1796370876.404274513] [rviz]: Subscribing to: /global_costmap/voxel_marked_cloud
+[INFO] [1796370876.448739036] [nav2_rviz_selector_node]: Trying to load plugins...
+[INFO] [1796370876.483507025] [nav2_rviz_docking_panel_node]: Loading dock plugins
+[INFO] [1796370878.374298742] [rviz2]: Trying to create a map of size 60 x 60 using 1 swatches
+[ERROR] [1796370878.406029437] [rviz2]: rviz/glsl120/indexed_8bit_image.vert
+rviz/glsl120/indexed_8bit_image.frag
+ GLSL link result : 
+active samplers with a different type refer to the same texture image unit
+[INFO] [1796370879.878190812] [rviz2]: Trying to create a map of size 100 x 100 using 1 swatches
+[INFO] [1796370880.358417404] [rviz2]: Trying to create a map of size 111 x 102 using 1 swatches
+[INFO] [1796370881.893473870] [rviz2]: Trying to create a map of size 111 x 102 using 1 swatches
+[INFO] [1796370887.869160684] [rviz]: Message Filter dropping message: frame 'base_scan' at time 0.054 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1796371206.334736657] [rclcpp]: signal_handler(signum=2)

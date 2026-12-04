@@ -1,0 +1,1035 @@
+[INFO] [1796369010.638378456] [nav2_container]: Load Library: /opt/ros/lyrical/lib/libmap_server_core.so
+[INFO] [1796369010.649994172] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::CostmapFilterInfoServer>
+[INFO] [1796369010.650031772] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapSaver>
+[INFO] [1796369010.650038454] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>
+[INFO] [1796369010.650043985] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>
+[INFO] [1796369010.662551429] [map_server]: 
+	map_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796369010.662589711] [map_server]: Creating
+[INFO] [1796369010.662863463] [nav2_container]: Load Library: /opt/ros/lyrical/lib/libamcl_core.so
+[INFO] [1796369010.665791382] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>
+[INFO] [1796369010.665836256] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>
+[INFO] [1796369010.673315140] [amcl]: 
+	amcl lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796369010.673592159] [amcl]: Creating
+[INFO] [1796369010.720731136] [nav2_container]: Load Library: /opt/ros/lyrical/lib/libcontroller_server_core.so
+[INFO] [1796369010.723624861] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[INFO] [1796369010.723654056] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[INFO] [1796369010.731348814] [controller_server]: 
+	controller_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796369010.736779016] [controller_server]: Creating controller server
+[INFO] [1796369010.745493272] [local_costmap.local_costmap]: 
+	local_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796369010.745804164] [local_costmap.local_costmap]: Creating Costmap
+[INFO] [1796369010.746106549] [nav2_container]: Load Library: /opt/ros/lyrical/lib/libnav2_lifecycle_manager_core.so
+[INFO] [1796369010.747529192] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1796369010.747551984] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1796369010.756246544] [lifecycle_manager_nav2]: Creating
+[INFO] [1796369010.757402026] [lifecycle_manager_nav2]: [34m[1mCreating and initializing lifecycle publishers[0m[0m
+[INFO] [1796369010.757424808] [nav2_container]: Load Library: /opt/ros/lyrical/lib/libsmoother_server_core.so
+[INFO] [1796369010.759105584] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
+[INFO] [1796369010.759123237] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
+[INFO] [1796369010.759759277] [lifecycle_manager_nav2]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[INFO] [1796369010.773493567] [smoother_server]: 
+	smoother_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796369010.775006628] [smoother_server]: Creating smoother server
+[INFO] [1796369010.776814651] [nav2_container]: Load Library: /opt/ros/lyrical/lib/libplanner_server_core.so
+[INFO] [1796369010.778144409] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
+[INFO] [1796369010.778190456] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
+[INFO] [1796369010.786886097] [planner_server]: 
+	planner_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796369010.788196128] [planner_server]: Creating
+[INFO] [1796369010.797607018] [global_costmap.global_costmap]: 
+	global_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796369010.797845555] [global_costmap.global_costmap]: Creating Costmap
+[INFO] [1796369010.799295438] [nav2_container]: Load Library: /opt/ros/lyrical/lib/libroute_server_core.so
+[INFO] [1796369010.801119551] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_route::RouteServer>
+[INFO] [1796369010.801134950] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_route::RouteServer>
+[INFO] [1796369010.810620950] [route_server]: 
+	route_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796369010.812325370] [nav2_container]: Load Library: /opt/ros/lyrical/lib/libbehavior_server_core.so
+[INFO] [1796369010.813654707] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
+[INFO] [1796369010.813670357] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
+[INFO] [1796369010.822909735] [behavior_server]: 
+	behavior_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796369010.825892477] [nav2_container]: Load Library: /opt/ros/lyrical/lib/libbt_navigator_core.so
+[INFO] [1796369010.829695924] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
+[INFO] [1796369010.829766807] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
+[INFO] [1796369010.840305096] [bt_navigator]: 
+	bt_navigator lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796369010.841575674] [bt_navigator]: Creating
+[INFO] [1796369010.842910992] [nav2_container]: Load Library: /opt/ros/lyrical/lib/libwaypoint_follower_core.so
+[INFO] [1796369010.844292487] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>
+[INFO] [1796369010.844316753] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>
+[INFO] [1796369010.854542477] [waypoint_follower]: 
+	waypoint_follower lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796369010.855823765] [waypoint_follower]: Creating
+[INFO] [1796369010.858505964] [nav2_container]: Load Library: /opt/ros/lyrical/lib/libvelocity_smoother_core.so
+[INFO] [1796369010.859859637] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>
+[INFO] [1796369010.859875687] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>
+[INFO] [1796369010.869516347] [velocity_smoother]: 
+	velocity_smoother lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796369010.871354336] [nav2_container]: Load Library: /opt/ros/lyrical/lib/libcollision_monitor_core.so
+[INFO] [1796369010.874604458] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_collision_monitor::CollisionMonitor>
+[INFO] [1796369010.874653870] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_collision_monitor::CollisionMonitor>
+[INFO] [1796369010.891149788] [collision_monitor]: 
+	collision_monitor lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796369010.893091371] [nav2_container]: Load Library: /opt/ros/lyrical/lib/libopennav_docking_core.so
+[INFO] [1796369010.895454593] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<opennav_docking::DockingServer>
+[INFO] [1796369010.895474701] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<opennav_docking::DockingServer>
+[INFO] [1796369010.906216752] [docking_server]: 
+	docking_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796369010.906260834] [docking_server]: Creating docking_server
+[INFO] [1796369010.907792741] [nav2_container]: Load Library: /opt/ros/lyrical/lib/libopennav_following_core.so
+[INFO] [1796369010.909400679] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<opennav_following::FollowingServer>
+[INFO] [1796369010.909414916] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<opennav_following::FollowingServer>
+[INFO] [1796369010.919878957] [following_server]: 
+	following_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796369010.919914754] [following_server]: Creating following_server
+[INFO] [1796369010.994357783] [lifecycle_manager_nav2]: [34m[1mCreating and initializing lifecycle service servers[0m[0m
+[INFO] [1796369011.008464009] [lifecycle_manager_nav2]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1796369011.008507501] [lifecycle_manager_nav2]: [34m[1mConfiguring map_server[0m[0m
+[INFO] [1796369011.008808524] [map_server]: Configuring
+[INFO] [1796369011.008944088] [map_io]: Loading yaml file: /home/local-user/nav2_maps/tb3_first_map.yaml
+[INFO] [1796369011.009151426] [map_io]: resolution: 0.05
+[INFO] [1796369011.009161975] [map_io]: origin[0]: -0.958
+[INFO] [1796369011.009165572] [map_io]: origin[1]: -2.076
+[INFO] [1796369011.009168718] [map_io]: origin[2]: 0
+[INFO] [1796369011.009171994] [map_io]: free_thresh: 0.196
+[INFO] [1796369011.009175080] [map_io]: occupied_thresh: 0.65
+[INFO] [1796369011.009179408] [map_io]: mode: trinary
+[INFO] [1796369011.009183225] [map_io]: negate: 0
+[INFO] [1796369011.009360106] [map_io]: Loading image_file: /home/local-user/nav2_maps/tb3_first_map.pgm
+[INFO] [1796369011.009779972] [map_io]: Read map /home/local-user/nav2_maps/tb3_first_map.pgm: 112 X 103 map @ 0.05 m/cell
+[INFO] [1796369011.014819021] [lifecycle_manager_nav2]: [34m[1mConfiguring amcl[0m[0m
+[INFO] [1796369011.014953352] [amcl]: Configuring
+[INFO] [1796369011.015955347] [amcl]: initTransforms
+[INFO] [1796369011.022803361] [amcl]: initPubSub
+[INFO] [1796369011.026813555] [amcl]: Subscribed to map topic.
+[INFO] [1796369011.031799415] [lifecycle_manager_nav2]: [34m[1mConfiguring controller_server[0m[0m
+[INFO] [1796369011.031934808] [controller_server]: Configuring controller interface
+[INFO] [1796369011.031978350] [local_costmap.local_costmap]: Configuring
+[INFO] [1796369011.036069565] [local_costmap.local_costmap]: Using plugin "voxel_layer"
+[INFO] [1796369011.038311661] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[INFO] [1796369011.042037423] [local_costmap.local_costmap]: Initialized plugin "voxel_layer"
+[INFO] [1796369011.042067729] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[INFO] [1796369011.042605696] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1796369011.042622978] [local_costmap.local_costmap]: Using costmap filter "keepout_filter"
+[INFO] [1796369011.045657998] [local_costmap.local_costmap]: Initialized costmap filter "keepout_filter"
+[INFO] [1796369011.065851995] [controller_server]: Controller frequency set to 20.0000Hz
+[INFO] [1796369011.065888984] [controller_server]: getting progress checker plugins..
+[INFO] [1796369011.065921986] [controller_server]: getting goal checker plugins..
+[INFO] [1796369011.065951281] [controller_server]: getting controller plugins..
+[INFO] [1796369011.065998639] [controller_server]: getting path handler plugins..
+[INFO] [1796369011.066649247] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[INFO] [1796369011.066670216] [controller_server]: Controller Server has progress_checker  progress checkers available.
+[INFO] [1796369011.067065305] [controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[INFO] [1796369011.067078660] [controller_server]: Controller Server has general_goal_checker  goal checkers available.
+[INFO] [1796369011.067579638] [controller_server]: Created path handler : PathHandler of type nav2_controller::FeasiblePathHandler
+[INFO] [1796369011.067593484] [controller_server]: Controller Server has PathHandler  path handlers available.
+[INFO] [1796369011.068384784] [controller_server]: Created controller : FollowPath of type nav2_mppi_controller::MPPIController
+[INFO] [1796369011.069694175] [controller_server]: Loaded motion model plugin: mppi::DiffDriveMotionModel
+[INFO] [1796369011.069713290] [controller_server]: Controller period is equal to model dt. Control sequence shifting is ON
+[INFO] [1796369011.071759790] [controller_server]: ConstraintCritic instantiated with 1 power and 4.000000 weight.
+[INFO] [1796369011.071787792] [controller_server]: Critic loaded : mppi::critics::ConstraintCritic
+[INFO] [1796369011.071988137] [controller_server]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on circular cost.
+[INFO] [1796369011.072002995] [controller_server]: Critic loaded : mppi::critics::CostCritic
+[INFO] [1796369011.072061324] [controller_server]: GoalCritic instantiated with 1 power and 5.000000 weight.
+[INFO] [1796369011.072070030] [controller_server]: Critic loaded : mppi::critics::GoalCritic
+[INFO] [1796369011.072127859] [controller_server]: GoalAngleCritic instantiated with 1 power, 3.000000 weight, 0.500000 angular threshold and symmetric_yaw_tolerance disabled
+[INFO] [1796369011.072136485] [controller_server]: Critic loaded : mppi::critics::GoalAngleCritic
+[INFO] [1796369011.072220131] [controller_server]: ReferenceTrajectoryCritic instantiated with 1 power and 14.000000 weight
+[INFO] [1796369011.072229439] [controller_server]: Critic loaded : mppi::critics::PathAlignCritic
+[INFO] [1796369011.072301253] [controller_server]: Critic loaded : mppi::critics::PathFollowCritic
+[INFO] [1796369011.072379159] [controller_server]: PathAngleCritic instantiated with 1 power and 2.000000 weight. Mode set to: Forward Preference
+[INFO] [1796369011.072387785] [controller_server]: Critic loaded : mppi::critics::PathAngleCritic
+[INFO] [1796369011.072454540] [controller_server]: PreferForwardCritic instantiated with 1 power and 5.000000 weight.
+[INFO] [1796369011.072462876] [controller_server]: Critic loaded : mppi::critics::PreferForwardCritic
+[INFO] [1796369011.073318677] [controller_server]: Loaded trajectory validator plugin: mppi::DefaultOptimalTrajectoryValidator
+[INFO] [1796369011.075976440] [controller_server]: Optimizer reset
+[INFO] [1796369011.081184906] [MPPIController]: Configured MPPI Controller: FollowPath
+[INFO] [1796369011.081218399] [controller_server]: Controller Server has FollowPath  controllers available.
+[INFO] [1796369011.094646947] [lifecycle_manager_nav2]: [34m[1mConfiguring smoother_server[0m[0m
+[INFO] [1796369011.094844076] [smoother_server]: Configuring smoother server
+[INFO] [1796369011.099868638] [smoother_server]: Created smoother : simple_smoother of type nav2_smoother::SimpleSmoother
+[INFO] [1796369011.100022155] [smoother_server]: Created smoother : route_smoother of type nav2_smoother::SimpleSmoother
+[INFO] [1796369011.100096154] [smoother_server]: Smoother Server has simple_smoother route_smoother  smoothers available.
+[INFO] [1796369011.107155493] [lifecycle_manager_nav2]: [34m[1mConfiguring planner_server[0m[0m
+[INFO] [1796369011.107310744] [planner_server]: Configuring
+[INFO] [1796369011.107354345] [global_costmap.global_costmap]: Configuring
+[INFO] [1796369011.111397601] [global_costmap.global_costmap]: Using plugin "static_layer"
+[INFO] [1796369011.111673708] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[INFO] [1796369011.112372235] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[INFO] [1796369011.112386381] [global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[INFO] [1796369011.112512247] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[INFO] [1796369011.113487281] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[INFO] [1796369011.113501077] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[INFO] [1796369011.113616864] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1796369011.113624598] [global_costmap.global_costmap]: Using costmap filter "keepout_filter"
+[INFO] [1796369011.114587049] [global_costmap.global_costmap]: Initialized costmap filter "keepout_filter"
+[INFO] [1796369011.114600494] [global_costmap.global_costmap]: Using costmap filter "speed_filter"
+[INFO] [1796369011.115385313] [global_costmap.global_costmap]: Initialized costmap filter "speed_filter"
+[INFO] [1796369011.130512539] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner::NavfnPlanner
+[INFO] [1796369011.130544880] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[INFO] [1796369011.130653133] [planner_server]: Planner Server has GridBased  planners available.
+[INFO] [1796369011.143498369] [lifecycle_manager_nav2]: [34m[1mConfiguring route_server[0m[0m
+[INFO] [1796369011.143628983] [route_server]: Configuring
+[INFO] [1796369011.164438783] [route_server]: Created GraphFileLoader GeoJsonGraphFileLoader of type nav2_route::GeoJsonGraphFileLoader
+[INFO] [1796369011.164471023] [route_server]: Configuring geojson graph file loader
+[INFO] [1796369011.164478818] [route_server]: Loading graph file from /home/local-user/.local/share/shao-bing-rviz-pose/share/nav2_bringup/graphs/turtlebot3_graph.geojson, by parser nav2_route::GeoJsonGraphFileLoader
+[INFO] [1796369011.166871355] [route_server]: Created edge cost function plugin DistanceScorer of type nav2_route::DistanceScorer
+[INFO] [1796369011.166895099] [route_server]: Configuring distance scorer.
+[INFO] [1796369011.166960291] [route_server]: Created edge cost function plugin CostmapScorer of type nav2_route::CostmapScorer
+[INFO] [1796369011.166971122] [route_server]: Configuring costmap scorer.
+[INFO] [1796369011.168570404] [route_server]: Created route operation AdjustSpeedLimit of type nav2_route::AdjustSpeedLimit
+[INFO] [1796369011.168586915] [route_server]: Configuring Adjust speed limit operation.
+[INFO] [1796369011.169463205] [route_server]: Created route operation ReroutingService of type nav2_route::ReroutingService
+[INFO] [1796369011.169476840] [route_server]: Configuring Rerouting service operation.
+[INFO] [1796369011.170593680] [route_server]: Created route operation CollisionMonitor of type nav2_route::CollisionMonitor
+[INFO] [1796369011.170652701] [route_server]: Using costmap topic: local_costmap/costmap_raw instead of server costmap topic: global_costmap/costmap_raw for CollisionMonitor.
+[INFO] [1796369011.173181773] [lifecycle_manager_nav2]: [34m[1mConfiguring behavior_server[0m[0m
+[INFO] [1796369011.173305435] [behavior_server]: Configuring
+[INFO] [1796369011.175427636] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors::Spin
+[INFO] [1796369011.176438968] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors::BackUp
+[INFO] [1796369011.177309617] [behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors::DriveOnHeading
+[INFO] [1796369011.178051255] [behavior_server]: Creating behavior plugin assisted_teleop of type nav2_behaviors::AssistedTeleop
+[INFO] [1796369011.179326972] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors::Wait
+[INFO] [1796369011.182450337] [behavior_server]: Configuring spin
+[INFO] [1796369011.189240102] [behavior_server]: Configuring backup
+[INFO] [1796369011.195908099] [behavior_server]: Configuring drive_on_heading
+[INFO] [1796369011.201850078] [behavior_server]: Configuring assisted_teleop
+[INFO] [1796369011.209522635] [behavior_server]: Configuring wait
+[INFO] [1796369011.216018991] [lifecycle_manager_nav2]: [34m[1mConfiguring velocity_smoother[0m[0m
+[INFO] [1796369011.216135960] [velocity_smoother]: Configuring velocity smoother
+[INFO] [1796369011.219507619] [lifecycle_manager_nav2]: [34m[1mConfiguring collision_monitor[0m[0m
+[INFO] [1796369011.219628886] [collision_monitor]: Configuring
+[INFO] [1796369011.221692758] [collision_monitor]: [scan]: Creating Scan
+[INFO] [1796369011.226388595] [collision_monitor]: [FootprintApproach]: Creating Polygon
+[INFO] [1796369011.226459568] [collision_monitor]: [FootprintApproach]: Polygon points are not defined. Using dynamic subscription instead.
+[INFO] [1796369011.226612153] [collision_monitor]: [FootprintApproach]: Making footprint subscriber on local_costmap/published_footprint topic
+[INFO] [1796369011.233743458] [collision_monitor]: Collision monitor is enabled at startup.
+[INFO] [1796369011.234091299] [lifecycle_manager_nav2]: [34m[1mConfiguring bt_navigator[0m[0m
+[INFO] [1796369011.234228345] [bt_navigator]: Configuring
+[INFO] [1796369011.236953504] [bt_navigator]: Creating navigator id navigate_to_pose of type nav2_bt_navigator::NavigateToPoseNavigator
+[INFO] [1796369011.238509145] [bt_navigator]: Error_code parameters were set to: assisted_teleop backup compute_path dock_robot drive_on_heading follow_object follow_path nav_thru_poses nav_to_pose route spin smoother undock_robot wait
+[INFO] [1796369011.253231985] [bt_navigator_navigate_to_pose_rclcpp_node]: 
+	bt_navigator_navigate_to_pose_rclcpp_node lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796369011.309718334] [bt_navigator]: Creating navigator id navigate_through_poses of type nav2_bt_navigator::NavigateThroughPosesNavigator
+[INFO] [1796369011.311156956] [bt_navigator]: Error_code parameters were set to: assisted_teleop backup compute_path dock_robot drive_on_heading follow_object follow_path nav_thru_poses nav_to_pose route spin smoother undock_robot wait
+[INFO] [1796369011.325073777] [bt_navigator_navigate_through_poses_rclcpp_node]: 
+	bt_navigator_navigate_through_poses_rclcpp_node lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796369011.332767624] [lifecycle_manager_nav2]: [34m[1mConfiguring waypoint_follower[0m[0m
+[INFO] [1796369011.332910391] [waypoint_follower]: Configuring
+[INFO] [1796369011.352749515] [waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint
+[INFO] [1796369011.353047082] [lifecycle_manager_nav2]: [34m[1mConfiguring docking_server[0m[0m
+[INFO] [1796369011.353162989] [docking_server]: Configuring docking_server
+[INFO] [1796369011.353407466] [docking_server]: Controller frequency set to 50.0000Hz
+[INFO] [1796369011.372591353] [docking_server]: Created charging dock plugin simple_charging_dock of type opennav_docking::SimpleChargingDock
+[WARN] [1796369011.375744604] [docking_server]: Dock database filepath nor dock parameters set. Docking actions can only be executed specifying the dock pose via the action request. Or update the dock database via the reload_database service.
+[INFO] [1796369011.375790339] [docking_server]: Docking Server has 1 dock types and 0 dock instances available.
+[INFO] [1796369011.377455285] [lifecycle_manager_nav2]: [34m[1mConfiguring following_server[0m[0m
+[INFO] [1796369011.377601789] [following_server]: Configuring following_server
+[INFO] [1796369011.377805200] [following_server]: Controller frequency set to 50.0000Hz
+[INFO] [1796369011.387000616] [lifecycle_manager_nav2]: [34m[1mActivating map_server[0m[0m
+[INFO] [1796369011.387095995] [map_server]: Activating
+[INFO] [1796369011.387217352] [map_server]: Creating bond (map_server) to lifecycle manager.
+[INFO] [1796369011.387331736] [amcl]: Received a 112 X 103 map @ 0.050 m/pix
+[INFO] [1796369011.387333710] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 112 X 103 at 0.050000 m/pix
+[WARN] [1796369011.387379706] [global_costmap.global_costmap]: StaticLayer: Costmap origin coordinates are not perfectly aligned with the resolution. This may cause misalignment aliasing between rolling and non-rolling costmaps.
+Map origin: (-1, -2) | Resolution: 0
+[INFO] [1796369011.641874383] [lifecycle_manager_nav2]: Server map_server connected with bond.
+[INFO] [1796369011.641916241] [lifecycle_manager_nav2]: [34m[1mActivating amcl[0m[0m
+[INFO] [1796369011.642235158] [amcl]: Activating
+[INFO] [1796369011.642297404] [amcl]: Creating bond (amcl) to lifecycle manager.
+[WARN] [1796369011.895475798] [amcl]: New subscription discovered on topic '/particle_cloud', requesting incompatible QoS. No messages will be sent to it. Last incompatible policy: RELIABILITY_QOS_POLICY
+[INFO] [1796369011.897070452] [lifecycle_manager_nav2]: Server amcl connected with bond.
+[INFO] [1796369011.897113853] [lifecycle_manager_nav2]: [34m[1mActivating controller_server[0m[0m
+[INFO] [1796369011.897480269] [controller_server]: Activating
+[INFO] [1796369011.897522468] [local_costmap.local_costmap]: Activating
+[INFO] [1796369011.897534710] [local_costmap.local_costmap]: Checking transform
+[INFO] [1796369011.897570347] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796369012.397650009] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796369012.897620095] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796369013.397647489] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796369013.602629156] [amcl]: createLaserObject
+[INFO] [1796369013.897749482] [local_costmap.local_costmap]: start
+[INFO] [1796369013.899412775] [local_costmap.local_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[INFO] [1796369014.101095859] [MPPIController]: Activated MPPI Controller: FollowPath
+[INFO] [1796369014.101405458] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[INFO] [1796369014.356460754] [lifecycle_manager_nav2]: Server controller_server connected with bond.
+[INFO] [1796369014.356505418] [lifecycle_manager_nav2]: [34m[1mActivating smoother_server[0m[0m
+[INFO] [1796369014.356864840] [smoother_server]: Activating
+[INFO] [1796369014.356904585] [smoother_server]: Creating bond (smoother_server) to lifecycle manager.
+[INFO] [1796369014.613050772] [lifecycle_manager_nav2]: Server smoother_server connected with bond.
+[INFO] [1796369014.613090747] [lifecycle_manager_nav2]: [34m[1mActivating planner_server[0m[0m
+[INFO] [1796369014.613436995] [planner_server]: Activating
+[INFO] [1796369014.613518778] [global_costmap.global_costmap]: Activating
+[INFO] [1796369014.613606271] [global_costmap.global_costmap]: Checking transform
+[INFO] [1796369014.613628493] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796369015.113696823] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1796369015.402656321] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1796369015.613687498] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796369016.113687080] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796369016.613725504] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796369017.113695460] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1796369017.418487335] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1796369017.613692237] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796369018.113740440] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796369018.613705106] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796369019.113696402] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796369019.613698579] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1796369019.614840576] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1796369020.113695295] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796369020.613691671] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796369021.113698857] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796369021.613689522] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1796369021.810371478] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1796369022.113691398] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796369022.613701920] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796369023.113696692] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796369023.613688119] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1796369024.006490550] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1796369024.113693511] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796369024.613697712] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796369025.113688507] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796369025.613694491] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796369026.113690786] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1796369026.202518152] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1796369026.613695457] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796369027.113699006] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796369027.613686676] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796369028.113686869] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1796369028.218331502] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1796369028.613690808] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796369029.113689769] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796369029.613700752] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796369030.113717456] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1796369030.414246563] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1796369030.613696990] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796369031.113697473] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796369031.613700141] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796369032.113697268] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1796369032.610471935] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1796369032.613696158] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796369033.113719174] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796369033.613700762] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796369034.113693851] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796369034.613710745] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1796369034.806519424] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1796369035.113699076] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796369035.613695201] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796369036.113713448] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796369036.613700356] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1796369037.002180029] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1796369037.113698194] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796369037.613706151] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796369038.113696245] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796369038.591173092] [amcl]: initialPoseReceived
+[WARN] [1796369038.591320899] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 25.203000 but the latest data is at time 25.200000, when looking up transform from frame [base_footprint] to frame [odom])
+[INFO] [1796369038.591346316] [amcl]: Setting pose (25.203000): -2.000 -0.500 0.000
+[INFO] [1796369038.613696218] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1796369039.113706009] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Lookup would require extrapolation into the past.  Requested time 25.704000 but the earliest data is at time 26.401000, when looking up transform from frame [base_link] to frame [map]
+[INFO] [1796369039.613701222] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Lookup would require extrapolation into the past.  Requested time 26.208000 but the earliest data is at time 26.401000, when looking up transform from frame [base_link] to frame [map]
+[INFO] [1796369040.113744506] [global_costmap.global_costmap]: start
+[INFO] [1796369040.115157490] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[INFO] [1796369040.116591072] [global_costmap.global_costmap]: SpeedFilter: Subscribing to "/speed_costmap_filter_info" topic for filter info...
+[WARN] [1796369041.114812920] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369041.114897117] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[INFO] [1796369041.119927550] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[INFO] [1796369041.122705068] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[INFO] [1796369041.379000765] [lifecycle_manager_nav2]: Server planner_server connected with bond.
+[INFO] [1796369041.379046971] [lifecycle_manager_nav2]: [34m[1mActivating route_server[0m[0m
+[INFO] [1796369041.379436109] [route_server]: Activating
+[INFO] [1796369041.379720852] [route_server]: Creating bond (route_server) to lifecycle manager.
+[INFO] [1796369041.636626861] [lifecycle_manager_nav2]: Server route_server connected with bond.
+[INFO] [1796369041.636672607] [lifecycle_manager_nav2]: [34m[1mActivating behavior_server[0m[0m
+[INFO] [1796369041.637087232] [behavior_server]: Activating
+[INFO] [1796369041.637109254] [behavior_server]: Activating spin
+[INFO] [1796369041.637124462] [behavior_server]: Activating backup
+[INFO] [1796369041.637133409] [behavior_server]: Activating drive_on_heading
+[INFO] [1796369041.637141644] [behavior_server]: Activating assisted_teleop
+[INFO] [1796369041.637149840] [behavior_server]: Activating wait
+[INFO] [1796369041.637157724] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[INFO] [1796369041.893532088] [lifecycle_manager_nav2]: Server behavior_server connected with bond.
+[INFO] [1796369041.893565301] [lifecycle_manager_nav2]: [34m[1mActivating velocity_smoother[0m[0m
+[INFO] [1796369041.893816200] [velocity_smoother]: Activating
+[INFO] [1796369041.893875000] [velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.
+[WARN] [1796369042.113699742] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[INFO] [1796369042.151399526] [lifecycle_manager_nav2]: Server velocity_smoother connected with bond.
+[INFO] [1796369042.151435293] [lifecycle_manager_nav2]: [34m[1mActivating collision_monitor[0m[0m
+[INFO] [1796369042.151734493] [collision_monitor]: Activating
+[INFO] [1796369042.151844138] [collision_monitor]: Creating bond (collision_monitor) to lifecycle manager.
+[INFO] [1796369042.409132092] [lifecycle_manager_nav2]: Server collision_monitor connected with bond.
+[INFO] [1796369042.409187696] [lifecycle_manager_nav2]: [34m[1mActivating bt_navigator[0m[0m
+[INFO] [1796369042.409568589] [bt_navigator]: Activating
+[INFO] [1796369042.469961758] [bt_navigator]: Created BT from ID: NavigateToPoseWReplanningAndRecovery
+[INFO] [1796369042.535191558] [bt_navigator]: Created BT from ID: NavigateThroughPosesWReplanningAndRecovery
+[INFO] [1796369042.536310051] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[INFO] [1796369042.794444568] [lifecycle_manager_nav2]: Server bt_navigator connected with bond.
+[INFO] [1796369042.794482459] [lifecycle_manager_nav2]: [34m[1mActivating waypoint_follower[0m[0m
+[INFO] [1796369042.794908216] [waypoint_follower]: Activating
+[INFO] [1796369042.794934215] [waypoint_follower]: Creating bond (waypoint_follower) to lifecycle manager.
+[INFO] [1796369043.053398600] [lifecycle_manager_nav2]: Server waypoint_follower connected with bond.
+[INFO] [1796369043.053443714] [lifecycle_manager_nav2]: [34m[1mActivating docking_server[0m[0m
+[INFO] [1796369043.053831600] [docking_server]: Activating docking_server
+[INFO] [1796369043.066880848] [docking_server]: Creating bond (docking_server) to lifecycle manager.
+[WARN] [1796369043.112887406] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[INFO] [1796369043.325134809] [lifecycle_manager_nav2]: Server docking_server connected with bond.
+[INFO] [1796369043.325216793] [lifecycle_manager_nav2]: [34m[1mActivating following_server[0m[0m
+[INFO] [1796369043.325944554] [following_server]: Activating following_server
+[INFO] [1796369043.329095370] [following_server]: Creating bond (following_server) to lifecycle manager.
+[INFO] [1796369043.587426716] [lifecycle_manager_nav2]: Server following_server connected with bond.
+[INFO] [1796369043.587464537] [lifecycle_manager_nav2]: [34m[1mManaged nodes are active[0m[0m
+[INFO] [1796369043.587505844] [lifecycle_manager_nav2]: [34m[1mCreating bond timer...[0m[0m
+[WARN] [1796369044.114752511] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369045.113753016] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369046.112770262] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369047.114904370] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369047.114970715] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369048.113726341] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369049.112736774] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369050.114703980] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369051.113826673] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369052.112732100] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369053.114724684] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369053.114761743] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369054.113835064] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369055.112714803] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369056.115000485] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369057.113858863] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369058.112765152] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369059.114747716] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369059.114780918] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369060.113741228] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369061.112844835] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369062.114782085] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369063.113787960] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369064.112908319] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369065.114723771] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369065.114759939] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369066.113834191] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369067.112776166] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369068.114946162] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369069.113789843] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369070.112747618] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369071.114723149] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369071.114776179] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369072.113722792] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369073.112749386] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369074.114861172] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369075.113731714] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369076.112918397] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369077.114835639] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369077.114873490] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369078.113861201] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369079.112931486] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369080.114791512] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369081.113787398] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369082.112793833] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369083.114748436] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369083.114774545] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369084.113778265] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369085.112885900] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369086.114783045] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369087.113791345] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369088.112775178] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369089.114750589] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369089.114781467] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369090.113756955] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369091.112770915] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369092.114787674] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369093.113780314] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369094.112825662] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369095.114744457] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369095.114777469] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369096.113788343] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369097.112789098] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369098.114724285] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369099.113782958] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369100.112743768] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369101.114748224] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369101.114779883] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369102.113753117] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369103.112795931] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369104.114739723] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369105.113801172] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369106.112751362] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369107.114700615] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369107.114732685] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369108.113751413] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369109.112740967] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369110.114759770] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369111.113802253] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[INFO] [1796369111.621673595] [bt_navigator]: Begin navigating from current location (-1.97, -0.49) to (0.51, -0.08)
+[INFO] [1796369111.622838925] [planner_server]: Computing path to goal.
+[WARN] [1796369111.623002191] [planner_server]: GridBasedplugin failed to plan from (-1.97, -0.49) [q: 0.00, 0.00, -0.01, 1.00] (yaw: -0.02) to (0.51, -0.08) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00): "Start Coordinates of(-1.974038, -0.491609) was outside bounds"
+[WARN] [1796369111.623020255] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:203, error_msg:'GridBasedplugin failed to plan from (-1.97, -0.49) [q: 0.00, 0.00, -0.01, 1.00] (yaw: -0.02) to (0.51, -0.08) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00): "Start Coordinates of(-1.974038, -0.491609) was outside bounds"'.
+[WARN] [1796369111.642599832] [bt_navigator]: NavigateToPoseNavigator::goalCompleted error 203:GridBasedplugin failed to plan from (-1.97, -0.49) [q: 0.00, 0.00, -0.01, 1.00] (yaw: -0.02) to (0.51, -0.08) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00): "Start Coordinates of(-1.974038, -0.491609) was outside bounds".
+[WARN] [1796369111.642634287] [bt_navigator]: [navigate_to_pose] [ActionServer] Aborting handle. error_code:203, error_msg:'GridBasedplugin failed to plan from (-1.97, -0.49) [q: 0.00, 0.00, -0.01, 1.00] (yaw: -0.02) to (0.51, -0.08) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00): "Start Coordinates of(-1.974038, -0.491609) was outside bounds"'.
+[ERROR] [1796369111.642761966] [bt_navigator]: Goal failed error_code:203 error_msg:'GridBasedplugin failed to plan from (-1.97, -0.49) [q: 0.00, 0.00, -0.01, 1.00] (yaw: -0.02) to (0.51, -0.08) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00): "Start Coordinates of(-1.974038, -0.491609) was outside bounds"'
+[WARN] [1796369112.112734430] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369113.114797666] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369113.114832591] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369114.113766411] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369115.112750475] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369116.114730194] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369117.113744805] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[INFO] [1796369117.221365337] [bt_navigator]: Begin navigating from current location (-1.97, -0.49) to (-0.66, 2.15)
+[INFO] [1796369117.222427565] [planner_server]: Computing path to goal.
+[WARN] [1796369117.222545746] [planner_server]: GridBasedplugin failed to plan from (-1.97, -0.49) [q: 0.00, 0.00, -0.01, 1.00] (yaw: -0.02) to (-0.66, 2.15) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00): "Start Coordinates of(-1.974038, -0.491609) was outside bounds"
+[WARN] [1796369117.222565994] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:203, error_msg:'GridBasedplugin failed to plan from (-1.97, -0.49) [q: 0.00, 0.00, -0.01, 1.00] (yaw: -0.02) to (-0.66, 2.15) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00): "Start Coordinates of(-1.974038, -0.491609) was outside bounds"'.
+[WARN] [1796369117.240678968] [bt_navigator]: NavigateToPoseNavigator::goalCompleted error 203:GridBasedplugin failed to plan from (-1.97, -0.49) [q: 0.00, 0.00, -0.01, 1.00] (yaw: -0.02) to (-0.66, 2.15) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00): "Start Coordinates of(-1.974038, -0.491609) was outside bounds".
+[WARN] [1796369117.240766531] [bt_navigator]: [navigate_to_pose] [ActionServer] Aborting handle. error_code:203, error_msg:'GridBasedplugin failed to plan from (-1.97, -0.49) [q: 0.00, 0.00, -0.01, 1.00] (yaw: -0.02) to (-0.66, 2.15) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00): "Start Coordinates of(-1.974038, -0.491609) was outside bounds"'.
+[ERROR] [1796369117.240912024] [bt_navigator]: Goal failed error_code:203 error_msg:'GridBasedplugin failed to plan from (-1.97, -0.49) [q: 0.00, 0.00, -0.01, 1.00] (yaw: -0.02) to (-0.66, 2.15) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00): "Start Coordinates of(-1.974038, -0.491609) was outside bounds"'
+[WARN] [1796369118.112815641] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369119.114708488] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369119.114741640] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369120.113819951] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369121.112789517] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[INFO] [1796369121.765190326] [amcl]: initialPoseReceived
+[WARN] [1796369121.765301724] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 108.378000 but the latest data is at time 108.360000, when looking up transform from frame [base_footprint] to frame [odom])
+[INFO] [1796369121.765322413] [amcl]: Setting pose (108.378000): -2.000 -0.500 0.000
+[WARN] [1796369122.114750001] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.49) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369123.113790480] [global_costmap.global_costmap]: Sensor origin at (-2.07, -0.47) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369124.112787328] [global_costmap.global_costmap]: Sensor origin at (-2.07, -0.47) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[INFO] [1796369124.797162348] [amcl]: initialPoseReceived
+[WARN] [1796369124.797250342] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 111.411000 but the latest data is at time 111.384000, when looking up transform from frame [base_footprint] to frame [odom])
+[INFO] [1796369124.797263928] [amcl]: Setting pose (111.411000): -2.000 -0.500 0.000
+[WARN] [1796369125.114753883] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369125.114789469] [global_costmap.global_costmap]: Sensor origin at (-2.07, -0.47) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369126.113672975] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369127.112710048] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369128.114745973] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369129.113772125] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369130.112786326] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[INFO] [1796369130.821367020] [bt_navigator]: Begin navigating from current location (-1.97, -0.50) to (-0.06, 1.16)
+[INFO] [1796369130.822191623] [planner_server]: Computing path to goal.
+[WARN] [1796369130.822348466] [planner_server]: GridBasedplugin failed to plan from (-1.97, -0.50) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00) to (-0.06, 1.16) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00): "Start Coordinates of(-1.973174, -0.498010) was outside bounds"
+[WARN] [1796369130.822374926] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:203, error_msg:'GridBasedplugin failed to plan from (-1.97, -0.50) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00) to (-0.06, 1.16) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00): "Start Coordinates of(-1.973174, -0.498010) was outside bounds"'.
+[WARN] [1796369130.842893490] [bt_navigator]: NavigateToPoseNavigator::goalCompleted error 203:GridBasedplugin failed to plan from (-1.97, -0.50) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00) to (-0.06, 1.16) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00): "Start Coordinates of(-1.973174, -0.498010) was outside bounds".
+[WARN] [1796369130.842939977] [bt_navigator]: [navigate_to_pose] [ActionServer] Aborting handle. error_code:203, error_msg:'GridBasedplugin failed to plan from (-1.97, -0.50) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00) to (-0.06, 1.16) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00): "Start Coordinates of(-1.973174, -0.498010) was outside bounds"'.
+[ERROR] [1796369130.843090399] [bt_navigator]: Goal failed error_code:203 error_msg:'GridBasedplugin failed to plan from (-1.97, -0.50) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00) to (-0.06, 1.16) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00): "Start Coordinates of(-1.973174, -0.498010) was outside bounds"'
+[WARN] [1796369131.114734596] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369131.114767097] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369132.113738207] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369133.112762997] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369134.114757444] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369135.113739714] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369136.112771297] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[INFO] [1796369136.733235185] [bt_navigator]: Begin navigating from current location (-1.97, -0.50) to (-1.99, 0.39)
+[INFO] [1796369136.734251446] [planner_server]: Computing path to goal.
+[WARN] [1796369136.734397319] [planner_server]: GridBasedplugin failed to plan from (-1.97, -0.50) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00) to (-1.99, 0.39) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00): "Start Coordinates of(-1.973174, -0.498010) was outside bounds"
+[WARN] [1796369136.734425813] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle. error_code:203, error_msg:'GridBasedplugin failed to plan from (-1.97, -0.50) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00) to (-1.99, 0.39) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00): "Start Coordinates of(-1.973174, -0.498010) was outside bounds"'.
+[WARN] [1796369136.752693616] [bt_navigator]: NavigateToPoseNavigator::goalCompleted error 203:GridBasedplugin failed to plan from (-1.97, -0.50) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00) to (-1.99, 0.39) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00): "Start Coordinates of(-1.973174, -0.498010) was outside bounds".
+[WARN] [1796369136.752733881] [bt_navigator]: [navigate_to_pose] [ActionServer] Aborting handle. error_code:203, error_msg:'GridBasedplugin failed to plan from (-1.97, -0.50) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00) to (-1.99, 0.39) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00): "Start Coordinates of(-1.973174, -0.498010) was outside bounds"'.
+[ERROR] [1796369136.752839579] [bt_navigator]: Goal failed error_code:203 error_msg:'GridBasedplugin failed to plan from (-1.97, -0.50) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00) to (-1.99, 0.39) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00): "Start Coordinates of(-1.973174, -0.498010) was outside bounds"'
+[WARN] [1796369137.114765934] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369137.114799217] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369138.113772000] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369139.112747217] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369140.114779274] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369141.113775110] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369142.112758583] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369143.114679422] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369143.114705361] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369144.113732465] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369145.112965294] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369146.114736844] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369147.113768888] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369148.112768872] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369149.114720158] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369149.114754202] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369150.113786516] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369151.112815253] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369152.114794422] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369153.113744412] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369154.112871644] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369155.114735646] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369155.114768748] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369156.113741150] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369157.112762905] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369158.114760688] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369159.113767575] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369160.112823313] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369161.115552665] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369161.115596958] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369162.113823093] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369163.112818679] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369164.114790163] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369165.113831624] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369166.112880409] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369167.114712362] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369167.114750794] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369168.113715401] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369169.113151231] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369170.114701526] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369171.113694848] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369172.112917147] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369173.114787161] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369173.114820404] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369174.113797955] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369175.112872328] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369176.114733806] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369177.113784024] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369178.112818502] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369179.114720536] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369179.114757516] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369180.113779290] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369181.112955754] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369182.114747001] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369183.113796878] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369184.112848338] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369185.114785798] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369185.114816736] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369186.113779209] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369187.112752172] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369188.114762469] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369189.113769065] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369190.112766955] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369191.114735764] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369191.114765249] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369192.113773859] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369193.112929394] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369194.114727223] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369195.113723550] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369196.112829181] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369197.114784845] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369197.114814721] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369198.113775261] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369199.112795643] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369200.114763691] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369201.113756771] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369202.112819953] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369203.114750982] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369203.114787279] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369204.113799887] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369205.112812564] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369206.114681226] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369207.113739549] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369208.112776321] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369209.114774194] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369209.114800434] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369210.113783235] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369211.112820529] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369212.114766224] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369213.113795914] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369214.112894792] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369215.114718951] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369215.114745390] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369216.113792883] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369217.112789520] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369218.114749402] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369219.113728627] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369220.112893630] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369221.114773242] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369221.114808528] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369222.113686874] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369223.112798396] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369224.114781171] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369225.113757952] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369226.112850909] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369227.114699193] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369227.114726774] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369228.113731036] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369229.112807954] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369230.114743551] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369231.113798738] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369232.112800364] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369233.114740450] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369233.114770466] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369234.113776641] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369235.112791693] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369236.114748810] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369237.113766266] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369238.112808990] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369239.114708730] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369239.114739477] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369240.113737798] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369241.112795149] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369242.114761373] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369243.113751288] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369244.112725052] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369245.114729739] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369245.114764183] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369246.113757915] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369247.112736288] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369248.114754790] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369249.113897321] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369250.112762412] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369251.114753983] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369251.114787777] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369252.113734901] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369253.112779148] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369254.114782261] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369255.113806540] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369256.112770196] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369257.114769081] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369257.114801722] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369258.113818608] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369259.112771734] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369260.114784846] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369261.113782966] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369262.112770947] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369263.114762659] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369263.114794318] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369264.113821162] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369265.112904552] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369266.114751833] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369267.113883373] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369268.112847750] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369269.114785571] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369269.114818693] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369270.113877056] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369271.112802150] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369272.114739640] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369273.113762657] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369274.112766177] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369275.114695502] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369275.114730287] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369276.113892224] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369277.112967228] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369278.114807667] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369279.113806208] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369280.112801453] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369281.114936733] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369281.114980655] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369282.113755007] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369283.112784335] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369284.114746803] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369285.113799856] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369286.112783919] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369287.114761896] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369287.114791661] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369288.113784682] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369289.112711589] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369290.114787027] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369291.113750322] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369292.112723816] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369293.114698006] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369293.114726158] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369294.113903674] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369295.113139900] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369296.114715733] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369297.113783734] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369298.112783999] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369299.114740965] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369299.114771032] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369300.113766407] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369301.112707661] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369302.114771778] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369303.113754299] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369304.112729386] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369305.114717671] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369305.114747397] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369306.113789630] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369307.112787029] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369308.114758973] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369309.114045063] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369310.112855582] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369311.115344564] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369311.115389238] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369312.114223631] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369313.112810562] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369314.114814537] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369315.113779044] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369316.112764922] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369317.114754209] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369317.114789665] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369318.113800479] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369319.112850817] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369320.114654567] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369321.113756251] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369322.112779148] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369323.114768926] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369323.114802238] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369324.113742320] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369325.112774253] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369326.114751458] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369327.113748306] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369328.112706241] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369329.114744750] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369329.114780247] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369330.113704709] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369331.112761950] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369332.114741008] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369333.113751932] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369334.112669983] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369335.114722007] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369335.114758175] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369336.113766825] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369337.112769353] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369338.114754232] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369339.113744348] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369340.112734333] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369341.114729401] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369341.114764877] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369342.113735576] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369343.112768581] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369344.114770593] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369345.113758564] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369346.112733651] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369347.114809270] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369347.114844956] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369348.113744182] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369349.112761287] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369350.114747018] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369351.113770976] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369352.112761082] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369353.114732646] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369353.114762902] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369354.113889363] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369355.112756408] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369356.114824422] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369357.113779853] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369358.112757144] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369359.114765968] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369359.114795904] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369360.113770760] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369361.112852818] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369362.114728322] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369363.113752491] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369364.112730143] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369365.114760136] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369365.114789371] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369366.113754820] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369367.112773499] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369368.114780068] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369369.113754945] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369370.112759868] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369371.114753343] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369371.114787818] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369372.113751874] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369373.112822730] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369374.114744672] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369375.113736620] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369376.112778643] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369377.114748133] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369377.114779301] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369378.113762053] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369379.112769110] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369380.114755502] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369381.113760685] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369382.112762001] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369383.114734978] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369383.114771376] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369384.113778012] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369385.112801089] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369386.114710226] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369387.113762989] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369388.112735080] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369389.114759313] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369389.114789479] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369390.113743798] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369391.112753469] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369392.114741264] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369393.113788927] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369394.112778521] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369395.114718646] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369395.114753111] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369396.113755038] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369397.112775981] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369398.114810713] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369399.113768739] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369400.112750448] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369401.114765403] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369401.114801130] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369402.113833334] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369403.112740785] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369404.114734030] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369405.113755614] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369406.112807925] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369407.115153680] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369407.115188144] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369408.113802536] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369409.112790497] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369410.114657386] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369411.113748680] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369412.112762039] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369413.114736779] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369413.114767707] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369414.113771297] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369415.112748148] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369416.114735582] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369417.113772394] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369418.112733715] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369419.114755123] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369419.114792383] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369420.113730330] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369421.112740713] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369422.114755017] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369423.113763277] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369424.112700833] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369425.114737019] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369425.114769630] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369426.113782006] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369427.112758676] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369428.114740149] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369429.113761032] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369430.112779310] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369431.114754170] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369431.114786771] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369432.113730129] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369433.112756101] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369434.114760126] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369435.113740283] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369436.112739946] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369437.114763096] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369437.114797591] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369438.113754915] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369439.112794713] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369440.114783650] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369441.113748628] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369442.112740306] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369443.114732689] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369443.114761894] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369444.113768249] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369445.112776799] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369446.114761698] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369447.113751342] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369448.112745766] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369449.114779085] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369449.114814722] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369450.113756337] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369451.112764626] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369452.114742482] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369453.113802408] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369454.112678439] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369455.114712470] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369455.114739531] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369456.113921555] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369457.112982253] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369458.114713096] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369459.113689426] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369460.112737089] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369461.114756512] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369461.114820272] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369462.113729656] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369463.112800692] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369464.114777967] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369465.113771890] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369466.112821927] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369467.114745401] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369467.114780597] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369468.113739524] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369469.112829716] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369470.114786092] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369471.113772089] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369472.112921242] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369473.114768273] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369473.114805653] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369474.113771663] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369475.112850455] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369476.114760544] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369477.113775385] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369478.112759199] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369479.114773322] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369479.114809029] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369480.113785218] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369481.112794860] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369482.114745074] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369483.113766809] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369484.112693134] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369485.114737124] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369485.114769124] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369486.113810826] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369487.112769111] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369488.114730647] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369489.113794320] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369490.112782020] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369491.114754717] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369491.114793890] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369492.113743059] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369493.112854781] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369494.114763778] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369495.113853169] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369496.112812477] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369497.114718188] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369497.114748755] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369498.113796869] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369499.112802914] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369500.114745013] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369501.113744085] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369502.112768504] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369503.114732835] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369503.114766919] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369504.113753637] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369505.112774099] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369506.114740564] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369507.113782025] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369508.112749949] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369509.114758933] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369509.114793418] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369510.113735393] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369511.112741508] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369512.114729533] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369513.113777987] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369514.112674918] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369515.114723997] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369515.114785142] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369516.113770588] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369517.112766745] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369518.114773385] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369519.113744614] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369520.112761880] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369521.114764062] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369521.114798697] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369522.113761030] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369523.112674452] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369524.114751683] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369525.113827208] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369526.112797056] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369527.114727753] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[WARN] [1796369527.114763721] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369528.113770718] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369529.113164218] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369530.114712229] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[WARN] [1796369531.113770362] [global_costmap.global_costmap]: Sensor origin at (-2.04, -0.50) is out of map bounds (-0.96, -2.08) to (4.64, 3.07). The costmap cannot raytrace for it.
+[INFO] [1796369531.967107277] [rclcpp]: signal_handler(signum=2)
+[INFO] [1796369531.967180574] [map_server]: Running Nav2 LifecycleNode rcl preshutdown (map_server)
+[INFO] [1796369531.967249313] [map_server]: Deactivating
+[INFO] [1796369531.967266585] [map_server]: Destroying bond (map_server) to lifecycle manager.
+[INFO] [1796369532.068575467] [map_server]: Cleaning up
+[INFO] [1796369532.068608018] [map_server]: Destroying bond (map_server) to lifecycle manager.
+[INFO] [1796369532.068616283] [amcl]: Running Nav2 LifecycleNode rcl preshutdown (amcl)
+[INFO] [1796369532.068633235] [amcl]: Deactivating
+[INFO] [1796369532.068647892] [amcl]: Destroying bond (amcl) to lifecycle manager.
+[INFO] [1796369532.174035426] [amcl]: Cleaning up
+[INFO] [1796369532.179594338] [amcl]: Destroying bond (amcl) to lifecycle manager.
+[INFO] [1796369532.179620567] [controller_server]: Running Nav2 LifecycleNode rcl preshutdown (controller_server)
+[INFO] [1796369532.179640635] [controller_server]: Deactivating
+[INFO] [1796369532.179654891] [MPPIController]: Deactivated MPPI Controller: FollowPath
+[INFO] [1796369532.179663337] [local_costmap.local_costmap]: Deactivating

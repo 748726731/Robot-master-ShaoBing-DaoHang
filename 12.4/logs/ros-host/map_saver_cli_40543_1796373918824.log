@@ -1,0 +1,17 @@
+[INFO] [1796373918.845451684] [map_saver]: 
+	map_saver lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796373918.845531614] [map_saver]: Creating
+[INFO] [1796373918.845546662] [map_saver]: Configuring
+[INFO] [1796373918.856269907] [map_saver]: Saving map from 'map' topic to '/home/local-user/map' file
+[WARN] [1796373918.856304953] [map_saver]: Free threshold unspecified. Setting it to default value: 0.250000
+[WARN] [1796373918.856312778] [map_saver]: Occupied threshold unspecified. Setting it to default value: 0.650000
+[WARN] [1796373919.025314428] [map_io]: Image format unspecified. Setting it to: pgm
+[INFO] [1796373919.025368459] [map_io]: Received a 112 X 103 map @ 0.05 m/pix
+[INFO] [1796373919.051521297] [map_io]: Writing map occupancy data to /home/local-user/map.pgm
+[INFO] [1796373919.051986066] [map_io]: Writing map metadata to /home/local-user/map.yaml
+[INFO] [1796373919.052112924] [map_io]: Map saved
+[INFO] [1796373919.052120758] [map_saver]: Map saved successfully
+[INFO] [1796373919.055272326] [map_saver]: Destroying
+[WARN] [1796373919.055334522] [rclcpp_lifecycle]: LifecycleNode is not shut down: Node still in state(1) in destructor

@@ -1,0 +1,5 @@
+[ERROR] [1796343264.922215914] [rviz2]: Could not open file: /home/local-user/.rviz2/persistent_settings
+[INFO] [1796343266.038507881] [rviz2]: Stereo is NOT SUPPORTED
+[INFO] [1796343266.038545872] [rviz2]: OpenGl version: 4.6 (GLSL 4.6)
+[INFO] [1796343266.050245251] [rviz2]: Stereo is NOT SUPPORTED
+[INFO] [1796345149.323430296] [rclcpp]: signal_handler(signum=15)

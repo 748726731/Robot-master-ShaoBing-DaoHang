@@ -1,0 +1,26 @@
+[INFO] [1796383581.461605749] [map_server]: 
+	map_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796383581.461701589] [map_server]: Creating
+[INFO] [1796383581.646146156] [map_server]: Configuring
+[INFO] [1796383581.646277672] [map_io]: Loading yaml file: /workspace/maps/tb3_second_map.yaml
+[INFO] [1796383581.646639469] [map_io]: resolution: 0.05
+[INFO] [1796383581.646653365] [map_io]: origin[0]: -0.956
+[INFO] [1796383581.646659707] [map_io]: origin[1]: -2.083
+[INFO] [1796383581.646665378] [map_io]: origin[2]: 0
+[INFO] [1796383581.646671018] [map_io]: free_thresh: 0.196
+[INFO] [1796383581.646676769] [map_io]: occupied_thresh: 0.65
+[INFO] [1796383581.646685305] [map_io]: mode: trinary
+[INFO] [1796383581.646692799] [map_io]: negate: 0
+[INFO] [1796383581.646980597] [map_io]: Loading image_file: /workspace/maps/tb3_second_map.pgm
+[INFO] [1796383581.647598654] [map_io]: Read map /workspace/maps/tb3_second_map.pgm: 112 X 103 map @ 0.05 m/cell
+[INFO] [1796383581.669841786] [map_server]: Activating
+[INFO] [1796383581.670062379] [map_server]: Creating bond (map_server) to lifecycle manager.
+[INFO] [1796383581.780641367] [map_server]: Handling GetMap request
+[INFO] [1796383592.511055976] [rclcpp]: signal_handler(signum=2)
+[INFO] [1796383592.511153899] [map_server]: Running Nav2 LifecycleNode rcl preshutdown (map_server)
+[INFO] [1796383592.511243307] [map_server]: Deactivating
+[INFO] [1796383592.511258074] [map_server]: Destroying bond (map_server) to lifecycle manager.
+[INFO] [1796383592.521475203] [map_server]: Cleaning up
+[INFO] [1796383592.521536828] [map_server]: Destroying bond (map_server) to lifecycle manager.

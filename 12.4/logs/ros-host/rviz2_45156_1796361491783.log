@@ -1,0 +1,28 @@
+[INFO] [1796361493.309859753] [rviz2]: Stereo is NOT SUPPORTED
+[INFO] [1796361493.309933715] [rviz2]: OpenGl version: 4.6 (GLSL 4.6)
+[INFO] [1796361493.323098936] [rviz2]: Stereo is NOT SUPPORTED
+[INFO] [1796361493.422167742] [rviz]: Subscribing to: /mobile_base/sensors/bumper_pointcloud
+[INFO] [1796361493.440495141] [rviz]: Subscribing to: /global_costmap/voxel_marked_cloud
+[INFO] [1796361493.441574538] [rviz]: Subscribing to: /global_costmap/voxel_marked_cloud
+[INFO] [1796361493.449058031] [rviz]: Subscribing to: /local_costmap/voxel_marked_cloud
+[INFO] [1796361493.450145041] [rviz]: Subscribing to: /local_costmap/voxel_marked_cloud
+[INFO] [1796361493.470952923] [rviz]: Subscribing to: /mobile_base/sensors/bumper_pointcloud
+[INFO] [1796361493.475662739] [rviz]: Subscribing to: /global_costmap/voxel_marked_cloud
+[INFO] [1796361493.479803698] [rviz]: Subscribing to: /local_costmap/voxel_marked_cloud
+[INFO] [1796361493.533580086] [nav2_rviz_selector_node]: Trying to load plugins...
+[INFO] [1796361493.628044047] [rviz2]: Trying to create a map of size 384 x 384 using 1 swatches
+[ERROR] [1796361493.637647922] [rviz2]: rviz/glsl120/indexed_8bit_image.vert
+rviz/glsl120/indexed_8bit_image.frag
+ GLSL link result : 
+active samplers with a different type refer to the same texture image unit
+[INFO] [1796361493.776192625] [nav2_rviz_docking_panel_node]: Loading dock plugins
+[INFO] [1796361497.126909685] [rviz]: Message Filter dropping message: frame 'base_scan' at time 0.600 for reason 'discarding message because the queue is full'
+[INFO] [1796361497.158512864] [rviz]: Message Filter dropping message: frame 'odom' at time 0.612 for reason 'discarding message because the queue is full'
+[INFO] [1796361499.717951423] [rviz]: Message Filter dropping message: frame 'base_scan' at time 3.201 for reason 'discarding message because the queue is full'
+[INFO] [1796361499.750706494] [rviz]: Message Filter dropping message: frame 'odom' at time 3.240 for reason 'discarding message because the queue is full'
+[INFO] [1796361501.158687676] [rviz]: Message Filter dropping message: frame 'odom' at time 0.642 for reason 'discarding message because the queue is full'
+[INFO] [1796361502.309983301] [rviz]: Message Filter dropping message: frame 'base_scan' at time 5.802 for reason 'discarding message because the queue is full'
+[INFO] [1796361502.376085138] [rviz]: Message Filter dropping message: frame 'odom' at time 5.832 for reason 'discarding message because the queue is full'
+[INFO] [1796361504.166150356] [rviz]: Message Filter dropping message: frame 'odom' at time 3.642 for reason 'discarding message because the queue is full'
+[INFO] [1796361504.934601723] [rviz]: Message Filter dropping message: frame 'base_scan' at time 8.400 for reason 'discarding message because the queue is full'
+[INFO] [1796361504.966481613] [rviz]: Message Filter dropping message: frame 'odom' at time 8.424 for reason 'discarding message because the queue is full'

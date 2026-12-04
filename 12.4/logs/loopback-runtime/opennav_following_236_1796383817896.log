@@ -1,0 +1,15 @@
+[INFO] [1796383817.991620598] [following_server]: 
+	following_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796383817.991759659] [following_server]: Creating following_server
+[INFO] [1796383819.852559464] [following_server]: Configuring following_server
+[INFO] [1796383819.853757365] [following_server]: Controller frequency set to 50.0000Hz
+[INFO] [1796383823.865503585] [following_server]: Activating following_server
+[INFO] [1796383823.868963439] [following_server]: Creating bond (following_server) to lifecycle manager.
+[INFO] [1796385142.023892065] [rclcpp]: signal_handler(signum=2)
+[INFO] [1796385142.023964541] [following_server]: Running Nav2 LifecycleNode rcl preshutdown (following_server)
+[INFO] [1796385142.024011058] [following_server]: Deactivating following_server
+[INFO] [1796385142.025113000] [following_server]: Destroying bond (following_server) to lifecycle manager.
+[INFO] [1796385142.125480360] [following_server]: Cleaning up following_server
+[INFO] [1796385142.129595981] [following_server]: Destroying bond (following_server) to lifecycle manager.

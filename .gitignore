@@ -1,0 +1,5 @@
+# Local execution state and files reserved for manual review.
+**/.runtime/
+**/__pycache__/
+*.py[cod]
+/local-review/

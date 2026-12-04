@@ -1,0 +1,2 @@
+[INFO] [1796347859.056476722] [tf2_echo]: Waiting for transform map ->  base_link: Lookup would require extrapolation into the past.  Requested time 554.688000 but the earliest data is at time 554.800000, when looking up transform from frame [base_link] to frame [map]
+[INFO] [1796347860.634397100] [rclcpp]: signal_handler(signum=15)

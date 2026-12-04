@@ -1,0 +1,24 @@
+1796379747.4985480 [INFO] [launch]: All log files can be found below /tmp/shao-bing-nav2-verify.kP2ks4/2026-12-04-18-22-27-497664-ros-host-46150
+1796379747.4986463 [INFO] [launch]: Default logging verbosity is set to INFO
+1796379748.4965711 [INFO] [xacro-1]: process started with pid [46223]
+1796379748.4967306 [INFO] [parameter_bridge-2]: process started with pid [46224]
+1796379748.4968054 [INFO] [create-3]: process started with pid [46225]
+1796379748.4968612 [INFO] [gz-4]: process started with pid [46226]
+1796379748.4969068 [INFO] [robot_state_publisher-5]: process started with pid [46227]
+1796379748.4969471 [INFO] [component_container-6]: process started with pid [46228]
+1796379748.5778365 [INFO] [xacro-1]: process has finished cleanly [pid 46223]
+1796379748.7489235 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/controller_server' in container '/nav2_container'
+1796379748.7626729 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/map_server' in container '/nav2_container'
+1796379748.7731841 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/amcl' in container '/nav2_container'
+1796379748.7818842 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/lifecycle_manager_nav2' in container '/nav2_container'
+1796379748.7983339 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/smoother_server' in container '/nav2_container'
+1796379748.8188188 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/planner_server' in container '/nav2_container'
+1796379748.8328590 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/route_server' in container '/nav2_container'
+1796379748.8469250 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/behavior_server' in container '/nav2_container'
+1796379748.8635554 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/bt_navigator' in container '/nav2_container'
+1796379748.8773913 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/waypoint_follower' in container '/nav2_container'
+1796379748.8926165 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/velocity_smoother' in container '/nav2_container'
+1796379748.9115770 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/collision_monitor' in container '/nav2_container'
+1796379748.9264717 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/docking_server' in container '/nav2_container'
+1796379748.9394548 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/following_server' in container '/nav2_container'
+1796379751.0588503 [INFO] [create-3]: process has finished cleanly [pid 46225]

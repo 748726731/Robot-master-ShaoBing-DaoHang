@@ -1,0 +1,46 @@
+[INFO] [1796368874.351386430] [rviz2]: Stereo is NOT SUPPORTED
+[INFO] [1796368874.351561006] [rviz2]: OpenGl version: 4.6 (GLSL 4.6)
+[INFO] [1796368874.368819270] [rviz2]: Stereo is NOT SUPPORTED
+[INFO] [1796368874.488025111] [rviz_numeric_pose]: Subscribing to: /mobile_base/sensors/bumper_pointcloud
+[INFO] [1796368874.504643929] [rviz_numeric_pose]: Subscribing to: /global_costmap/voxel_marked_cloud
+[INFO] [1796368874.506343700] [rviz_numeric_pose]: Subscribing to: /global_costmap/voxel_marked_cloud
+[INFO] [1796368874.514444758] [rviz_numeric_pose]: Subscribing to: /local_costmap/voxel_marked_cloud
+[INFO] [1796368874.515232883] [rviz_numeric_pose]: Subscribing to: /local_costmap/voxel_marked_cloud
+[INFO] [1796368874.539700608] [rviz_numeric_pose]: Subscribing to: /mobile_base/sensors/bumper_pointcloud
+[INFO] [1796368874.543431850] [rviz_numeric_pose]: Subscribing to: /global_costmap/voxel_marked_cloud
+[INFO] [1796368874.546070157] [rviz_numeric_pose]: Subscribing to: /local_costmap/voxel_marked_cloud
+[INFO] [1796368874.607683229] [nav2_rviz_selector_node]: Trying to load plugins...
+[INFO] [1796368874.663308115] [nav2_rviz_docking_panel_node]: Loading dock plugins
+[INFO] [1796368874.743098401] [rviz2]: Trying to create a map of size 112 x 103 using 1 swatches
+[ERROR] [1796368874.764305985] [rviz2]: rviz/glsl120/indexed_8bit_image.vert
+rviz/glsl120/indexed_8bit_image.frag
+ GLSL link result : 
+active samplers with a different type refer to the same texture image unit
+[INFO] [1796368876.652204788] [rviz_numeric_pose]: Message Filter dropping message: frame 'base_scan' at time 127.200 for reason 'discarding message because the queue is full'
+[INFO] [1796368876.684465806] [rviz_numeric_pose]: Message Filter dropping message: frame 'odom' at time 127.209 for reason 'discarding message because the queue is full'
+[INFO] [1796368879.244047940] [rviz_numeric_pose]: Message Filter dropping message: frame 'base_scan' at time 129.801 for reason 'discarding message because the queue is full'
+[INFO] [1796368879.276189614] [rviz_numeric_pose]: Message Filter dropping message: frame 'odom' at time 129.801 for reason 'discarding message because the queue is full'
+[INFO] [1796368880.684091145] [rviz_numeric_pose]: Message Filter dropping message: frame 'odom' at time 127.230 for reason 'discarding message because the queue is full'
+[INFO] [1796368881.835807445] [rviz_numeric_pose]: Message Filter dropping message: frame 'base_scan' at time 132.402 for reason 'discarding message because the queue is full'
+[INFO] [1796368881.868503757] [rviz_numeric_pose]: Message Filter dropping message: frame 'odom' at time 132.393 for reason 'discarding message because the queue is full'
+[INFO] [1796368883.692688046] [rviz_numeric_pose]: Message Filter dropping message: frame 'odom' at time 130.230 for reason 'discarding message because the queue is full'
+[INFO] [1796368884.459665053] [rviz_numeric_pose]: Message Filter dropping message: frame 'odom' at time 135.021 for reason 'discarding message because the queue is full'
+[INFO] [1796368884.459795316] [rviz_numeric_pose]: Message Filter dropping message: frame 'base_scan' at time 135.000 for reason 'discarding message because the queue is full'
+[INFO] [1796368886.668374394] [rviz_numeric_pose]: Message Filter dropping message: frame 'odom' at time 133.230 for reason 'discarding message because the queue is full'
+[INFO] [1796368887.052264359] [rviz_numeric_pose]: Message Filter dropping message: frame 'base_scan' at time 137.601 for reason 'discarding message because the queue is full'
+[INFO] [1796368887.084416292] [rviz_numeric_pose]: Message Filter dropping message: frame 'odom' at time 137.613 for reason 'discarding message because the queue is full'
+[INFO] [1796368889.643548124] [rviz_numeric_pose]: Message Filter dropping message: frame 'base_scan' at time 140.202 for reason 'discarding message because the queue is full'
+[INFO] [1796368889.675960765] [rviz_numeric_pose]: Message Filter dropping message: frame 'odom' at time 140.205 for reason 'discarding message because the queue is full'
+[INFO] [1796368889.676029383] [rviz_numeric_pose]: Message Filter dropping message: frame 'odom' at time 136.230 for reason 'discarding message because the queue is full'
+[INFO] [1796368892.331881590] [rviz_numeric_pose]: Message Filter dropping message: frame 'base_scan' at time 142.800 for reason 'discarding message because the queue is full'
+[INFO] [1796368892.363856432] [rviz_numeric_pose]: Message Filter dropping message: frame 'odom' at time 142.797 for reason 'discarding message because the queue is full'
+[INFO] [1796368892.780328626] [rviz_numeric_pose]: Message Filter dropping message: frame 'odom' at time 139.230 for reason 'discarding message because the queue is full'
+[INFO] [1796368894.955630034] [rviz_numeric_pose]: Message Filter dropping message: frame 'base_scan' at time 145.401 for reason 'discarding message because the queue is full'
+[INFO] [1796368894.987608082] [rviz_numeric_pose]: Message Filter dropping message: frame 'odom' at time 145.425 for reason 'discarding message because the queue is full'
+[INFO] [1796368895.788454015] [rviz_numeric_pose]: Message Filter dropping message: frame 'odom' at time 142.230 for reason 'discarding message because the queue is full'
+[INFO] [1796368895.792449702] [rviz2]: Trying to create a map of size 60 x 60 using 1 swatches
+[INFO] [1796368899.540765213] [rviz_numeric_pose]: Message Filter dropping message: frame 'odom' at time 142.830 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1796368902.529963275] [rviz_numeric_pose]: Message Filter dropping message: frame 'odom' at time 145.830 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1796368902.960389930] [rviz_numeric_pose]: Message Filter dropping message: frame 'odom' at time 146.397 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1796368903.752165360] [rviz_numeric_pose]: Message Filter dropping message: frame 'base_scan' at time 146.202 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1796368999.706955184] [rclcpp]: signal_handler(signum=15)

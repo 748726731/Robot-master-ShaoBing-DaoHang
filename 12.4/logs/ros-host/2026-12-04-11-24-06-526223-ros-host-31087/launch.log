@@ -1,0 +1,38 @@
+1796354646.5618474 [INFO] [launch]: All log files can be found below /home/local-user/.ros/log/2026-12-04-11-24-06-526223-ros-host-31087
+1796354646.5620811 [INFO] [launch]: Default logging verbosity is set to INFO
+1796354648.7673242 [INFO] [xacro-1]: process started with pid [31129]
+1796354648.7676063 [INFO] [parameter_bridge-2]: process started with pid [31130]
+1796354648.7678099 [INFO] [create-3]: process started with pid [31131]
+1796354648.7679579 [INFO] [gz-4]: process started with pid [31132]
+1796354648.7681279 [INFO] [gazebo-5]: process started with pid [31133]
+1796354648.7682948 [INFO] [robot_state_publisher-6]: process started with pid [31134]
+1796354648.7684629 [INFO] [rviz2-7]: process started with pid [31135]
+1796354648.7686036 [INFO] [component_container-8]: process started with pid [31137]
+1796354648.9359665 [INFO] [xacro-1]: process has finished cleanly [pid 31129]
+1796354649.0363951 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/controller_server' in container '/nav2_container'
+1796354649.0703251 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/map_server' in container '/nav2_container'
+1796354649.0908728 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/lifecycle_manager_nav2' in container '/nav2_container'
+1796354649.1291173 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/smoother_server' in container '/nav2_container'
+1796354649.1639199 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/amcl' in container '/nav2_container'
+1796354649.2157006 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/planner_server' in container '/nav2_container'
+1796354649.2453985 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/route_server' in container '/nav2_container'
+1796354649.2779627 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/behavior_server' in container '/nav2_container'
+1796354649.3179979 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/bt_navigator' in container '/nav2_container'
+1796354649.3496003 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/waypoint_follower' in container '/nav2_container'
+1796354649.3824356 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/velocity_smoother' in container '/nav2_container'
+1796354649.4204822 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/collision_monitor' in container '/nav2_container'
+1796354649.4560039 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/docking_server' in container '/nav2_container'
+1796354649.4872954 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/following_server' in container '/nav2_container'
+1796354651.6640615 [INFO] [create-3]: process has finished cleanly [pid 31131]
+1796354760.8295696 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+1796354761.5513349 [INFO] [robot_state_publisher-6]: process has finished cleanly [pid 31134]
+1796354761.5515063 [INFO] [rviz2-7]: process has finished cleanly [pid 31135]
+1796354761.5549750 [ERROR] [launch]: Caught exception in launch (see debug for traceback): Cannot shutdown a ROS adapter that is not running
+1796354762.0892062 [ERROR] [parameter_bridge-2]: process has died [pid 31130, exit code -11, cmd '/opt/ros/lyrical/lib/ros_gz_bridge/parameter_bridge --ros-args -r __ns:=/ --params-file /tmp/launch_params_lxv_3bmb'].
+1796354762.4718313 [INFO] [gz-4]: process has finished cleanly [pid 31132]
+1796354762.4918320 [ERROR] [gazebo-5]: process has died [pid 31133, exit code -2, cmd 'ruby /opt/ros/lyrical/opt/gz_tools_vendor/bin/gz sim -v4 -g  --force-version 10'].
+1796354766.5561638 [ERROR] [component_container-8]: process[component_container-8] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+1796354766.5569978 [INFO] [component_container-8]: sending signal 'SIGTERM' to process[component_container-8]
+1796354771.5569971 [ERROR] [component_container-8]: process[component_container-8] failed to terminate '10.0' seconds after receiving 'SIGTERM', escalating to 'SIGKILL'
+1796354771.5578775 [INFO] [component_container-8]: sending signal 'SIGKILL' to process[component_container-8]
+1796354771.5894222 [ERROR] [component_container-8]: process has died [pid 31137, exit code -9, cmd '/opt/ros/lyrical/lib/rclcpp_components/component_container --isolated --executor-type single-threaded --ros-args --log-level info --ros-args -r __node:=nav2_container -r __ns:=/ --params-file /tmp/launch_params_1rolc77i --params-file /tmp/launch_params_jloibfgg -r /tf:=tf -r /tf_static:=tf_static'].

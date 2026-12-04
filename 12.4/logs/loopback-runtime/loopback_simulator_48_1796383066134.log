@@ -1,0 +1,24 @@
+[INFO] [1796383066.166054901] [loopback_simulator]: 
+	loopback_simulator lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796383066.349656812] [loopback_simulator]: Configuring
+[INFO] [1796383066.372182673] [loopback_simulator]: Activating
+[INFO] [1796383066.372349475] [loopback_simulator]: Sim clock publisher started (resolution: 0.010s, speed: 1.00x)
+[INFO] [1796383066.372377377] [loopback_simulator]: Creating bond (loopback_simulator) to lifecycle manager.
+[INFO] [1796383066.375119769] [loopback_simulator]: Loopback simulator activated
+[WARN] [1796383066.873288735] [loopback_simulator]: Map server returned empty/invalid map (0x0, res=0.000), will retry
+[WARN] [1796383066.973450690] [loopback_simulator]: Map server returned empty/invalid map (0x0, res=0.000), will retry
+[WARN] [1796383067.073101580] [loopback_simulator]: Map server returned empty/invalid map (0x0, res=0.000), will retry
+[WARN] [1796383067.173277461] [loopback_simulator]: Map server returned empty/invalid map (0x0, res=0.000), will retry
+[WARN] [1796383067.273754777] [loopback_simulator]: Map server returned empty/invalid map (0x0, res=0.000), will retry
+[WARN] [1796383067.373458385] [loopback_simulator]: Map server returned empty/invalid map (0x0, res=0.000), will retry
+[INFO] [1796383067.473553024] [loopback_simulator]: Laser scan will be populated using map data
+[WARN] [1796383068.771673690] [loopback_simulator]: New subscription discovered on topic '/scan', requesting incompatible QoS. No messages will be sent to it. Last incompatible policy: RELIABILITY_QOS_POLICY
+[INFO] [1796383285.139286991] [loopback_simulator]: Received initial pose!
+[INFO] [1796383637.978106003] [rclcpp]: signal_handler(signum=2)
+[INFO] [1796383637.978218514] [loopback_simulator]: Running Nav2 LifecycleNode rcl preshutdown (loopback_simulator)
+[INFO] [1796383637.978298223] [loopback_simulator]: Deactivating
+[INFO] [1796383637.978320334] [loopback_simulator]: Destroying bond (loopback_simulator) to lifecycle manager.
+[INFO] [1796383637.988502888] [loopback_simulator]: Cleaning up
+[INFO] [1796383637.989974873] [loopback_simulator]: Destroying bond (loopback_simulator) to lifecycle manager.

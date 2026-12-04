@@ -1,0 +1,32 @@
+[INFO] [1796369556.267303069] [rviz2]: Stereo is NOT SUPPORTED
+[INFO] [1796369556.267370145] [rviz2]: OpenGl version: 4.6 (GLSL 4.6)
+[INFO] [1796369556.280656156] [rviz2]: Stereo is NOT SUPPORTED
+[INFO] [1796369556.374074432] [rviz]: Subscribing to: /mobile_base/sensors/bumper_pointcloud
+[INFO] [1796369556.385122977] [rviz]: Subscribing to: /local_costmap/voxel_marked_cloud
+[INFO] [1796369556.386063236] [rviz]: Subscribing to: /local_costmap/voxel_marked_cloud
+[INFO] [1796369556.396812460] [rviz]: Subscribing to: /global_costmap/voxel_marked_cloud
+[INFO] [1796369556.397647723] [rviz]: Subscribing to: /global_costmap/voxel_marked_cloud
+[INFO] [1796369556.414154521] [rviz]: Subscribing to: /mobile_base/sensors/bumper_pointcloud
+[INFO] [1796369556.416880692] [rviz]: Subscribing to: /local_costmap/voxel_marked_cloud
+[INFO] [1796369556.420267289] [rviz]: Subscribing to: /global_costmap/voxel_marked_cloud
+[INFO] [1796369556.463603060] [nav2_rviz_selector_node]: Trying to load plugins...
+[INFO] [1796369556.760599227] [nav2_rviz_docking_panel_node]: Loading dock plugins
+[INFO] [1796369559.509857438] [rviz2]: Trying to create a map of size 60 x 60 using 1 swatches
+[ERROR] [1796369559.541352792] [rviz2]: rviz/glsl120/indexed_8bit_image.vert
+rviz/glsl120/indexed_8bit_image.frag
+ GLSL link result : 
+active samplers with a different type refer to the same texture image unit
+[INFO] [1796369560.213870364] [rviz2]: Trying to create a map of size 111 x 102 using 1 swatches
+[INFO] [1796369560.822486943] [rviz2]: Trying to create a map of size 111 x 102 using 1 swatches
+[INFO] [1796369568.967805596] [rviz]: Message Filter dropping message: frame 'base_scan' at time 0.006 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1796369569.187840160] [rviz]: Message Filter dropping message: frame 'odom' at time 0.324 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1796369569.187898910] [rviz]: Message Filter dropping message: frame 'odom' at time 0.333 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1796369697.030302442] [rviz_navigation_dialog_action_client]: NavigateToPose will be called using the BT Navigator's default behavior tree.
+[INFO] [1796369704.995372660] [rviz_navigation_dialog_action_client]: NavigateToPose will be called using the BT Navigator's default behavior tree.
+[INFO] [1796369710.232988056] [rviz2]: Trying to create a map of size 112 x 103 using 1 swatches
+[INFO] [1796369710.842169993] [rviz2]: Trying to create a map of size 112 x 103 using 1 swatches
+[INFO] [1796369714.071126507] [rviz_navigation_dialog_action_client]: NavigateToPose will be called using the BT Navigator's default behavior tree.
+[INFO] [1796369724.216922353] [rviz_navigation_dialog_action_client]: NavigateToPose will be called using the BT Navigator's default behavior tree.
+[INFO] [1796369732.800736359] [rviz_navigation_dialog_action_client]: NavigateToPose will be called using the BT Navigator's default behavior tree.
+[INFO] [1796369738.528896054] [rviz_navigation_dialog_action_client]: NavigateToPose will be called using the BT Navigator's default behavior tree.
+[INFO] [1796369770.281077448] [rclcpp]: signal_handler(signum=2)

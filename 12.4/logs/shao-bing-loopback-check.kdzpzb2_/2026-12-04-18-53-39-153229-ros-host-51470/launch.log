@@ -1,0 +1,26 @@
+1796381619.1547167 [INFO] [launch]: All log files can be found below /tmp/shao-bing-loopback-check.kdzpzb2_/2026-12-04-18-53-39-153229-ros-host-51470
+1796381619.1548526 [INFO] [launch]: Default logging verbosity is set to INFO
+1796381620.5065293 [INFO] [robot_state_publisher-1]: process started with pid [51527]
+1796381620.5066664 [INFO] [loopback_simulator-2]: process started with pid [51528]
+1796381620.5067499 [INFO] [component_container-3]: process started with pid [51529]
+1796381621.0138857 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/lifecycle_manager_nav2' in container '/nav2_container'
+1796381621.0812175 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/controller_server' in container '/nav2_container'
+1796381621.0996819 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/map_server' in container '/nav2_container'
+1796381621.1107962 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/smoother_server' in container '/nav2_container'
+1796381621.1325600 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/planner_server' in container '/nav2_container'
+1796381621.1455028 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/route_server' in container '/nav2_container'
+1796381621.1626496 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/behavior_server' in container '/nav2_container'
+1796381621.1839218 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/bt_navigator' in container '/nav2_container'
+1796381621.2011917 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/waypoint_follower' in container '/nav2_container'
+1796381621.2195575 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/velocity_smoother' in container '/nav2_container'
+1796381621.2395873 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/collision_monitor' in container '/nav2_container'
+1796381621.2588544 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/docking_server' in container '/nav2_container'
+1796381621.2750750 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/following_server' in container '/nav2_container'
+1796381628.0254786 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+1796381628.0497141 [INFO] [component_container-3]: sending signal 'SIGINT' to process[component_container-3]
+1796381628.0501935 [INFO] [loopback_simulator-2]: sending signal 'SIGINT' to process[loopback_simulator-2]
+1796381628.0506072 [INFO] [robot_state_publisher-1]: sending signal 'SIGINT' to process[robot_state_publisher-1]
+1796381628.0563526 [ERROR] [robot_state_publisher-1]: process has died [pid 51527, exit code -2, cmd '/opt/ros/lyrical/lib/robot_state_publisher/robot_state_publisher --ros-args -r __node:=robot_state_publisher -r __ns:=/ --params-file /tmp/launch_params_g0xzn57f -r /tf:=tf -r /tf_static:=tf_static'].
+1796381628.0567596 [ERROR] [loopback_simulator-2]: process has died [pid 51528, exit code -2, cmd '/opt/ros/lyrical/lib/nav2_loopback_sim/loopback_simulator --ros-args -r __node:=loopback_simulator -r __ns:=/ --params-file /tmp/launch_params_x080f5a3 --params-file /tmp/launch_params_phzg6fvq -r /tf:=tf -r /tf_static:=tf_static'].
+1796381633.0547006 [ERROR] [component_container-3]: process[component_container-3] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+1796381633.0553770 [INFO] [component_container-3]: sending signal 'SIGTERM' to process[component_container-3]

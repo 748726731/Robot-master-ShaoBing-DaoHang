@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=RViz 2 数字定位
+Comment=启动 Gazebo 和带数字定位的 Nav2 RViz
+Exec="@CMAKE_INSTALL_PREFIX@/bin/shao-bing-rviz-pose" --simulation
+Icon=/opt/ros/lyrical/share/rviz_common/icons/classes/Displays.svg
+Terminal=false
+Categories=Science;Robotics;
+Actions=OpenRviz;
+
+[Desktop Action OpenRviz]
+Name=连接正在运行的仿真
+Exec="@CMAKE_INSTALL_PREFIX@/bin/shao-bing-rviz-pose"

@@ -1,0 +1,30 @@
+1796364789.3211825 [INFO] [launch]: All log files can be found below /home/local-user/.ros/log/2026-12-04-14-13-09-320227-ros-host-17228
+1796364789.3213003 [INFO] [launch]: Default logging verbosity is set to INFO
+1796364790.4488268 [INFO] [xacro-1]: process started with pid [17330]
+1796364790.4490223 [INFO] [parameter_bridge-2]: process started with pid [17331]
+1796364790.4491594 [INFO] [create-3]: process started with pid [17332]
+1796364790.4492626 [INFO] [gz-4]: process started with pid [17333]
+1796364790.4493649 [INFO] [robot_state_publisher-5]: process started with pid [17334]
+1796364790.4494402 [INFO] [component_container-6]: process started with pid [17335]
+1796364790.4495122 [INFO] [map_saver_server-7]: process started with pid [17336]
+1796364790.4495769 [INFO] [sync_slam_toolbox_node-8]: process started with pid [17339]
+1796364790.5504239 [INFO] [xacro-1]: process has finished cleanly [pid 17330]
+1796364790.6854651 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/controller_server' in container '/nav2_container'
+1796364790.6949639 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/lifecycle_manager_nav2' in container '/nav2_container'
+1796364790.7143993 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/smoother_server' in container '/nav2_container'
+1796364790.7443960 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/planner_server' in container '/nav2_container'
+1796364790.7809088 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/route_server' in container '/nav2_container'
+1796364790.8297389 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/behavior_server' in container '/nav2_container'
+1796364790.8319046 [INFO] [launch.user]: [LifecycleLaunch] Slamtoolbox node is activating.
+1796364790.8597722 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/bt_navigator' in container '/nav2_container'
+1796364790.8756759 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/waypoint_follower' in container '/nav2_container'
+1796364790.8890939 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/velocity_smoother' in container '/nav2_container'
+1796364790.9066291 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/collision_monitor' in container '/nav2_container'
+1796364790.9203751 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/docking_server' in container '/nav2_container'
+1796364790.9330790 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/following_server' in container '/nav2_container'
+1796364793.0269711 [INFO] [create-3]: process has finished cleanly [pid 17332]
+1796364798.6802101 [INFO] [gz-4]: process has finished cleanly [pid 17333]
+1796364798.7200193 [INFO] [robot_state_publisher-5]: process has finished cleanly [pid 17334]
+1796364798.7445052 [INFO] [sync_slam_toolbox_node-8]: process has finished cleanly [pid 17339]
+1796364798.8178084 [INFO] [map_saver_server-7]: process has finished cleanly [pid 17336]
+1796364799.7486346 [ERROR] [parameter_bridge-2]: process has died [pid 17331, exit code -11, cmd '/opt/ros/lyrical/lib/ros_gz_bridge/parameter_bridge --ros-args -r __ns:=/ --params-file /tmp/launch_params_579incnr'].

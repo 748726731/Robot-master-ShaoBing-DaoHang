@@ -1,0 +1,240 @@
+[INFO] [1796383640.227442868] [rviz2]: Stereo is NOT SUPPORTED
+[INFO] [1796383640.227517147] [rviz2]: OpenGl version: 4.6 (GLSL 4.6)
+[INFO] [1796383640.261141366] [rviz2]: Stereo is NOT SUPPORTED
+[INFO] [1796383640.354221400] [rviz]: Subscribing to: /mobile_base/sensors/bumper_pointcloud
+[INFO] [1796383640.361484761] [rviz]: Subscribing to: /global_costmap/voxel_marked_cloud
+[INFO] [1796383640.362537200] [rviz]: Subscribing to: /global_costmap/voxel_marked_cloud
+[INFO] [1796383640.372497518] [rviz]: Subscribing to: /local_costmap/voxel_marked_cloud
+[INFO] [1796383640.373033321] [rviz]: Subscribing to: /local_costmap/voxel_marked_cloud
+[INFO] [1796383640.389636960] [rviz]: Subscribing to: /mobile_base/sensors/bumper_pointcloud
+[INFO] [1796383640.392181091] [rviz]: Subscribing to: /global_costmap/voxel_marked_cloud
+[INFO] [1796383640.394190591] [rviz]: Subscribing to: /local_costmap/voxel_marked_cloud
+[INFO] [1796383640.434454183] [nav2_rviz_selector_node]: Trying to load plugins...
+[INFO] [1796383640.529805848] [rviz2]: Trying to create a map of size 112 x 103 using 1 swatches
+[ERROR] [1796383640.530910765] [rviz2]: rviz/glsl120/indexed_8bit_image.vert
+rviz/glsl120/indexed_8bit_image.frag
+ GLSL link result : 
+active samplers with a different type refer to the same texture image unit
+[INFO] [1796383641.439556466] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383642.445525891] [nav2_rviz_selector_node]: planner_server service not available
+[INFO] [1796383643.453560570] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383644.457461645] [nav2_rviz_selector_node]: smoother_server service not available
+[INFO] [1796383645.463773972] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383646.470776099] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383646.472922425] [nav2_rviz_selector_node]: Failed to load plugins. Retrying...
+[INFO] [1796383646.472969504] [nav2_rviz_selector_node]: Trying to load plugins...
+[INFO] [1796383647.475613135] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383648.486417197] [nav2_rviz_selector_node]: planner_server service not available
+[INFO] [1796383649.491321088] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383650.501852500] [nav2_rviz_selector_node]: smoother_server service not available
+[INFO] [1796383651.506664740] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383652.516468610] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383652.518575051] [nav2_rviz_selector_node]: Failed to load plugins. Retrying...
+[INFO] [1796383652.518598575] [nav2_rviz_selector_node]: Trying to load plugins...
+[INFO] [1796383653.521458863] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383654.531143520] [nav2_rviz_selector_node]: planner_server service not available
+[INFO] [1796383655.536197532] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383656.545261247] [nav2_rviz_selector_node]: smoother_server service not available
+[INFO] [1796383657.550031638] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383658.554290673] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383658.557559830] [nav2_rviz_selector_node]: Failed to load plugins. Retrying...
+[INFO] [1796383658.557590177] [nav2_rviz_selector_node]: Trying to load plugins...
+[INFO] [1796383659.560202961] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383660.566788118] [nav2_rviz_selector_node]: planner_server service not available
+[INFO] [1796383661.573823949] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383662.578236871] [nav2_rviz_selector_node]: smoother_server service not available
+[INFO] [1796383663.588375528] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383664.593215640] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383664.596096130] [nav2_rviz_selector_node]: Failed to load plugins. Retrying...
+[INFO] [1796383664.596142617] [nav2_rviz_selector_node]: Trying to load plugins...
+[INFO] [1796383665.605591082] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383666.610839127] [nav2_rviz_selector_node]: planner_server service not available
+[INFO] [1796383667.620049407] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383668.624843793] [nav2_rviz_selector_node]: smoother_server service not available
+[INFO] [1796383669.637584879] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383670.642076419] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383670.644101889] [nav2_rviz_selector_node]: Failed to load plugins. Retrying...
+[INFO] [1796383670.644131264] [nav2_rviz_selector_node]: Trying to load plugins...
+[INFO] [1796383671.652675747] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383672.657210298] [nav2_rviz_selector_node]: planner_server service not available
+[INFO] [1796383673.665373408] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383674.670559306] [nav2_rviz_selector_node]: smoother_server service not available
+[INFO] [1796383675.675193503] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383676.681896761] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383676.684231290] [nav2_rviz_selector_node]: Failed to load plugins. Retrying...
+[INFO] [1796383680.644217244] [nav2_rviz_selector_node]: Trying to load plugins...
+[INFO] [1796383681.648258201] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383682.656834584] [nav2_rviz_selector_node]: planner_server service not available
+[INFO] [1796383683.661069984] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383684.665943178] [nav2_rviz_selector_node]: smoother_server service not available
+[INFO] [1796383685.671991571] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383686.676868491] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383686.681270809] [nav2_rviz_selector_node]: Failed to load plugins. Retrying...
+[INFO] [1796383686.681340059] [nav2_rviz_selector_node]: Trying to load plugins...
+[INFO] [1796383687.687857800] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383688.694005659] [nav2_rviz_selector_node]: planner_server service not available
+[INFO] [1796383689.701652523] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383690.706762890] [nav2_rviz_selector_node]: smoother_server service not available
+[INFO] [1796383691.717676247] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383692.723180972] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383692.726395708] [nav2_rviz_selector_node]: Failed to load plugins. Retrying...
+[INFO] [1796383692.726591865] [nav2_rviz_selector_node]: Trying to load plugins...
+[INFO] [1796383693.733443080] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383694.738038253] [nav2_rviz_selector_node]: planner_server service not available
+[INFO] [1796383695.747573631] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383696.752777253] [nav2_rviz_selector_node]: smoother_server service not available
+[INFO] [1796383697.761583777] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383698.771136056] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383698.773717096] [nav2_rviz_selector_node]: Failed to load plugins. Retrying...
+[INFO] [1796383698.773800212] [nav2_rviz_selector_node]: Trying to load plugins...
+[INFO] [1796383699.780510523] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383700.785410196] [nav2_rviz_selector_node]: planner_server service not available
+[INFO] [1796383701.796608315] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383702.801789786] [nav2_rviz_selector_node]: smoother_server service not available
+[INFO] [1796383703.812514028] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383704.816640946] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383704.819410037] [nav2_rviz_selector_node]: Failed to load plugins. Retrying...
+[INFO] [1796383704.819471743] [nav2_rviz_selector_node]: Trying to load plugins...
+[INFO] [1796383705.828583127] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383706.835080971] [nav2_rviz_selector_node]: planner_server service not available
+[INFO] [1796383707.842869781] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383708.847754446] [nav2_rviz_selector_node]: smoother_server service not available
+[INFO] [1796383709.853235667] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383710.859473665] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383710.863371759] [nav2_rviz_selector_node]: Failed to load plugins. Retrying...
+[INFO] [1796383710.863423326] [nav2_rviz_selector_node]: Trying to load plugins...
+[INFO] [1796383711.868916500] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383712.874874844] [nav2_rviz_selector_node]: planner_server service not available
+[INFO] [1796383713.879921492] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383714.890346845] [nav2_rviz_selector_node]: smoother_server service not available
+[INFO] [1796383715.895110845] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383716.902394860] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383716.904571032] [nav2_rviz_selector_node]: Failed to load plugins. Retrying...
+[INFO] [1796383720.863490681] [nav2_rviz_selector_node]: Trying to load plugins...
+[INFO] [1796383721.867201550] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383722.871568095] [nav2_rviz_selector_node]: planner_server service not available
+[INFO] [1796383723.878305558] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383724.883094794] [nav2_rviz_selector_node]: smoother_server service not available
+[INFO] [1796383725.893878278] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383726.898944993] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383726.901518669] [nav2_rviz_selector_node]: Failed to load plugins. Retrying...
+[INFO] [1796383726.901546321] [nav2_rviz_selector_node]: Trying to load plugins...
+[INFO] [1796383727.910352615] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383728.919298579] [nav2_rviz_selector_node]: planner_server service not available
+[INFO] [1796383729.930670394] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383730.937979155] [nav2_rviz_selector_node]: smoother_server service not available
+[INFO] [1796383731.945347588] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383732.950522206] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383732.955041743] [nav2_rviz_selector_node]: Failed to load plugins. Retrying...
+[INFO] [1796383732.955122844] [nav2_rviz_selector_node]: Trying to load plugins...
+[INFO] [1796383733.959491925] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383734.966496848] [nav2_rviz_selector_node]: planner_server service not available
+[INFO] [1796383735.974037553] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383736.979635743] [nav2_rviz_selector_node]: smoother_server service not available
+[INFO] [1796383737.989702265] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383738.995598122] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383738.998341325] [nav2_rviz_selector_node]: Failed to load plugins. Retrying...
+[INFO] [1796383738.998599068] [nav2_rviz_selector_node]: Trying to load plugins...
+[INFO] [1796383740.004264093] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383741.009180889] [nav2_rviz_selector_node]: planner_server service not available
+[INFO] [1796383742.018250715] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383743.023732488] [nav2_rviz_selector_node]: smoother_server service not available
+[INFO] [1796383744.032255491] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383745.037634822] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383745.039640725] [nav2_rviz_selector_node]: Failed to load plugins. Retrying...
+[INFO] [1796383745.039662536] [nav2_rviz_selector_node]: Trying to load plugins...
+[INFO] [1796383746.042700967] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383747.048129129] [nav2_rviz_selector_node]: planner_server service not available
+[INFO] [1796383748.054768598] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383749.063649631] [nav2_rviz_selector_node]: smoother_server service not available
+[INFO] [1796383750.071030207] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383751.078710083] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383751.081310619] [nav2_rviz_selector_node]: Failed to load plugins. Retrying...
+[INFO] [1796383751.081342649] [nav2_rviz_selector_node]: Trying to load plugins...
+[INFO] [1796383752.085039131] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383753.094556104] [nav2_rviz_selector_node]: planner_server service not available
+[INFO] [1796383754.100593797] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383755.110459052] [nav2_rviz_selector_node]: smoother_server service not available
+[INFO] [1796383756.115594296] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383757.125381695] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383757.127592252] [nav2_rviz_selector_node]: Failed to load plugins. Retrying...
+[INFO] [1796383761.082085187] [nav2_rviz_selector_node]: Trying to load plugins...
+[INFO] [1796383762.086622012] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383763.092447037] [nav2_rviz_selector_node]: planner_server service not available
+[INFO] [1796383764.102462603] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383765.108084177] [nav2_rviz_selector_node]: smoother_server service not available
+[INFO] [1796383766.117449386] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383767.123754409] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383767.129228042] [nav2_rviz_selector_node]: Failed to load plugins. Retrying...
+[INFO] [1796383767.129303052] [nav2_rviz_selector_node]: Trying to load plugins...
+[INFO] [1796383768.133630835] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383769.138613203] [nav2_rviz_selector_node]: planner_server service not available
+[INFO] [1796383770.148794901] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383771.153443594] [nav2_rviz_selector_node]: smoother_server service not available
+[INFO] [1796383772.160083544] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383773.164375981] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383773.166290704] [nav2_rviz_selector_node]: Failed to load plugins. Retrying...
+[INFO] [1796383773.166317614] [nav2_rviz_selector_node]: Trying to load plugins...
+[INFO] [1796383774.169243284] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383775.174327813] [nav2_rviz_selector_node]: planner_server service not available
+[INFO] [1796383776.179590586] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383777.189979721] [nav2_rviz_selector_node]: smoother_server service not available
+[INFO] [1796383778.193819120] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383779.202750428] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383779.204949964] [nav2_rviz_selector_node]: Failed to load plugins. Retrying...
+[INFO] [1796383779.204975862] [nav2_rviz_selector_node]: Trying to load plugins...
+[INFO] [1796383780.207661823] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383781.215830834] [nav2_rviz_selector_node]: planner_server service not available
+[INFO] [1796383782.221019318] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383783.226393699] [nav2_rviz_selector_node]: smoother_server service not available
+[INFO] [1796383784.232516331] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383785.237173851] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383785.242214944] [nav2_rviz_selector_node]: Failed to load plugins. Retrying...
+[INFO] [1796383785.242279555] [nav2_rviz_selector_node]: Trying to load plugins...
+[INFO] [1796383786.247397848] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383787.254516313] [nav2_rviz_selector_node]: planner_server service not available
+[INFO] [1796383788.262684001] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383789.268925636] [nav2_rviz_selector_node]: smoother_server service not available
+[INFO] [1796383790.278508062] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383791.283874719] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383791.288626360] [nav2_rviz_selector_node]: Failed to load plugins. Retrying...
+[INFO] [1796383791.288672557] [nav2_rviz_selector_node]: Trying to load plugins...
+[INFO] [1796383792.294384881] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383793.299935051] [nav2_rviz_selector_node]: planner_server service not available
+[INFO] [1796383794.309461392] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383795.315074420] [nav2_rviz_selector_node]: smoother_server service not available
+[INFO] [1796383796.324456240] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383797.329168203] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383797.331789457] [nav2_rviz_selector_node]: Failed to load plugins. Retrying...
+[INFO] [1796383801.288745953] [nav2_rviz_selector_node]: Trying to load plugins...
+[INFO] [1796383802.293148095] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383803.303043677] [nav2_rviz_selector_node]: planner_server service not available
+[INFO] [1796383804.308323782] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383805.318816291] [nav2_rviz_selector_node]: smoother_server service not available
+[INFO] [1796383806.324547581] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383807.334686488] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383807.337233384] [nav2_rviz_selector_node]: Failed to load plugins. Retrying...
+[INFO] [1796383807.337265844] [nav2_rviz_selector_node]: Trying to load plugins...
+[INFO] [1796383808.340908095] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383809.351496072] [nav2_rviz_selector_node]: planner_server service not available
+[INFO] [1796383810.356083962] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383811.364733963] [nav2_rviz_selector_node]: smoother_server service not available
+[INFO] [1796383812.369560089] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383813.377975280] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383813.380081762] [nav2_rviz_selector_node]: Failed to load plugins. Retrying...
+[INFO] [1796383813.380105336] [nav2_rviz_selector_node]: Trying to load plugins...
+[INFO] [1796383814.382608265] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383815.389119684] [nav2_rviz_selector_node]: planner_server service not available
+[INFO] [1796383816.393833419] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383817.399426270] [nav2_rviz_selector_node]: smoother_server service not available
+[INFO] [1796383817.539071698] [rviz2]: Setting estimate pose: Frame:map, Position(-0.00546551, -0.510865, 0), Orientation(0, 0, 0, 1) = Angle: 0
+[INFO] [1796383818.407331267] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796383819.492990369] [nav2_rviz_selector_node]: Failed to load plugins. Retrying...
+[INFO] [1796383819.493028280] [nav2_rviz_selector_node]: Trying to load plugins...
+[INFO] [1796383819.837138257] [nav2_rviz_docking_panel_node]: Loading dock plugins
+[INFO] [1796383820.125540052] [rviz2]: Trying to create a map of size 60 x 60 using 1 swatches
+[INFO] [1796383821.693260048] [rviz2]: Trying to create a map of size 112 x 103 using 1 swatches
+[INFO] [1796383829.283371664] [rviz_navigation_dialog_action_client]: NavigateToPose will be called using the BT Navigator's default behavior tree.
+[INFO] [1796383839.577921362] [rviz_navigation_dialog_action_client]: NavigateToPose will be called using the BT Navigator's default behavior tree.
+[INFO] [1796383851.305005665] [rviz_navigation_dialog_action_client]: NavigateToPose will be called using the BT Navigator's default behavior tree.
+[INFO] [1796383868.677987782] [rviz_navigation_dialog_action_client]: NavigateToPose will be called using the BT Navigator's default behavior tree.

@@ -1,0 +1,23 @@
+[INFO] [1796360384.737963731] [rviz2]: Stereo is NOT SUPPORTED
+[INFO] [1796360384.738137636] [rviz2]: OpenGl version: 4.6 (GLSL 4.6)
+[INFO] [1796360384.755121638] [rviz2]: Stereo is NOT SUPPORTED
+[INFO] [1796360384.902450698] [rviz_numeric_pose]: Subscribing to: /mobile_base/sensors/bumper_pointcloud
+[INFO] [1796360384.920036732] [rviz_numeric_pose]: Subscribing to: /local_costmap/voxel_marked_cloud
+[INFO] [1796360384.921213767] [rviz_numeric_pose]: Subscribing to: /local_costmap/voxel_marked_cloud
+[INFO] [1796360384.943284938] [rviz_numeric_pose]: Subscribing to: /global_costmap/voxel_marked_cloud
+[INFO] [1796360384.944569319] [rviz_numeric_pose]: Subscribing to: /global_costmap/voxel_marked_cloud
+[INFO] [1796360384.967676376] [rviz_numeric_pose]: Subscribing to: /mobile_base/sensors/bumper_pointcloud
+[INFO] [1796360384.972422300] [rviz_numeric_pose]: Subscribing to: /local_costmap/voxel_marked_cloud
+[INFO] [1796360384.979851457] [rviz_numeric_pose]: Subscribing to: /global_costmap/voxel_marked_cloud
+[INFO] [1796360385.062780293] [nav2_rviz_selector_node]: Trying to load plugins...
+[INFO] [1796360386.071386833] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796360387.042314144] [rviz_numeric_pose]: Message Filter dropping message: frame 'base_scan' at time 3385.002 for reason 'discarding message because the queue is full'
+[INFO] [1796360387.082396892] [nav2_rviz_selector_node]: planner_server service not available
+[INFO] [1796360388.091702055] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796360389.103237320] [nav2_rviz_selector_node]: smoother_server service not available
+[INFO] [1796360389.665831937] [rviz_numeric_pose]: Message Filter dropping message: frame 'base_scan' at time 3387.600 for reason 'discarding message because the queue is full'
+[INFO] [1796360390.114400400] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796360391.128016726] [nav2_rviz_selector_node]: controller_server service not available
+[INFO] [1796360391.131917850] [nav2_rviz_selector_node]: Failed to load plugins. Retrying...
+[INFO] [1796360391.131967018] [nav2_rviz_selector_node]: Trying to load plugins...
+[ERROR] [1796360391.720684299] [nav2_rviz_selector_node]: Interrupted while waiting for the service. Exiting.

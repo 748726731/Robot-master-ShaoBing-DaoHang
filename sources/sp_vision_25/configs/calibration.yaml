@@ -1,0 +1,34 @@
+# 手眼标定 / 图像-四元数采集配置
+# 标定板：9x6 内角点棋盘格，方格 20mm
+board_type: chessboard
+pattern_cols: 9
+pattern_rows: 6
+square_size_mm: 20.0
+
+# 如使用圆点板，注释上面三行并启用：
+# board_type: circles
+# pattern_cols: 10
+# pattern_rows: 7
+# center_distance_mm: 40
+
+# IMU 与云台非同轴安装补偿（按 C 板实际朝向核对）
+R_gimbal2imubody: [1, 0, 0, 0, 1, 0, 0, 0, 1]
+
+camera_name: "hikrobot"
+exposure_ms: 6
+gain: 10.0
+vid_pid: "2bdf:0001"
+
+# 相机内参（V4, 25张, 重投影误差 0.2920px）
+camera_matrix: [1263.217009879022, 0, 621.1365265926644, 0, 1262.175864338387, 501.0423226781658, 0, 0, 1]
+distort_coeffs: [-0.05402103012086056, 0.04406926815665378, 0.003470898262932006, -0.002890942000818961, 0]
+
+#####-----gimbal串口参数（本项目）-----#####
+com_port: "/dev/gimbal"
+baud_rate: 115200
+
+#####-----cboard参数（CAN 方案保留）-----#####
+quaternion_canid: 0x01
+bullet_speed_canid: 0x110
+send_canid: 0xff
+can_interface: "can0"

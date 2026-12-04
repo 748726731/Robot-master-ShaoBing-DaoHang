@@ -1,0 +1,12 @@
+<library path="shao_bing_rviz_pose">
+  <class name="shao_bing_rviz_pose/InitialPose"
+         type="shao_bing_rviz_pose::InitialPosePanel"
+         base_class_type="rviz_common::Panel">
+    <description>Enter a 3D pose in meters and radians, preview it, or send it to localization.</description>
+  </class>
+  <class name="shao_bing_rviz_pose/LivePose"
+         type="shao_bing_rviz_pose::LivePosePanel"
+         base_class_type="rviz_common::Panel">
+    <description>Show the live base_footprint pose from RViz TF in meters and radians.</description>
+  </class>
+</library>

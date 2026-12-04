@@ -1,0 +1,21 @@
+[INFO] [1796381620.880835136] [loopback_simulator]: 
+	loopback_simulator lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796381621.006822446] [loopback_simulator]: Configuring
+[INFO] [1796381621.030010496] [loopback_simulator]: Activating
+[INFO] [1796381621.030068054] [loopback_simulator]: Sim clock publisher started (resolution: 0.010s, speed: 1.00x)
+[INFO] [1796381621.030078614] [loopback_simulator]: Creating bond (loopback_simulator) to lifecycle manager.
+[INFO] [1796381621.031800756] [loopback_simulator]: Loopback simulator activated
+[WARN] [1796381621.430910921] [loopback_simulator]: Map server returned empty/invalid map (0x0, res=0.000), will retry
+[WARN] [1796381621.531030818] [loopback_simulator]: Map server returned empty/invalid map (0x0, res=0.000), will retry
+[WARN] [1796381621.630971580] [loopback_simulator]: Map server returned empty/invalid map (0x0, res=0.000), will retry
+[WARN] [1796381621.731019842] [loopback_simulator]: Map server returned empty/invalid map (0x0, res=0.000), will retry
+[INFO] [1796381621.824643073] [loopback_simulator]: Received initial pose!
+[INFO] [1796381621.921040073] [loopback_simulator]: Laser scan will be populated using map data
+[INFO] [1796381628.025155326] [rclcpp]: signal_handler(signum=2)
+[INFO] [1796381628.025304946] [loopback_simulator]: Running Nav2 LifecycleNode rcl preshutdown (loopback_simulator)
+[INFO] [1796381628.025483249] [loopback_simulator]: Deactivating
+[INFO] [1796381628.025512244] [loopback_simulator]: Destroying bond (loopback_simulator) to lifecycle manager.
+[INFO] [1796381628.035862932] [loopback_simulator]: Cleaning up
+[INFO] [1796381628.037427339] [loopback_simulator]: Destroying bond (loopback_simulator) to lifecycle manager.

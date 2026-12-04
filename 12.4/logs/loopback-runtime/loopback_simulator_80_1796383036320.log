@@ -1,0 +1,23 @@
+[INFO] [1796383036.349482288] [loopback_simulator]: 
+	loopback_simulator lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796383036.536032595] [loopback_simulator]: Configuring
+[INFO] [1796383036.554724241] [loopback_simulator]: Activating
+[INFO] [1796383036.554860687] [loopback_simulator]: Sim clock publisher started (resolution: 0.010s, speed: 1.00x)
+[INFO] [1796383036.554874863] [loopback_simulator]: Creating bond (loopback_simulator) to lifecycle manager.
+[INFO] [1796383036.557803954] [loopback_simulator]: Loopback simulator activated
+[WARN] [1796383036.856157230] [loopback_simulator]: Map server returned empty/invalid map (0x0, res=0.000), will retry
+[WARN] [1796383036.955882248] [loopback_simulator]: Map server returned empty/invalid map (0x0, res=0.000), will retry
+[WARN] [1796383037.056060995] [loopback_simulator]: Map server returned empty/invalid map (0x0, res=0.000), will retry
+[WARN] [1796383037.156688211] [loopback_simulator]: Map server returned empty/invalid map (0x0, res=0.000), will retry
+[WARN] [1796383037.256597694] [loopback_simulator]: Map server returned empty/invalid map (0x0, res=0.000), will retry
+[WARN] [1796383037.356136935] [loopback_simulator]: Map server returned empty/invalid map (0x0, res=0.000), will retry
+[INFO] [1796383037.451914747] [loopback_simulator]: Received initial pose!
+[INFO] [1796383037.545963543] [loopback_simulator]: Laser scan will be populated using map data
+[INFO] [1796383044.221549646] [rclcpp]: signal_handler(signum=2)
+[INFO] [1796383044.221673869] [loopback_simulator]: Running Nav2 LifecycleNode rcl preshutdown (loopback_simulator)
+[INFO] [1796383044.221806036] [loopback_simulator]: Deactivating
+[INFO] [1796383044.221835721] [loopback_simulator]: Destroying bond (loopback_simulator) to lifecycle manager.
+[INFO] [1796383044.232272381] [loopback_simulator]: Cleaning up
+[INFO] [1796383044.237233504] [loopback_simulator]: Destroying bond (loopback_simulator) to lifecycle manager.

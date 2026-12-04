@@ -1,0 +1,48 @@
+[INFO] [1796371269.564192250] [rviz2]: Stereo is NOT SUPPORTED
+[INFO] [1796371269.564330279] [rviz2]: OpenGl version: 4.6 (GLSL 4.6)
+[INFO] [1796371269.583018929] [rviz2]: Stereo is NOT SUPPORTED
+[INFO] [1796371269.731977665] [rviz]: Subscribing to: /mobile_base/sensors/bumper_pointcloud
+[INFO] [1796371269.756340894] [rviz]: Subscribing to: /global_costmap/voxel_marked_cloud
+[INFO] [1796371269.757414332] [rviz]: Subscribing to: /global_costmap/voxel_marked_cloud
+[INFO] [1796371269.767054231] [rviz]: Subscribing to: /local_costmap/voxel_marked_cloud
+[INFO] [1796371269.768379851] [rviz]: Subscribing to: /local_costmap/voxel_marked_cloud
+[INFO] [1796371269.790932432] [rviz]: Subscribing to: /mobile_base/sensors/bumper_pointcloud
+[INFO] [1796371269.795414359] [rviz]: Subscribing to: /global_costmap/voxel_marked_cloud
+[INFO] [1796371269.800245048] [rviz]: Subscribing to: /local_costmap/voxel_marked_cloud
+[INFO] [1796371269.869546166] [nav2_rviz_selector_node]: Trying to load plugins...
+[INFO] [1796371270.071384531] [nav2_rviz_docking_panel_node]: Loading dock plugins
+[INFO] [1796371272.990201013] [rviz2]: Trying to create a map of size 60 x 60 using 1 swatches
+[ERROR] [1796371273.022240286] [rviz2]: rviz/glsl120/indexed_8bit_image.vert
+rviz/glsl120/indexed_8bit_image.frag
+ GLSL link result : 
+active samplers with a different type refer to the same texture image unit
+[INFO] [1796371273.757592205] [rviz2]: Trying to create a map of size 111 x 102 using 1 swatches
+[INFO] [1796371274.141477461] [rviz2]: Trying to create a map of size 111 x 102 using 1 swatches
+[INFO] [1796371282.343781567] [rviz]: Message Filter dropping message: frame 'base_scan' at time 0.006 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1796371282.563748053] [rviz]: Message Filter dropping message: frame 'odom' at time 0.252 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1796371282.563812093] [rviz]: Message Filter dropping message: frame 'odom' at time 0.258 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1796371349.348763859] [rviz_navigation_dialog_action_client]: NavigateToPose will be called using the BT Navigator's default behavior tree.
+[INFO] [1796371353.728872558] [rviz2]: Trying to create a map of size 111 x 103 using 1 swatches
+[INFO] [1796371354.144913594] [rviz2]: Trying to create a map of size 111 x 103 using 1 swatches
+[INFO] [1796371366.847767571] [rviz_navigation_dialog_action_client]: NavigateToPose will be called using the BT Navigator's default behavior tree.
+[INFO] [1796371369.261604122] [rviz_navigation_dialog_action_client]: NavigateToPose will be called using the BT Navigator's default behavior tree.
+[INFO] [1796371371.365611173] [rviz_navigation_dialog_action_client]: NavigateToPose will be called using the BT Navigator's default behavior tree.
+[INFO] [1796371382.133853116] [rviz_navigation_dialog_action_client]: NavigateToPose will be called using the BT Navigator's default behavior tree.
+[INFO] [1796371388.737774778] [rviz2]: Trying to create a map of size 112 x 103 using 1 swatches
+[INFO] [1796371390.144871503] [rviz2]: Trying to create a map of size 112 x 103 using 1 swatches
+[INFO] [1796371399.762860203] [rviz_navigation_dialog_action_client]: NavigateToPose will be called using the BT Navigator's default behavior tree.
+[INFO] [1796373026.564449954] [rviz_navigation_dialog_action_client]: NavigateToPose will be called using the BT Navigator's default behavior tree.
+[INFO] [1796373033.791123857] [rviz_navigation_dialog_action_client]: NavigateToPose will be called using the BT Navigator's default behavior tree.
+[INFO] [1796373069.584222685] [rviz_navigation_dialog_action_client]: NavigateToPose will be called using the BT Navigator's default behavior tree.
+[INFO] [1796373694.714643740] [SlamToolboxPlugin]: Start the slam_toolbox node state check.
+[WARN] [1796373723.294314011] [SlamToolboxPlugin]: MergeMaps: Failed to merge maps, is service running?
+[INFO] [1796373735.669575689] [SlamToolboxPlugin]: Processing at first node selected.
+[INFO] [1796373743.688485463] [SlamToolboxPlugin]: Waiting for the slam_toolbox node configuration.
+[INFO] [1796373744.232014528] [SlamToolboxPlugin]: Start the slam_toolbox node state check.
+[INFO] [1796373768.688522396] [SlamToolboxPlugin]: Waiting for the slam_toolbox node configuration.
+[INFO] [1796373768.937904415] [SlamToolboxPlugin]: Start the slam_toolbox node state check.
+[INFO] [1796373919.688440927] [SlamToolboxPlugin]: Waiting for the slam_toolbox node configuration.
+[INFO] [1796373920.219921596] [SlamToolboxPlugin]: Start the slam_toolbox node state check.
+[INFO] [1796373933.688430105] [SlamToolboxPlugin]: Waiting for the slam_toolbox node configuration.
+[INFO] [1796373933.931854998] [SlamToolboxPlugin]: Start the slam_toolbox node state check.
+[INFO] [1796373973.143748701] [rclcpp]: signal_handler(signum=2)

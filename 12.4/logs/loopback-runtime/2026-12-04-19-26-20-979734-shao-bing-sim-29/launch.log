@@ -1,0 +1,54 @@
+1796383580.9807131 [INFO] [launch]: All log files can be found below /workspace/.runtime/logs/2026-12-04-19-26-20-979734-shao-bing-sim-29
+1796383580.9808364 [INFO] [launch]: Default logging verbosity is set to INFO
+1796383581.3962760 [INFO] [robot_state_publisher-1]: process started with pid [93]
+1796383581.3964283 [INFO] [map_server-2]: process started with pid [94]
+1796383581.3964937 [INFO] [loopback_simulator-3]: process started with pid [95]
+1796383581.3965452 [INFO] [python3-4]: process started with pid [98]
+1796383581.4227719 [robot_state_publisher-1] [INFO] [1796383581.422400848] [robot_state_publisher]: Robot initialized
+1796383583.9042566 [INFO] [python3-4]: process has finished cleanly [pid 98]
+1796383584.0418866 [INFO] [controller_server-5]: process started with pid [183]
+1796383584.0420678 [INFO] [smoother_server-6]: process started with pid [184]
+1796383584.0421453 [INFO] [planner_server-7]: process started with pid [185]
+1796383584.0422211 [INFO] [route_server-8]: process started with pid [186]
+1796383584.0422926 [INFO] [behavior_server-9]: process started with pid [187]
+1796383584.0423632 [INFO] [bt_navigator-10]: process started with pid [188]
+1796383584.0424457 [INFO] [waypoint_follower-11]: process started with pid [189]
+1796383584.0425134 [INFO] [velocity_smoother-12]: process started with pid [190]
+1796383584.0425825 [INFO] [collision_monitor-13]: process started with pid [191]
+1796383584.0426478 [INFO] [opennav_docking-14]: process started with pid [192]
+1796383584.0427167 [INFO] [opennav_following-15]: process started with pid [193]
+1796383584.0427847 [INFO] [lifecycle_manager-16]: process started with pid [194]
+1796383592.5113876 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+1796383592.5544689 [INFO] [lifecycle_manager-16]: sending signal 'SIGINT' to process[lifecycle_manager-16]
+1796383592.5555182 [INFO] [opennav_following-15]: sending signal 'SIGINT' to process[opennav_following-15]
+1796383592.5564296 [INFO] [opennav_docking-14]: sending signal 'SIGINT' to process[opennav_docking-14]
+1796383592.5573130 [INFO] [collision_monitor-13]: sending signal 'SIGINT' to process[collision_monitor-13]
+1796383592.5582068 [INFO] [velocity_smoother-12]: sending signal 'SIGINT' to process[velocity_smoother-12]
+1796383592.5593450 [INFO] [waypoint_follower-11]: sending signal 'SIGINT' to process[waypoint_follower-11]
+1796383592.5609341 [INFO] [bt_navigator-10]: sending signal 'SIGINT' to process[bt_navigator-10]
+1796383592.5628049 [INFO] [behavior_server-9]: sending signal 'SIGINT' to process[behavior_server-9]
+1796383592.5645535 [INFO] [route_server-8]: sending signal 'SIGINT' to process[route_server-8]
+1796383592.5660827 [INFO] [planner_server-7]: sending signal 'SIGINT' to process[planner_server-7]
+1796383592.5670605 [INFO] [smoother_server-6]: sending signal 'SIGINT' to process[smoother_server-6]
+1796383592.5681701 [INFO] [controller_server-5]: sending signal 'SIGINT' to process[controller_server-5]
+1796383592.5697606 [INFO] [loopback_simulator-3]: sending signal 'SIGINT' to process[loopback_simulator-3]
+1796383592.5710077 [INFO] [map_server-2]: sending signal 'SIGINT' to process[map_server-2]
+1796383592.5721617 [INFO] [robot_state_publisher-1]: sending signal 'SIGINT' to process[robot_state_publisher-1]
+1796383592.5729699 [robot_state_publisher-1] [INFO] [1796383592.511063680] [rclcpp]: signal_handler(signum=2)
+1796383592.5756609 [ERROR] [loopback_simulator-3]: process has died [pid 95, exit code -2, cmd '/opt/ros/lyrical/lib/nav2_loopback_sim/loopback_simulator --ros-args -r __node:=loopback_simulator -r __ns:=/ --params-file /tmp/launch_params_kgt5l_4a --params-file /tmp/launch_params_vt3oyb8_ -r /tf:=tf -r /tf_static:=tf_static'].
+1796383592.5763378 [ERROR] [robot_state_publisher-1]: process has died [pid 93, exit code -2, cmd '/opt/ros/lyrical/lib/robot_state_publisher/robot_state_publisher --ros-args --params-file /tmp/launch_params_jkx0ccce --params-file /tmp/launch_params_m28a4bqx'].
+1796383592.5768778 [ERROR] [map_server-2]: process has died [pid 94, exit code -2, cmd '/opt/ros/lyrical/lib/nav2_map_server/map_server --ros-args -r __node:=map_server -r __ns:=/ --params-file /tmp/launch_params_atp5swu5 --params-file /tmp/launch_params_602o_3es'].
+1796383592.7561975 [INFO] [velocity_smoother-12]: process has finished cleanly [pid 190]
+1796383592.7637701 [INFO] [waypoint_follower-11]: process has finished cleanly [pid 189]
+1796383592.7639158 [INFO] [smoother_server-6]: process has finished cleanly [pid 184]
+1796383592.7641106 [INFO] [opennav_following-15]: process has finished cleanly [pid 193]
+1796383592.7720203 [INFO] [collision_monitor-13]: process has finished cleanly [pid 191]
+1796383592.7735579 [INFO] [opennav_docking-14]: process has finished cleanly [pid 192]
+1796383592.7760725 [INFO] [behavior_server-9]: process has finished cleanly [pid 187]
+1796383592.7765861 [INFO] [route_server-8]: process has finished cleanly [pid 186]
+1796383592.8361750 [INFO] [bt_navigator-10]: process has finished cleanly [pid 188]
+1796383592.9574275 [INFO] [lifecycle_manager-16]: process has finished cleanly [pid 194]
+1796383597.5572264 [ERROR] [planner_server-7]: process[planner_server-7] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+1796383597.5585501 [ERROR] [controller_server-5]: process[controller_server-5] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+1796383597.5598180 [INFO] [planner_server-7]: sending signal 'SIGTERM' to process[planner_server-7]
+1796383597.5611238 [INFO] [controller_server-5]: sending signal 'SIGTERM' to process[controller_server-5]

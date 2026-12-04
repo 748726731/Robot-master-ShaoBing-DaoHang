@@ -1,0 +1,24 @@
+[INFO] [1796369784.762912849] [rviz2]: Stereo is NOT SUPPORTED
+[INFO] [1796369784.762984934] [rviz2]: OpenGl version: 4.6 (GLSL 4.6)
+[INFO] [1796369784.776663820] [rviz2]: Stereo is NOT SUPPORTED
+[INFO] [1796369784.867480048] [rviz]: Subscribing to: /mobile_base/sensors/bumper_pointcloud
+[INFO] [1796369784.873664570] [rviz]: Subscribing to: /local_costmap/voxel_marked_cloud
+[INFO] [1796369784.874392312] [rviz]: Subscribing to: /local_costmap/voxel_marked_cloud
+[INFO] [1796369784.882788273] [rviz]: Subscribing to: /global_costmap/voxel_marked_cloud
+[INFO] [1796369784.883526164] [rviz]: Subscribing to: /global_costmap/voxel_marked_cloud
+[INFO] [1796369784.905517364] [rviz]: Subscribing to: /mobile_base/sensors/bumper_pointcloud
+[INFO] [1796369784.908426157] [rviz]: Subscribing to: /local_costmap/voxel_marked_cloud
+[INFO] [1796369784.911804659] [rviz]: Subscribing to: /global_costmap/voxel_marked_cloud
+[INFO] [1796369784.953201522] [nav2_rviz_selector_node]: Trying to load plugins...
+[INFO] [1796369784.987449698] [nav2_rviz_docking_panel_node]: Loading dock plugins
+[INFO] [1796369786.910312477] [rviz2]: Trying to create a map of size 60 x 60 using 1 swatches
+[ERROR] [1796369786.941829903] [rviz2]: rviz/glsl120/indexed_8bit_image.vert
+rviz/glsl120/indexed_8bit_image.frag
+ GLSL link result : 
+active samplers with a different type refer to the same texture image unit
+[INFO] [1796369788.413448112] [rviz2]: Trying to create a map of size 100 x 100 using 1 swatches
+[INFO] [1796369788.926797824] [rviz2]: Trying to create a map of size 111 x 102 using 1 swatches
+[INFO] [1796369790.429569458] [rviz2]: Trying to create a map of size 111 x 102 using 1 swatches
+[INFO] [1796369796.424913525] [rviz]: Message Filter dropping message: frame 'base_scan' at time 0.006 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1796370774.183388874] [rviz_navigation_dialog_action_client]: NavigateToPose will be called using the BT Navigator's default behavior tree.
+[INFO] [1796370861.333269343] [rclcpp]: signal_handler(signum=2)

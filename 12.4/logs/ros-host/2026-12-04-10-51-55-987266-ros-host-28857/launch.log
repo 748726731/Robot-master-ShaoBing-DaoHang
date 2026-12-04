@@ -1,0 +1,36 @@
+1796352715.9889400 [INFO] [launch]: All log files can be found below /home/local-user/.ros/log/2026-12-04-10-51-55-987266-ros-host-28857
+1796352715.9892428 [INFO] [launch]: Default logging verbosity is set to INFO
+1796352718.1961877 [INFO] [xacro-1]: process started with pid [28899]
+1796352718.1964221 [INFO] [parameter_bridge-2]: process started with pid [28900]
+1796352718.1965523 [INFO] [create-3]: process started with pid [28901]
+1796352718.1966579 [INFO] [gz-4]: process started with pid [28902]
+1796352718.1967528 [INFO] [gazebo-5]: process started with pid [28903]
+1796352718.1968532 [INFO] [robot_state_publisher-6]: process started with pid [28904]
+1796352718.1969714 [INFO] [rviz2-7]: process started with pid [28905]
+1796352718.1970873 [INFO] [component_container-8]: process started with pid [28907]
+1796352718.3431425 [INFO] [xacro-1]: process has finished cleanly [pid 28899]
+1796352718.7773058 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/map_server' in container '/nav2_container'
+1796352718.8046679 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/amcl' in container '/nav2_container'
+1796352718.9549677 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/controller_server' in container '/nav2_container'
+1796352718.9769294 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/lifecycle_manager_nav2' in container '/nav2_container'
+1796352719.0204277 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/smoother_server' in container '/nav2_container'
+1796352719.0701854 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/planner_server' in container '/nav2_container'
+1796352719.1022434 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/route_server' in container '/nav2_container'
+1796352719.1405811 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/behavior_server' in container '/nav2_container'
+1796352719.1778834 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/bt_navigator' in container '/nav2_container'
+1796352719.2124729 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/waypoint_follower' in container '/nav2_container'
+1796352719.2491593 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/velocity_smoother' in container '/nav2_container'
+1796352719.2844698 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/collision_monitor' in container '/nav2_container'
+1796352719.3189189 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/docking_server' in container '/nav2_container'
+1796352719.3749251 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/following_server' in container '/nav2_container'
+1796352721.1780720 [INFO] [create-3]: process has finished cleanly [pid 28901]
+1796354630.5197706 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+1796354631.1277702 [INFO] [robot_state_publisher-6]: process has finished cleanly [pid 28904]
+1796354631.1279209 [INFO] [rviz2-7]: process has finished cleanly [pid 28905]
+1796354631.1333208 [ERROR] [launch]: Caught exception in launch (see debug for traceback): Cannot shutdown a ROS adapter that is not running
+1796354631.7123852 [ERROR] [parameter_bridge-2]: process has died [pid 28900, exit code -11, cmd '/opt/ros/lyrical/lib/ros_gz_bridge/parameter_bridge --ros-args -r __ns:=/ --params-file /tmp/launch_params_vp0_dvqj'].
+1796354632.1201866 [INFO] [gz-4]: process has finished cleanly [pid 28902]
+1796354632.1440401 [ERROR] [gazebo-5]: process has died [pid 28903, exit code -2, cmd 'ruby /opt/ros/lyrical/opt/gz_tools_vendor/bin/gz sim -v4 -g  --force-version 10'].
+1796354636.1303172 [ERROR] [component_container-8]: process[component_container-8] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+1796354636.1311424 [INFO] [component_container-8]: sending signal 'SIGTERM' to process[component_container-8]
+1796354639.5521731 [ERROR] [component_container-8]: process has died [pid 28907, exit code -6, cmd '/opt/ros/lyrical/lib/rclcpp_components/component_container --isolated --executor-type single-threaded --ros-args --log-level info --ros-args -r __node:=nav2_container -r __ns:=/ --params-file /tmp/launch_params_xynuyp8p --params-file /tmp/launch_params_r1vo7sgn -r /tf:=tf -r /tf_static:=tf_static'].

@@ -1,0 +1,14 @@
+[INFO] [1796364790.532774878] [map_saver]: 
+	map_saver lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796364790.532897908] [map_saver]: Creating
+[INFO] [1796364790.966493473] [map_saver]: Configuring
+[INFO] [1796364791.404324323] [map_saver]: Activating
+[INFO] [1796364791.404344180] [map_saver]: Creating bond (map_saver) to lifecycle manager.
+[INFO] [1796364798.601990806] [rclcpp]: signal_handler(signum=2)
+[INFO] [1796364798.602081386] [map_saver]: Running Nav2 LifecycleNode rcl preshutdown (map_saver)
+[INFO] [1796364798.602173939] [map_saver]: Deactivating
+[INFO] [1796364798.602193926] [map_saver]: Destroying bond (map_saver) to lifecycle manager.
+[INFO] [1796364798.702650763] [map_saver]: Cleaning up
+[INFO] [1796364798.702702520] [map_saver]: Destroying bond (map_saver) to lifecycle manager.

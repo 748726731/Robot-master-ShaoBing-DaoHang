@@ -1,0 +1,27 @@
+#!/usr/bin/env bash
+set -e
+
+prefix=$(dirname "$(dirname "$(realpath -- "$0")")")
+source /opt/ros/lyrical/setup.bash
+export AMENT_PREFIX_PATH="$prefix${AMENT_PREFIX_PATH:+:$AMENT_PREFIX_PATH}"
+config="$prefix/share/shao_bing_rviz_pose/nav2_numeric_pose.rviz"
+
+case "${1:-}" in
+  --simulation)
+    lock_file="${XDG_RUNTIME_DIR:-$prefix}/shao-bing-rviz-simulation.lock"
+    exec 9>"$lock_file"
+    flock -n 9 || exit 0
+    if pgrep -u "$(id -u)" -f '^(/usr/bin/)?python3(\.[0-9]+)? [^ ]*/ros2 launch nav2_bringup tb3_simulation_launch\.py([[:space:]]|$)' >/dev/null; then
+      notify-send 'Nav2 仿真已在运行' '请切换到已有的数字定位窗口。也可从应用菜单选择「连接正在运行的仿真」。'
+      exit 0
+    fi
+    exec ros2 launch nav2_bringup tb3_simulation_launch.py headless:=False "rviz_config_file:=$config"
+    ;;
+  '')
+    exec rviz2 -d "$config" --ros-args -r rviz:__node:=rviz_numeric_pose -p use_sim_time:=true
+    ;;
+  *)
+    printf 'Usage: %s [--simulation]\n' "$0" >&2
+    exit 2
+    ;;
+esac

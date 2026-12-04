@@ -1,0 +1,26 @@
+[INFO] [1796356780.196873652] [rviz2]: Stereo is NOT SUPPORTED
+[INFO] [1796356780.197004954] [rviz2]: OpenGl version: 4.6 (GLSL 4.6)
+[INFO] [1796356780.212937007] [rviz2]: Stereo is NOT SUPPORTED
+[INFO] [1796356780.328057434] [rviz_numeric_pose]: Subscribing to: /mobile_base/sensors/bumper_pointcloud
+[INFO] [1796356780.348673043] [rviz_numeric_pose]: Subscribing to: /global_costmap/voxel_marked_cloud
+[INFO] [1796356780.350147462] [rviz_numeric_pose]: Subscribing to: /global_costmap/voxel_marked_cloud
+[INFO] [1796356780.358107971] [rviz_numeric_pose]: Subscribing to: /local_costmap/voxel_marked_cloud
+[INFO] [1796356780.359527006] [rviz_numeric_pose]: Subscribing to: /local_costmap/voxel_marked_cloud
+[INFO] [1796356780.403992085] [rviz_numeric_pose]: Subscribing to: /mobile_base/sensors/bumper_pointcloud
+[INFO] [1796356780.409645527] [rviz_numeric_pose]: Subscribing to: /global_costmap/voxel_marked_cloud
+[INFO] [1796356780.414368823] [rviz_numeric_pose]: Subscribing to: /local_costmap/voxel_marked_cloud
+[WARN] [1796356780.482870057] [rcl.logging_rosout]: Publisher already registered for node name: 'rviz_numeric_pose'. If this is due to multiple nodes with the same name then all logs for the logger named 'rviz_numeric_pose' will go out over the existing publisher. As soon as any node with that name is destructed it will unregister the publisher, preventing any further logs for that name from being published on the rosout topic.
+[INFO] [1796356780.495921716] [rviz_numeric_pose]: Trying to load plugins...
+[WARN] [1796356780.498968192] [rcl.logging_rosout]: Publisher already registered for node name: 'rviz_numeric_pose'. If this is due to multiple nodes with the same name then all logs for the logger named 'rviz_numeric_pose' will go out over the existing publisher. As soon as any node with that name is destructed it will unregister the publisher, preventing any further logs for that name from being published on the rosout topic.
+[INFO] [1796356780.538111715] [rviz_numeric_pose]: Loading dock plugins
+[INFO] [1796356780.583754806] [rviz2]: Trying to create a map of size 384 x 384 using 1 swatches
+[INFO] [1796356780.585454114] [rviz2]: Trying to create a map of size 384 x 384 using 1 swatches
+[ERROR] [1796356780.626606202] [rviz2]: rviz/glsl120/indexed_8bit_image.vert
+rviz/glsl120/indexed_8bit_image.frag
+ GLSL link result : 
+active samplers with a different type refer to the same texture image unit
+[INFO] [1796356781.884963968] [rviz2]: Trying to create a map of size 60 x 60 using 1 swatches
+[INFO] [1796356789.547969251] [rviz_numeric_pose]: Message Filter dropping message: frame 'odom' at time 1998.360 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1796356789.548062839] [rviz_numeric_pose]: Message Filter dropping message: frame 'odom' at time 1998.363 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1796356790.520146441] [rviz_numeric_pose]: Message Filter dropping message: frame 'base_scan' at time 1998.402 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1796356888.768695757] [rclcpp]: signal_handler(signum=15)

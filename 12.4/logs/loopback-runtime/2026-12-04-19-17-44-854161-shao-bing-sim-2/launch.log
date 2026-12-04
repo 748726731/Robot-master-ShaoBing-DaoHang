@@ -1,0 +1,33 @@
+1796383064.8554807 [INFO] [launch]: All log files can be found below /workspace/.runtime/logs/2026-12-04-19-17-44-854161-shao-bing-sim-2
+1796383064.8556089 [INFO] [launch]: Default logging verbosity is set to INFO
+1796383066.0991087 [INFO] [robot_state_publisher-1]: process started with pid [47]
+1796383066.0994356 [INFO] [loopback_simulator-2]: process started with pid [48]
+1796383066.0995250 [INFO] [rviz2-3]: process started with pid [49]
+1796383066.0995963 [INFO] [component_container-4]: process started with pid [50]
+1796383066.3686247 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/controller_server' in container '/nav2_container'
+1796383066.3900993 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/map_server' in container '/nav2_container'
+1796383066.4046707 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/lifecycle_manager_nav2' in container '/nav2_container'
+1796383066.4309154 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/smoother_server' in container '/nav2_container'
+1796383066.4680016 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/planner_server' in container '/nav2_container'
+1796383066.4889927 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/route_server' in container '/nav2_container'
+1796383066.5111783 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/behavior_server' in container '/nav2_container'
+1796383066.5445230 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/bt_navigator' in container '/nav2_container'
+1796383066.5681860 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/waypoint_follower' in container '/nav2_container'
+1796383066.5935695 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/velocity_smoother' in container '/nav2_container'
+1796383066.6257725 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/collision_monitor' in container '/nav2_container'
+1796383066.6658356 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/docking_server' in container '/nav2_container'
+1796383066.6959760 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/following_server' in container '/nav2_container'
+1796383637.6766911 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+1796383637.9770827 [INFO] [component_container-4]: sending signal 'SIGINT' to process[component_container-4]
+1796383637.9776192 [INFO] [rviz2-3]: sending signal 'SIGINT' to process[rviz2-3]
+1796383637.9779742 [INFO] [loopback_simulator-2]: sending signal 'SIGINT' to process[loopback_simulator-2]
+1796383637.9783459 [INFO] [robot_state_publisher-1]: sending signal 'SIGINT' to process[robot_state_publisher-1]
+1796383638.0900443 [INFO] [robot_state_publisher-1]: process has finished cleanly [pid 47]
+1796383638.0907414 [INFO] [rviz2-3]: process has finished cleanly [pid 49]
+1796383638.0921605 [ERROR] [launch]: Caught exception in launch (see debug for traceback): Cannot shutdown a ROS adapter that is not running
+1796383638.1032350 [INFO] [loopback_simulator-2]: process has finished cleanly [pid 48]
+1796383642.9791737 [ERROR] [component_container-4]: process[component_container-4] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+1796383642.9796035 [INFO] [component_container-4]: sending signal 'SIGTERM' to process[component_container-4]
+1796383647.9825521 [ERROR] [component_container-4]: process[component_container-4] failed to terminate '10.0' seconds after receiving 'SIGTERM', escalating to 'SIGKILL'
+1796383647.9829926 [INFO] [component_container-4]: sending signal 'SIGKILL' to process[component_container-4]
+1796383648.0004816 [ERROR] [component_container-4]: process has died [pid 50, exit code -9, cmd '/opt/ros/lyrical/lib/rclcpp_components/component_container --isolated --executor-type single-threaded --ros-args --log-level info --ros-args -r __node:=nav2_container -r __ns:=/ --params-file /tmp/launch_params_ngvhpmei --params-file /tmp/launch_params_dgzq35i3 -r /tf:=tf -r /tf_static:=tf_static'].
