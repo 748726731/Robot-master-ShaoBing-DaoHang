@@ -1,0 +1,9 @@
+# 2026-12-05 Gazebo 仿真摘录，时间为北京时间。
+# 括号内为各原日志行号。用户目录和地址已处理。
+
+15:35:49 (原行 7) [INFO] [1796456149.868044823] [map_saver]: Saving map from 'map' topic to '[本地路径]' file
+15:35:50 (原行 11) [INFO] [1796456150.155665586] [map_io]: Received a 112 X 103 map @ 0.05 m/pix
+15:35:50 (原行 12) [INFO] [1796456150.164924772] [map_io]: Writing map occupancy data to [本地路径]
+15:35:50 (原行 13) [INFO] [1796456150.166232359] [map_io]: Writing map metadata to [本地路径]
+15:35:50 (原行 14) [INFO] [1796456150.166834926] [map_io]: Map saved
+15:35:50 (原行 15) [INFO] [1796456150.167012278] [map_saver]: Map saved successfully

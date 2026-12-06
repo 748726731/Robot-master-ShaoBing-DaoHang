@@ -1,0 +1,23 @@
+# 2026-12-05 Gazebo 仿真摘录，时间为北京时间。
+# 括号内为各原日志行号。用户目录和地址已处理。
+
+20:29:36 (原行 26) [INFO] [1796473776.142287671] [rviz_navigation_dialog_action_client]: NavigateThroughPoses will be called using the BT Navigator's default behavior tree.
+
+20:29:36 (原行 477) [INFO] [1796473776.142814517] [bt_navigator]: Begin navigating from current location through 2 poses to (0.17, -0.90)
+20:30:37 (原行 519) [INFO] [1796473837.178982366] [bt_navigator]: Goal succeeded
+20:31:06 (原行 520) [INFO] [1796473866.181731373] [waypoint_follower]: Received follow waypoint request with 11 waypoints.
+20:31:14 (原行 530) [INFO] [1796473874.482864189] [waypoint_follower]: Succeeded processing waypoint 0, processing waypoint task execution
+20:31:27 (原行 540) [INFO] [1796473887.086011553] [waypoint_follower]: Succeeded processing waypoint 1, processing waypoint task execution
+20:31:40 (原行 550) [INFO] [1796473900.438758335] [waypoint_follower]: Succeeded processing waypoint 2, processing waypoint task execution
+20:31:59 (原行 570) [INFO] [1796473919.124976753] [waypoint_follower]: Succeeded processing waypoint 3, processing waypoint task execution
+20:32:11 (原行 582) [INFO] [1796473931.775778869] [waypoint_follower]: Succeeded processing waypoint 4, processing waypoint task execution
+20:32:28 (原行 597) [INFO] [1796473948.100857834] [waypoint_follower]: Succeeded processing waypoint 5, processing waypoint task execution
+20:32:38 (原行 626) [WARN] [1796473958.500759399] [planner_server]: GridBasedplugin failed to plan from (1.44, -0.87) [q: 0.00, 0.00, 0.50, 0.87] (yaw: 1.05) to (2.55, 1.09) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00): "Failed to create plan with tolerance of: 0.500000"
+20:32:47 (原行 648) [WARN] [1796473967.105473454] [planner_server]: GridBasedplugin failed to plan from (2.53, -0.59) [q: 0.00, 0.00, 0.60, 0.80] (yaw: 1.28) to (2.55, 1.09) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00): "Failed to create plan with tolerance of: 0.500000"
+20:33:02 (原行 675) [INFO] [1796473982.524773934] [waypoint_follower]: Succeeded processing waypoint 6, processing waypoint task execution
+20:33:18 (原行 685) [INFO] [1796473998.001838963] [waypoint_follower]: Succeeded processing waypoint 7, processing waypoint task execution
+20:33:34 (原行 701) [INFO] [1796474014.193042808] [waypoint_follower]: Succeeded processing waypoint 8, processing waypoint task execution
+20:34:13 (原行 783) [WARN] [1796474053.171094520] [planner_server]: GridBasedplugin failed to plan from (3.28, -1.85) [q: 0.00, 0.00, 0.34, 0.94] (yaw: 0.70) to (3.66, 1.08) [q: 0.00, 0.00, 0.00, 1.00] (yaw: 0.00): "Failed to create plan with tolerance of: 0.500000"
+20:34:26 (原行 832) [INFO] [1796474066.297509965] [waypoint_follower]: Succeeded processing waypoint 9, processing waypoint task execution
+20:35:12 (原行 910) [INFO] [1796474112.350430238] [waypoint_follower]: Succeeded processing waypoint 10, processing waypoint task execution
+20:35:12 (原行 914) [INFO] [1796474112.551456864] [waypoint_follower]: Completed all 11 waypoints requested.

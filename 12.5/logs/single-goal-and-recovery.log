@@ -1,0 +1,19 @@
+# 2026-12-05 Gazebo 仿真摘录，时间为北京时间。
+# 括号内为各原日志行号。用户目录和地址已处理。
+
+16:13:27 (原行 540) [INFO] [1796458407.043002151] [local_costmap.local_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+16:13:29 (原行 551) [WARN] [1796458409.961302427] [planner_server]: GridBasedplugin failed to plan from (0.61, -1.98) [q: 0.00, 0.00, 0.93, 0.38] (yaw: 2.36) to (2.60, -1.08) [q: 0.00, 0.00, -0.71, 0.70] (yaw: -1.58): "Failed to create plan with tolerance of: 0.500000"
+16:14:20 (原行 706) [ERROR] [1796458460.092205022] [bt_navigator]: Goal failed error_code:208 error_msg:'GridBasedplugin failed to plan from (0.44, -1.97) [q: 0.00, 0.00, 0.53, 0.85] (yaw: 1.11) to (2.60, -1.08) [q: 0.00, 0.00, -0.71, 0.70] (yaw: -1.58): "Failed to create plan with tolerance of: 0.500000"'
+16:18:50 (原行 822) [INFO] [1796458730.964104261] [controller_server]: Passing new path to controller.
+16:18:57 (原行 833) [INFO] [1796458737.648914024] [bt_navigator]: Goal succeeded
+16:39:57 (原行 1429) [ERROR] [1796459997.460339372] [bt_navigator]: Goal failed error_code:105 error_msg:'Failed to make progress'
+16:40:14 (原行 1441) [INFO] [1796460014.249219533] [bt_navigator]: Goal succeeded
+
+16:54:44 (原行 451) [ERROR] [1796460884.075815269] [global_costmap.global_costmap]: Failed to activate global_costmap because transform from base_link to map did not become available before timeout
+16:54:44 (原行 452) [ERROR] [1796460884.076141790] [lifecycle_manager_nav2]: Failed to change state for node: planner_server
+16:54:44 (原行 453) [ERROR] [1796460884.076163230] [lifecycle_manager_nav2]: Failed to bring up all requested nodes. Aborting bringup.
+16:58:17 (原行 545) [INFO] [1796461097.832984171] [bt_navigator]: Action server is inactive. Rejecting the goal.
+17:00:13 (原行 693) [INFO] [1796461213.506410359] [lifecycle_manager_nav2]: Managed nodes are active
+17:02:28 (原行 1212) [INFO] [1796461348.151190939] [bt_navigator]: Goal succeeded
+17:04:01 (原行 1513) [INFO] [1796461441.350962274] [bt_navigator]: Goal succeeded
+17:08:21 (原行 1558) [INFO] [1796461701.615246589] [bt_navigator]: Goal succeeded
